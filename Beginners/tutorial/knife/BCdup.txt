@@ -1,0 +1,69 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 1 (proc node 1) (-0.005, 0)
+ R_MOMENTUM1     gets   U               (6) from NS 2
+ R_MOMENTUM2     gets   V               (7) from NS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   PLANE           (1) from SS 3
+
+At global node 120 (proc node 120) (-0.00178706, 0.006)
+ R_MOMENTUM1     gets   U               (10) from NS 5
+ R_MOMENTUM2     gets   V               (9) from NS 4
+ R_MESH1         gets   PLANE           (2) from SS 4
+ R_MESH2         gets   PLANE           (3) from SS 5
+
+At global node 124 (proc node 124) (-0.005, 0.006)
+ R_MOMENTUM2     gets   V               (8) from NS 3
+ R_MESH1         gets   PLANE           (1) from SS 3
+ R_MESH2         gets   PLANE           (2) from SS 4
+
+At global node 144 (proc node 144) (0, 0.0005)
+ R_MOMENTUM1     gets   U               (10) from NS 5
+ R_MOMENTUM2     gets   V               (11) from NS 5
+ R_MESH1         gets   PLANE           (3) from SS 5
+ R_MESH2         gets   PLANE           (4) from SS 6
+
+At global node 293 (proc node 293) (0.00192491, 0.000542881)
+ R_MOMENTUM1     gets   U               (12) from NS 6
+ R_MOMENTUM2     gets   V               (13) from NS 6
+ R_MESH1         gets   DX              (19) from NS 100
+ R_MESH2         gets   DY              (20) from NS 100
+
+At global node 419 (proc node 419) (0.015, 0.0005)
+ R_MOMENTUM1     gets   SURFTANG        (16) from NS 200
+			CAPILLARY       (15) from SS 7
+ R_MOMENTUM2     gets   V               (18) from NS 8
+ R_MESH1         gets   PLANE           (5) from SS 8
+ R_MESH2         gets   KINEMATIC       (14) from SS 7
+
+At global node 420 (proc node 420) (0.015, 0.0004375)
+ R_MOMENTUM2     gets   V               (18) from NS 8
+
+At global node 421 (proc node 421) (0.015, 0.000375)
+ R_MOMENTUM2     gets   V               (18) from NS 8
+ R_MESH1         gets   PLANE           (5) from SS 8
+
+At global node 422 (proc node 422) (0.015, 0.0003125)
+ R_MOMENTUM2     gets   V               (18) from NS 8
+
+At global node 423 (proc node 423) (0.015, 0.00025)
+ R_MOMENTUM2     gets   V               (18) from NS 8
+ R_MESH1         gets   PLANE           (5) from SS 8
+
+At global node 424 (proc node 424) (0.015, 0.0001875)
+ R_MOMENTUM2     gets   V               (18) from NS 8
+
+At global node 425 (proc node 425) (0.015, 0.000125)
+ R_MOMENTUM2     gets   V               (18) from NS 8
+ R_MESH1         gets   PLANE           (5) from SS 8
+
+At global node 426 (proc node 426) (0.015, 6.25e-05)
+ R_MOMENTUM2     gets   V               (18) from NS 8
+
+At global node 427 (proc node 427) (0.015, 0)
+ R_MOMENTUM1     gets   U               (6) from NS 2
+ R_MOMENTUM2     gets   V               (7) from NS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   PLANE           (5) from SS 8
+

@@ -1,0 +1,45 @@
+
+At node 1:
+ R_MOMENTUM1     gets U               from NS 1,
+ R_MOMENTUM2     gets V               from NS 1, VELO_TANGENT    from SS 41,
+ R_MESH1         gets PLANE           from SS 1,
+ R_MESH2         gets PLANE           from SS 41,
+
+At node 172:
+ R_MOMENTUM1     gets U               from NS 1, U               from NS 200, CAPILLARY       from SS 2,
+ R_MOMENTUM2     gets V               from NS 1, V               from NS 200, CAPILLARY       from SS 2,
+ R_MESH1         gets FIX             from NS 200, FIX             from NS 200,
+ R_MESH2         gets PLANE           from SS 1, PLANE           from SS 1, PLANE           from SS 1, PLANE           from SS 1,
+
+At node 226:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4, VELO_NORMAL     from SS 4, VELO_NORMAL     from SS 4, VELO_NORMAL     from SS 4, VELO_NORMAL     from SS 4, VELO_NORMAL     from SS 4, VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT_SOLID from SS 4,
+ R_MESH1         gets DX              from NS 1000,
+ R_MESH2         gets PLANE           from SS 41, PLANE           from SS 41,
+ R_SOLID1        gets SOLID_FLUID_RS  from SS 4,
+ R_SOLID2        gets SOLID_FLUID_RS  from SS 4,
+
+At node 249:
+ R_MOMENTUM1     gets U               from NS 100, CAPILLARY       from SS 2,
+ R_MOMENTUM2     gets V               from NS 100, CAPILLARY       from SS 2, U               from NS 100,
+ R_MESH1         gets CA              from NS 100,
+ R_MESH2         gets KIN_DISPLACEMENT from SS 4,
+ R_SOLID1        gets SOLID_FLUID_RS  from SS 4,
+ R_SOLID2        gets SOLID_FLUID_RS  from SS 4,
+
+At node 390:
+ R_MESH1         gets DX              from NS 1000, PLANE           from SS 1001,
+ R_MESH2         gets PLANE           from SS 1001,
+
+At node 423:
+ R_MESH1         gets DX              from NS 1004, KIN_DISPLACEMENT from SS 1005,
+ R_MESH2         gets DY              from NS 1004, KIN_DISPLACEMENT from SS 1005,
+ R_SOLID1        gets DX_RS           from NS 1004,
+ R_SOLID2        gets DY_RS           from NS 1004,
+
+At node 429:
+ R_MESH1         gets DX              from NS 1004, PLANE           from SS 1001,
+ R_MESH2         gets DY              from NS 1004, PLANE           from SS 1001,
+ R_SOLID1        gets DX_RS           from NS 1004,
+ R_SOLID2        gets DY_RS           from NS 1004,
+

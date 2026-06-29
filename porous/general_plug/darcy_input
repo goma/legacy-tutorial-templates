@@ -1,0 +1,138 @@
+{include(ml.fas)}
+
+------------------------------------------------------------
+                 FEM File Specifications
+------------------------------------------------------------
+FEM file                         = ml.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results       = yes
+------------------------------------------------------------
+                 General Specifications
+------------------------------------------------------------
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0
+Initial Guess                    = zero
+Anneal Mesh on Output            = no
+------------------------------------------------------------
+                 Time Integration Specifications
+------------------------------------------------------------
+Time integration                 = steady
+delta_t                          = 5.0e-7
+Maximum number of time steps     = 1000
+Maximum time                     = 10.0e+0
+Minimum time step                = 1.e-9
+Time step parameter              = 0.
+Time step error                  = 0.002  1  0  0  1  0
+Printing Frequency               = 5
+------------------------------------------------------------
+                 Solver Specifications
+------------------------------------------------------------
+Solution Algorithm               = lu
+UMF XDIM = 2000000
+UMF IDIM = 2000000
+Maximum Linear Solve Iterations  = 1000
+Number of Newton Iterations      = 10
+Newton correction factor         = 1
+Normalized Residual Tolerance    = 1.0e-13
+Residual Ratio Tolerance         = 1.0e-13
+$$PRESSURE DATUM = 8 0.
+------------------------------------------------------------
+	Boundary Condition Specifications                 
+------------------------------------------------------------
+
+Number of BC			 = -1
+
+$$
+
+BC    = U NS 2 0
+BC    = V NS 2 0
+
+BC	= U NS 4 0.
+BC      = V NS 4 0.
+
+BC = U NS 3 0.
+$$BC = V NS 3 -0.01
+
+BC      = FLOW_PRESSURE SS 3 10.
+$$BC  = V NS 3 -0.001
+
+
+$$ Backpressure on underside of web (see page 109 of 2.0 Revised edition man)
+BC      = FLOW_PRESSURE SS 1 -10
+
+END OF BC
+###########
+
+----
+Problem Description
+---
+
+Number of Materials = 3
+
+MAT = fluid1   1
+
+	Coordinate System = CARTESIAN
+ 
+	Element Mapping                  = isoparametric
+
+	Mesh Motion = ARBITRARY
+ 
+	Number of bulk species = 0
+
+	Number of EQ			 = 3
+	EQ = momentum1   Q2   U1   Q2	     0.   1.   1.   1.   0.   0.
+	EQ = momentum2   Q2   U2   Q2	     0.   1.   1.   1.   0.   0.
+	EQ = continuity	 Q1   P    Q1	 1.                      0.
+                                        div  ms  adv  bnd  dif  src  por
+
+MAT = substrate_brinkdarcy  2
+
+	Coordinate System = CARTESIAN
+ 
+	Element Mapping                  = isoparametric
+
+	Mesh Motion = LAGRANGIAN
+ 
+	Number of bulk species = 1
+
+	Number of EQ			 = 3
+	EQ = momentum1   Q2   U1   Q2	     0.   0.   1.   1.   0.   1.
+	EQ = momentum2   Q2   U2   Q2	     0.   0.   1.   1.   0.   1.
+	EQ = continuity	 Q1   P    Q1	 1.                      0.
+ 
+MAT = fluid2   3
+
+	Coordinate System = CARTESIAN
+ 
+	Element Mapping                  = isoparametric
+
+	Mesh Motion = ARBITRARY
+ 
+	Number of bulk species = 0
+
+	Number of EQ			 = 3
+	EQ = momentum1   Q2   U1   Q2	     0.   1.   1.   1.   0.   0.
+	EQ = momentum2   Q2   U2   Q2	     0.   1.   1.   1.   0.   0.
+	EQ = continuity	 Q1   P    Q1	 1.                      0.
+
+
+Post Processing Specifications
+
+Stream Function = yes
+Streamwise normal stress = no
+Pressure contours = yes
+Second Invarient of Strain = no
+Mesh Dilatation = no
+Navier Stokes Residuals = yes
+Moving Mesh Residuals = yes
+Mass Diffusion Vectors = no
+Mass Fluxlines = no
+Energy Conduction Vectors = no
+Energy Fluxlines = no
+Time Derivatives = no
+Mesh Stress Tensor = no
+Mesh Strain Tensor = no
+Lagrangian Convection = no

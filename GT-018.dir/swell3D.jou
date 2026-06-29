@@ -1,0 +1,55 @@
+## /usr/local/eng_sci/cubit/version4/cubit-4.0_exe, Cubit Version 4.0.1-00200, Run on 01/10/2001 at 02:47:30 PM
+## Command Options:
+## -warning = On
+## -information = On
+brick x 1 y 1 z 6 
+webcut body 1 with plane zplane offset 0 
+body all move 0.5 0.5 3 
+webcut body all with plane vertex 4 vertex 2 vertex 5 
+imprint all 
+merge all 
+compress ids 
+surface 10 13 size 0.3
+surface 10 13 scheme pave 
+mesh surface 10 13 
+curve 13 size 0.75 
+curve 13 scheme bias 1.2 start vertex 11 
+mesh curve 13 
+copy mesh curve 13 onto curve 14 source vertex 11 target vertex 12 
+copy mesh curve 13 onto curve 16 source vertex 11 target vertex 10 
+copy mesh curve 13 onto curve 15 source vertex 11 target vertex 9 
+copy mesh curve 13 onto curve 20 source vertex 11 target vertex 11 
+copy mesh curve 13 onto curve 18 source vertex 11 target vertex 12 
+copy mesh curve 13 onto curve 17 source vertex 11 target vertex 10 
+copy mesh curve 13 onto curve 19 source vertex 11 target vertex 9 
+volume all size 0.75 
+volume 1 scheme sweep source surf 10 targ surf 11
+mesh vol 1 
+volume 3 scheme sweep source surf 13 targ surf 12
+mesh vol 3 
+vol 4 scheme sweep source surf 12 targe surf 16
+mesh vol 4
+vol 2 scheme sweep sour surf 11 targe surf 15
+mesh vol 2
+
+nodeset 10 surface 15 16 
+nodeset 20 surface 2 7 
+nodeset 30 surface 3 6 
+nodeset 50 surface 5 
+nodeset 40 surface 8 
+nodeset 55 surface 1 4 
+nodeset 60 surface 10 13 
+nodeset 70 surface 11 12 
+sideset 10 surface 15 16 
+sideset 20 surface 2 7 
+sideset 30 surface 3 6 
+sideset 50 surface 5 
+sideset 40 surface 8 
+sideset 55 surface 1 4 
+sideset 56 surface 1
+sideset 57 surface 4
+sideset 60 surface 10 13 
+sideset 70 surface 11 12 
+block 1 volume all 
+block 1 element type hex8 
+export genesis "swell3D.exoII" 

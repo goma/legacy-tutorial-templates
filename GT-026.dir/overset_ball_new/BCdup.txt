@@ -1,0 +1,19 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 989 (proc node 989) (1.4, 0)
+ R_MOMENTUM1     gets   U               (4) from NS 30
+ R_MOMENTUM2     gets   V               (0) from NS 40
+
+At global node 1007 (proc node 1007) (1.4, 0.2)
+ R_MOMENTUM1     gets   U               (2) from NS 20
+ R_MOMENTUM2     gets   V               (1) from NS 20
+
+At global node 1023 (proc node 1023) (0.95, 0)
+ R_MESH1         gets   BAAIJENS_SOLID_FLUID (5) from SS 1
+ R_MESH2         gets   BAAIJENS_SOLID_FLUID (5) from SS 1
+
+At global node 1100 (proc node 1100) (1.05, 0)
+ R_MESH1         gets   BAAIJENS_SOLID_FLUID (5) from SS 1
+ R_MESH2         gets   BAAIJENS_SOLID_FLUID (5) from SS 1
+

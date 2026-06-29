@@ -1,0 +1,157 @@
+
+At node 1049:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 1, V               from NS 4,
+
+At node 1050:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1051:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1052:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1053:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1054:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1055:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1056:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1057:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1058:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1059:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1060:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1061:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1062:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1063:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1064:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1065:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1066:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1067:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1068:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1069:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1070:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1071:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1072:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1073:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1074:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1157:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1158:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1241:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1242:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1325:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1326:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1409:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1410:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1493:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1494:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 4,
+
+At node 1554:
+ R_MOMENTUM1     gets GD_LINEAR       from SS 40, GD_PARAB        from SS 40,
+ R_MOMENTUM2     gets V               from NS 3, V               from NS 4,
+
+At node 1657:
+ R_MOMENTUM2     gets V               from NS 1, V               from NS 2,
+
+At node 1673:
+ R_MOMENTUM1     gets U               from NS 3,
+ R_MOMENTUM2     gets V               from NS 2, V               from NS 3,
+ R_PRESSURE      gets P               from NS 100,
+

@@ -1,0 +1,105 @@
+
+At node 1:
+ R_MESH1         gets   PLANE           from SS 1
+
+ R_MESH2         gets   PLANE           from SS 4
+
+
+At node 17:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 72:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+ R_MESH2         gets   PLANE           from SS 4
+
+
+At node 73:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 74:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 75:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 76:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 77:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 78:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 79:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 80:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 81:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 82:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 83:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 84:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 85:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+
+At node 86:
+ R_MESH1         gets   GD_LINEAR       from SS 3
+			GD_TIME         from SS 3
+			GD_LINEAR       from SS 3
+
+

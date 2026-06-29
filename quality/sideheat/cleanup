@@ -1,0 +1,17 @@
+#!/bin/sh
+#
+#  Cleanup:
+#
+#   This script will delete unneeded files in this directory
+#
+###################################################################
+rm -f soln.dat
+rm -f cubit*.jou
+rm -f tmp.*
+rm -f core
+rm -f BCdup.txt
+rm -f PI*
+
+####################################################################
+#
+

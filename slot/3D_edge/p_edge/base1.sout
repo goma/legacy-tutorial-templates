@@ -1,0 +1,131 @@
+3.6.1
+EXODUS:    contin.exoII ->       out.exoII
+ASCII:       contin.dat ->        soln.dat
+          : Solver                                   = aztec
+Defaulting: Matrix storage format                    = msr
+Defaulting: UMF IDIM                                 = 5 * nnz
+Defaulting: UMFPACK XDIM = 5*NNZ
+Defaulting: FRONT MXBUFF = -1 (1e6)
+          : Preconditioner                           = dom_decomp
+          : Matrix subdomain solver                  = ilut
+          : Matrix Scaling                           = row_sum
+          : Matrix residual norm type                = r0
+Defaulting: Matrix output type                       = none
+Defaulting: Matrix factorization reuse               = recalc
+Defaulting: Matrix graph fillin                      = 0
+          : Matrix factorization overlap             = none
+Defaulting: Matrix overlap type                      = standard
+Defaulting: Matrix auxiliary vector                  = resid
+          : Matrix drop tolerance                    = 1.e-8
+          : Matrix polynomial order                  = 3
+          : Matrix reorder                           = rcm
+Defaulting: Matrix factorization save                = 0
+          : Matrix ILUT fill factor                  = 1.0
+Defaulting: Matrix RILU relax factor                 = 1
+          : Size of Krylov subspace                  = 600
+          : Orthogonalization                        = modified
+          : Maximum Linear Solve Iterations          = 602
+Defaulting to constant Newton relaxation. Use 6 flts for dynamic relaxation.
+Defaulting: Eigen Number of modes = 10
+Defaulting: Eigen Record modes = 0
+Defaulting: Eigen Size of Krylov subspace = 30
+Defaulting: Eigen Maximum Iterations = 100
+Defaulting: Eigen Number of Filter Steps = 2
+
+Number of boundary conditions = 36
+   1. U @ NS 20
+   2. V @ NS 20
+   3. W @ NS 20
+   4. U @ NS 25
+   5. V @ NS 25
+   6. W @ NS 25
+   7. U @ NS 10
+   8. V @ NS 10
+   9. W @ NS 10
+  10. U @ NS 30
+  11. CAPILLARY @ SS 40
+  12. W @ NS 50
+  13. SURFTANG_EDGE @ SS 40
+  14. U @ NS 60
+  15. V @ NS 60
+  16. W @ NS 60
+  17. V @ NS 100
+  18. VELO_SLIP @ SS 100
+  19. VELO_NORMAL_EDGE @ SS 100
+  20. VELO_TANGENT_EDGE @ SS 100
+  21. DX @ NS 20
+  22. DY @ NS 20
+  23. DZ @ NS 20
+  24. PLANEY @ SS 25
+  25. DY @ NS 500
+  26. CA_EDGE_INT @ SS 40
+  27. DY @ NS 600
+  28. DZ @ NS 600
+  29. PLANEY @ SS 10
+  30. PLANEX @ SS 30
+  31. PLANEZ @ SS 50
+  32. PLANEY @ SS 60
+  33. PLANEY @ SS 100
+  34. KINEMATIC @ SS 40
+  35. VAR_CA_EDGE @ SS 40
+  36. SURFTANG_EDGE @ SS 40
+
+Number of rotation conditions = 13
+
+   1. edge (100 & 40) R_vx=(VELO_NORMAL_EDGE @ 100) R_vy=(V @ 100) R_vz=(VELO_TANGENT_EDGE @ 100) basis
+
+   2. vrtx (100 & 30 & 40) R_vx=(U @ 30) R_vy=(V @ 100) R_vz=(VELO_NORMAL_EDGE @ 100) basis
+
+   3. surf (40) R_dx=(t2.R_d) R_dy=(KINEMATIC @ 40) R_dz=(t1.R_d) basis_reseed
+
+   4. edge (40 & 30) R_dx=(PLANEX @ 30) R_dy=(KINEMATIC @ 40) R_dz=(t.R_d) basis
+
+   5. edge (100 & 40) R_dx=(VAR_CA_EDGE @ 40) R_dy=(PLANEY @ 100) R_dz=(t.R_d) basis
+
+   6. edge (40 & 50) R_dx=(t.R_d) R_dy=(KINEMATIC @ 40) R_dz=(PLANEZ @ 50) basis
+
+   7. edge (25 & 45) R_dx=(t.R_d) R_dy=(DY @ 600) R_dz=(DZ @ 600) basis
+
+   8. edge (25 & 40) R_dx=(t.R_d) R_dy=(DY @ 500) R_dz=(CA_EDGE_INT @ 40) basis
+
+   9. vrtx (100 & 40 & 30) R_dx=(PLANEX @ 30) R_dy=(PLANEY @ 100) R_dz=(VAR_CA_EDGE @ 40) basis
+
+  10. vrtx (25 & 40 & 30) R_dx=(PLANEX @ 30) R_dy=(PLANEY @ 25) R_dz=(CA_EDGE_INT @ 40) basis
+
+  11. vrtx (100 & 50 & 40) R_dx=(VAR_CA_EDGE @ 40) R_dy=(PLANEY @ 100) R_dz=(PLANEZ @ 50) basis
+
+  12. vrtx (40 & 30 & 50) R_dx=(PLANEX @ 30) R_dy=(KINEMATIC @ 40) R_dz=(PLANEZ @ 50) basis
+
+  13. vrtx (40 & 30 & 25) R_dx=(PLANEX @ 30) R_dy=(DY @ 600) R_dz=(DZ @ 600) basis
+
+Number of materials           = 2
+
+Number of equations           = 7 (newt)
+
+Number of equations           = 7 (stiff_newt)
+
+MDE                           = 12
+
+MAX_PROB_VAR                  = 14
+
+MAX_VARIABLE_TYPES            = 76
+
+MAX_CONC                      = 4
+
+PARALLEL             Num_Proc = 4
+
+HAVE_MPI_H                    = yes
+
+AZTEC_2                       = yes
+
+init_vec:  reading initial guess from "contin_1of4.exoII" ...
+Nodal variable VX found in exoII database - reading.
+Nodal variable VY found in exoII database - reading.
+Nodal variable VZ found in exoII database - reading.
+Nodal variable DMX found in exoII database - reading.
+Nodal variable DMY found in exoII database - reading.
+Nodal variable DMZ found in exoII database - reading.
+Nodal variable P found in exoII database - reading.
+
+-done
+

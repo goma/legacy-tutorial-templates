@@ -1,0 +1,159 @@
+{include(roll.fas)}
+ ---
+ FEM File Specifications
+ ---
+FEM file                         = roll.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results	 = no
+ ---
+General Specifications
+ ---
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0 
+Initial Guess                    = read
+$$Initial Guess                    = read_exoII_file restart.exoII
+Pad Sparse Matrix                = no
+ --- 
+Time integration                 = steady
+
+---
+Continuation Specifications
+---
+Continuation                     = none
+Continuation Type                = BC
+Boundary condition ID            = 3
+Boundary condition data float tag = 0
+Material id                       = 1
+Material property tag             = 5200
+Material property tag subindex     = 0
+$$Initial parameter value           =  6.225e+05
+Initial parameter value           =  {-rollsp_t}
+Final parameter value             = {-3*rollsp_t}
+delta_s                           = {rollsp_t/10}}
+Maximum number of path steps      = 40
+Minimum path step                 =  { rollsp_t/100}
+Maximum path step                 =  { 6.e7}
+Continuation Printing Frequency                = 1
+
+-----------------------------------
+Augmenting Conditions Specifications
+-----------------------------------
+Number of augmenting conditions = -1
+$$AC = VC   {mat_id = 1} {volid = 1} {bcid = 11} {dfid=0} {compid = 0} {const =3.170346e-04}
+END OF AC
+
+------------------------------------------------------------
+                 Hunting Specifications
+------------------------------------------------------------
+Number of hunting conditions  = -1
+HC = BC 7 0    1 {rollsp_b} {6.0*rollsp_b} {0.1*rollsp_b} {0.1*rollsp_b} {1.e7}
+HC = BC 9 0    1 {-rollsp_t} {-6.0*rollsp_t} {0.1*rollsp_t} {0.1*rollsp_t} {1.e7}
+END OF HC
+
+ ---
+Solver Specifications
+ ---
+Solution Algorithm               = umf
+UMF XDIM = 2000000
+UMF IDIM = 2000000
+Number of Newton Iterations      = 10        
+Newton correction factor         = 1.0    
+Normalized Residual Tolerance    = 1.0e-8
+Residual Ratio Tolerance         = 1.0e-6
+Pressure Stabilization           = yes
+Pressure Stabilization Scaling   = 0.05
+
+
+
+ ---
+Boundary Condition Specifications
+ ---
+Number of BC			 = -1              
+BC = PLANE SS  5    1.                0.   0.  {-x5} 
+BC = PLANE SS  6   {-tand(-theta1)}   1.   0.  {-y11_new}  
+BC = PLANE SS  66   {-tand(theta1)}   1.   0.  {-y1}  
+
+$$ roll surfaces
+
+BC = GD_PARAB SS 2 R_MESH_NORMAL 0 MESH_POSITION2 0 {x1*x1 + y1*y1 - R_O_new*R_O_new} {-2.*y1} 1
+BC = GD_PARAB SS 2 R_MESH_NORMAL 0 MESH_POSITION1 0 {0.} {-2.*x1} 1
+
+BC = GD_PARAB SS 4 R_MESH_NORMAL 0 MESH_POSITION2 0 {x11*x11 + y11_new*y11_new - R_O_new*R_O_new} {-2.*y11_new} 1
+BC = GD_PARAB SS 4 R_MESH_NORMAL 0 MESH_POSITION1 0 {0.} {-2.*x11} 1
+
+
+$$ Linear Velocity at roll surfaces
+BC = VELO_TANGENT SS 2 0 {rollsp_b} 0. 0.
+BC = VELO_NORMAL  SS 2 0
+BC = VELO_TANGENT SS 4 0 {-rollsp_t} 0. 0.
+BC = VELO_NORMAL  SS 4 0
+
+$ Right now do nothing regarding flow
+$ at inflow and outflow bndrys
+ 
+$$ Inflow boundary  (specified pressure or velocity)
+BC = FLOW_PRESSURE SS 5 2.902766e+03
+$$BC = U NS 5  {h_t*rollsp_b*2/(y15-y5)}
+$$BC = V NS 5 0.
+$
+$ Film Split Meniscus
+$
+$$BC = VELO_NORMAL SS 100 0.
+BC = KINEMATIC SS 100 0.
+BC = CAPILLARY SS 100 0.04 0 0 0
+BC = SURFTANG NS 200 {sind(theta1)} {-cosd(theta1)} 0. -0.04
+BC = SURFTANG NS 210 {sind(theta1)} {cosd(theta1)}  0. 0.04
+
+BC = VELO_TANGENT SS 6 0 0. 0. 0. 0.
+BC = VELO_TANGENT SS 66 0 0. 0. 0. 0.
+
+######
+END OF BC 
+######
+
+----
+Problem Description
+---
+ 
+Number of Materials  =  1
+ 
+
+MAT = liquid   1
+
+  Coordinate System = CARTESIAN
+  Element Mapping   = isoparametric
+  Mesh Motion = ARBITRARY
+  Number of bulk species = 0
+
+Number of EQ			 = 5
+EQ = mesh1	Q1	D1	Q1	         0.   0.     1.   1.    0.  0.
+EQ = mesh2	Q1	D2	Q1	         0.   0.     1.   1.    0.  0.
+EQ = momentum1  Q1	U1	Q1	     0.  1.  1.   1.0    0.0    0.
+EQ = momentum2  Q1	U2	Q1	     0.  1.  1.   1.0   0.0    0.
+EQ = continuity	Q1	P 	Q1	1.                          0.
+
+
+                                       div  ms  adv   bnd  dif    src   porous
+
+
+Post Processing Specifications
+ 
+Stream Function = yes 
+Streamwise normal stress = yes
+Pressure contours = yes
+Second Invarient of Strain = yes
+Mesh Dilatation = yes
+Navier Stokes Residuals = yes
+Moving Mesh Residuals = yes  
+Mass Diffusion Vectors = no
+Mass Fluxlines = no
+Energy Conduction Vectors = no
+Energy Fluxlines = no
+Time Derivatives = yes
+Mesh Stress Tensor = yes
+ 
+
+

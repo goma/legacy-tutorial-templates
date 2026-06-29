@@ -1,0 +1,149 @@
+$ Aprepro (Revision: 2.08) Thu Oct 22 16:15:35 2009
+$ Thermo-Physical Properties  (all units mks)
+$
+$ viscosity 				0.01
+$					0.01
+$ density 				1000
+$					1000
+$ surface tension			0.07
+$					0.07
+$ gravity 				9.8
+$ OPERATING CONDITIONS
+$ final thickness layer 1                4.5e-05
+$ final thickness layer 2                4.5e-05
+$ webspeed				 1
+$ flowrate layer 1                       4.5e-05
+$ flowrate layer 2                       4.5e-05
+$ slide angle with horizontal		 0.3141592654
+$ angle of web and gravity vector 	 0
+$
+$   CALCULATION OF FILM THICKNESSES 
+$    (NB! DENSITIES AND VISC OF BOTH LAYERS ARE THE SAME FOR NOW!)
+$
+$   0.3090169944  302836.6545
+$   2.971899163e-10
+$   0.0009624653607
+$   0
+$
+$ Thin out initial guess a little more
+$   
+$ slide film thickness 			 0.0009624653607
+$ web film thickness 			 9e-05
+$ slide length 				 0.006737257525
+$ web length from top of slide 		 0.002887396082
+$ coating nip (die face and web) 	 0.0003849861443
+
+
+
+$
+$  MESH PARAMETERS
+$
+$17
+$7
+$3
+$3
+$6
+$5
+$12
+
+
+
+TITLE
+Slide coater
+
+Point	1	0.0003849861443	-0.002081927071
+Point	2	0.006792498815	0
+Point	3	0.006495080662	0.000915358953
+$$NB the factor of 2 here is to make the initial guess better
+Point	4	0.0003849861443	-0.001575929086
+Point	5	9e-05	-0.001190942942
+Point   555     0.000543314859 -0.001383436014
+Point	8	0	-0.001696940926
+Point	6	9e-05	0.001190455156
+Point	7	0	0.001190455156
+Point	9	0	-0.001190942942
+Point	20	0.006643789739	0.0004576794765
+Point	21	0.0003849861443	-0.001828928078
+Point	22	0.0001924930721	-0.001636435006
+Point	23	4.5e-05	-0.001190942942
+Point	24	4.5e-05	0.001190455156
+Point	30	0.002520823701	-0.00138795138
+Point	32	0.002223405548 -0.000930271904
+Point	31	0.002372114625	-0.001159111642
+
+$
+$ Kramers rule for the solution of two equations and two unknowns
+$ is needed for the input of the line segments to salsa.
+$
+Line	1	STR	2	30	0	7 1.
+Line	100	STR	30	1	0	17   0.95
+Line	2	STR	2	3	0	6   1.0
+Line	3	STR	3	32	0	7   1.0
+Line	300	STR	32	4	0	17   0.95
+Line	4	CIRC	5	4      555	10    .9
+$$Line	4	STR	4	5       0	5    1.0
+Line	5	STR	5	6	0	12     1.2
+Line	6	STR	6	7	0	6   1.0
+Line	7	STR	7	8	0	17     1.0
+Line	8	STR	8	1	0	5   1.0
+Line	10	STR	4	1	0	6   1.0
+Line	11	STR	4	8	0	6   1.0
+Line	12	STR	5	9	0	6   1.0
+Line	13	STR	8	9	0	5    1.0
+Line	14	STR	9	7	0	12     1.2
+Line	20	STR	20	31	0	7  1.0
+Line	200	STR	31	21	0	17     .95
+Line	21	STR	21	22	0	5   1.0
+Line	22	STR	22	23	0	5    1.0
+Line	23	STR	23	24	0	12     1.2
+Line	30	STR	2	20	0	3       1.0
+Line	31	STR	20	3	0	3       1.0
+Line	32	STR	24	7	0	3       1.0
+Line	33	STR	24	6	0	3       1.0
+Line	34	STR	1	21	0	3       1.0
+Line	35	STR	21	4	0	3       1.0
+Line	36	STR	9	23	0	3       1.0
+Line	37	STR	23	5	0	3       1.0
+REGION	1	1	-1 -100 -34 -200 -20 -30
+REGION  2       1       -34 -8  -13 -36 -22 -21
+REGION  3       1       -36 -23 -32 -14
+REGION	4	2	-35 -300 -3  -31 -20 -200
+REGION  5	2	-35 -4 -37 -22 -21
+REGION  6       2       -37 -5 -33 -23
+SCHEME    1 M
+SCHEME    2 M
+SCHEME    3 M
+SCHEME    4 M
+$$SCHEME    5 T6S
+SCHEME    5 M
+SCHEME    6 M
+BODY 1 2 3
+BODY  4 5 6
+NODEBC     1     1 100
+NODEBC     2     30 31
+NODEBC     3     3 300
+NODEBC     4     4
+NODEBC     5     5
+NODEBC     6     32 33
+NODEBC     7     13 14
+NODEBC     8     8
+POINBC     100   1
+POINBC     300   3
+POINBC     400   4
+POINBC     600   6
+POINBC     500   5
+POINBC     800   8
+POINBC     310   20
+ELEMBC     1     1 100
+ELEMBC     2     30 31
+ELEMBC     3     3 300 4 5
+$$ELEMBC    3    3 300
+$$ELEMBC     4     4
+$$ELEMBC     5     5
+ELEMBC     6     32 33
+ELEMBC     7     13  14
+ELEMBC     8     8
+ELEMBC     9     20 200 21 22 23
+$ELEMBC    10     21 22 23
+EXIT
+

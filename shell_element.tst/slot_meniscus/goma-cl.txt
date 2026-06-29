@@ -1,0 +1,1 @@
+goma -a -i input -cb 3.285000e-01 -ce 2.000000e+00 -cd 5.000000e-02 -cn 40 -cm 0 -ct 1 -c_bc 17 -c_df 0 

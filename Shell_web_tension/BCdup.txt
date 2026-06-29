@@ -1,0 +1,2585 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 5 (proc node 5) (-5.1, 0.012)
+ R_MOMENTUM1     gets   CAP_ENDFORCE    (32) from NS 400
+			CAPILLARY       (31) from SS 40
+ R_MOMENTUM2     gets   CAP_ENDFORCE    (32) from NS 400
+			CAPILLARY       (31) from SS 40
+ R_MESH1         gets   PLANE           (5) from SS 50
+ R_MESH2         gets   KINEMATIC_COLLOC (30) from SS 40
+
+At global node 325 (proc node 325) (-5.1, 0)
+ R_MOMENTUM1     gets   VELO_NORMAL     (20) from SS 60
+			VELO_NORMAL     (20) from SS 60
+			VELO_NORMAL     (20) from SS 60
+ R_MOMENTUM2     gets   VELO_TANGENT    (19) from SS 60
+ R_MESH1         gets   DX              (39) from NS 500
+ R_MESH2         gets   DY              (40) from NS 500
+ R_SHELL_CURVATURE gets   SH_K            (41) from NS 500
+ R_SHELL_TENSION gets   SH_FLUID_STRESS (44) from SS 60
+
+At global node 1510 (proc node 1510) (-0.496499, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1522 (proc node 1522) (-0.501197, 0.0332899)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1523 (proc node 1523) (-0.49751, 0.0301033)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1524 (proc node 1524) (-0.498479, 0.0304089)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1525 (proc node 1525) (-0.499367, 0.0309042)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1526 (proc node 1526) (-0.500136, 0.0315688)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1527 (proc node 1527) (-0.500755, 0.0323751)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1528 (proc node 1528) (-0.501437, 0.0339477)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   CA              (33) from NS 300
+ R_MESH2         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1628 (proc node 1628) (-0.105, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   DX              (8) from NS 93
+ R_MESH2         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1632 (proc node 1632) (-0.112065, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1633 (proc node 1633) (-0.119048, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1634 (proc node 1634) (-0.125948, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1635 (proc node 1635) (-0.132768, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1636 (proc node 1636) (-0.139507, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1637 (proc node 1637) (-0.146168, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1638 (proc node 1638) (-0.15275, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1639 (proc node 1639) (-0.159255, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1640 (proc node 1640) (-0.165683, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1641 (proc node 1641) (-0.172037, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1642 (proc node 1642) (-0.178315, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1643 (proc node 1643) (-0.18452, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1644 (proc node 1644) (-0.190652, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1645 (proc node 1645) (-0.196712, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1646 (proc node 1646) (-0.202701, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1647 (proc node 1647) (-0.20862, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1648 (proc node 1648) (-0.214469, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1649 (proc node 1649) (-0.22025, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1650 (proc node 1650) (-0.225963, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1651 (proc node 1651) (-0.231609, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1652 (proc node 1652) (-0.237188, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1653 (proc node 1653) (-0.242702, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1654 (proc node 1654) (-0.248151, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1655 (proc node 1655) (-0.253537, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1656 (proc node 1656) (-0.258859, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1657 (proc node 1657) (-0.264119, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1658 (proc node 1658) (-0.269316, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1659 (proc node 1659) (-0.274453, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1660 (proc node 1660) (-0.27953, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1661 (proc node 1661) (-0.284547, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1662 (proc node 1662) (-0.289505, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1663 (proc node 1663) (-0.294405, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1664 (proc node 1664) (-0.299248, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1665 (proc node 1665) (-0.304034, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1666 (proc node 1666) (-0.308763, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1667 (proc node 1667) (-0.313437, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1668 (proc node 1668) (-0.318056, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1669 (proc node 1669) (-0.322621, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1670 (proc node 1670) (-0.327133, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1671 (proc node 1671) (-0.331591, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1672 (proc node 1672) (-0.335997, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1673 (proc node 1673) (-0.340352, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1674 (proc node 1674) (-0.344655, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1675 (proc node 1675) (-0.348908, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1676 (proc node 1676) (-0.353111, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1677 (proc node 1677) (-0.357264, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1678 (proc node 1678) (-0.361369, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1679 (proc node 1679) (-0.365426, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1680 (proc node 1680) (-0.369435, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1681 (proc node 1681) (-0.373397, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1682 (proc node 1682) (-0.377312, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1683 (proc node 1683) (-0.381182, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1684 (proc node 1684) (-0.385006, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1685 (proc node 1685) (-0.388785, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1686 (proc node 1686) (-0.39252, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1687 (proc node 1687) (-0.396211, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1688 (proc node 1688) (-0.399859, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1689 (proc node 1689) (-0.403464, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1690 (proc node 1690) (-0.407026, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1691 (proc node 1691) (-0.410547, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1692 (proc node 1692) (-0.414027, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1693 (proc node 1693) (-0.417465, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1694 (proc node 1694) (-0.420864, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1695 (proc node 1695) (-0.424222, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1696 (proc node 1696) (-0.427541, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1697 (proc node 1697) (-0.430821, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1698 (proc node 1698) (-0.434063, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1699 (proc node 1699) (-0.437266, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1700 (proc node 1700) (-0.440432, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1701 (proc node 1701) (-0.443561, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1702 (proc node 1702) (-0.446653, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1703 (proc node 1703) (-0.449709, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1704 (proc node 1704) (-0.452729, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1705 (proc node 1705) (-0.455713, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1706 (proc node 1706) (-0.458663, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1707 (proc node 1707) (-0.461578, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1708 (proc node 1708) (-0.464458, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1709 (proc node 1709) (-0.467305, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1710 (proc node 1710) (-0.470118, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1711 (proc node 1711) (-0.472899, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1712 (proc node 1712) (-0.475647, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1713 (proc node 1713) (-0.478362, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1714 (proc node 1714) (-0.481046, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1715 (proc node 1715) (-0.483698, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1716 (proc node 1716) (-0.486319, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1717 (proc node 1717) (-0.488909, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1718 (proc node 1718) (-0.491469, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 1719 (proc node 1719) (-0.493999, 0.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 2309 (proc node 2309) (0.1, 0.055)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+ R_MESH2         gets   DY              (7) from NS 92
+
+At global node 2310 (proc node 2310) (-0.1, 0.055)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+ R_MESH2         gets   DY              (7) from NS 92
+
+At global node 2339 (proc node 2339) (-0.1, 0.035)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 2340 (proc node 2340) (-0.1, 0.0483333)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 2341 (proc node 2341) (-0.1, 0.0416667)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 2373 (proc node 2373) (0.105128, 0.0300016)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   DX              (6) from NS 91
+ R_MESH2         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2377 (proc node 2377) (0.1, 0.0350016)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2378 (proc node 2378) (0.1, 0.0416677)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2379 (proc node 2379) (0.1, 0.0483339)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2562 (proc node 2562) (0.4, 0.035627)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   CA              (27) from NS 100
+ R_MESH2         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2563 (proc node 2563) (0.397002, 0.035515)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2564 (proc node 2564) (0.393962, 0.0354027)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2565 (proc node 2565) (0.390879, 0.0352899)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2566 (proc node 2566) (0.387751, 0.0351767)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2567 (proc node 2567) (0.38458, 0.0350632)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2568 (proc node 2568) (0.381363, 0.0349494)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2569 (proc node 2569) (0.378101, 0.0348352)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2570 (proc node 2570) (0.374792, 0.0347208)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2571 (proc node 2571) (0.371437, 0.0346062)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2572 (proc node 2572) (0.368034, 0.0344914)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2573 (proc node 2573) (0.364582, 0.0343764)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2574 (proc node 2574) (0.361081, 0.0342614)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2575 (proc node 2575) (0.357531, 0.0341462)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2576 (proc node 2576) (0.353931, 0.0340311)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2577 (proc node 2577) (0.350279, 0.0339159)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2578 (proc node 2578) (0.346575, 0.0338009)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2579 (proc node 2579) (0.342819, 0.0336859)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2580 (proc node 2580) (0.339009, 0.0335711)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2581 (proc node 2581) (0.335146, 0.0334566)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2582 (proc node 2582) (0.331227, 0.0333423)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2583 (proc node 2583) (0.327253, 0.0332284)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2584 (proc node 2584) (0.323223, 0.0331149)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2585 (proc node 2585) (0.319135, 0.0330018)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2586 (proc node 2586) (0.314989, 0.0328893)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2587 (proc node 2587) (0.310785, 0.0327774)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2588 (proc node 2588) (0.30652, 0.0326661)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2589 (proc node 2589) (0.302195, 0.0325556)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2590 (proc node 2590) (0.297809, 0.0324459)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2591 (proc node 2591) (0.293361, 0.0323371)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2592 (proc node 2592) (0.288849, 0.0322293)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2593 (proc node 2593) (0.284273, 0.0321226)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2594 (proc node 2594) (0.279632, 0.032017)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2595 (proc node 2595) (0.274926, 0.0319127)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2596 (proc node 2596) (0.270152, 0.0318097)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2597 (proc node 2597) (0.265311, 0.0317082)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2598 (proc node 2598) (0.260401, 0.0316082)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2599 (proc node 2599) (0.255422, 0.0315099)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2600 (proc node 2600) (0.250371, 0.0314133)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2601 (proc node 2601) (0.245249, 0.0313187)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2602 (proc node 2602) (0.240055, 0.0312261)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2603 (proc node 2603) (0.234786, 0.0311355)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2604 (proc node 2604) (0.229443, 0.0310473)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2605 (proc node 2605) (0.224024, 0.0309614)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2606 (proc node 2606) (0.218528, 0.0308781)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2607 (proc node 2607) (0.212954, 0.0307975)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2608 (proc node 2608) (0.207301, 0.0307196)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2609 (proc node 2609) (0.201568, 0.0306448)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2610 (proc node 2610) (0.195753, 0.0305731)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2611 (proc node 2611) (0.189856, 0.0305046)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2612 (proc node 2612) (0.183875, 0.0304397)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2613 (proc node 2613) (0.177809, 0.0303784)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2614 (proc node 2614) (0.171657, 0.0303209)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2615 (proc node 2615) (0.165418, 0.0302675)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2616 (proc node 2616) (0.159091, 0.0302182)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2617 (proc node 2617) (0.152673, 0.0301734)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2618 (proc node 2618) (0.146165, 0.0301332)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2619 (proc node 2619) (0.139564, 0.0300978)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2620 (proc node 2620) (0.132869, 0.0300675)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2621 (proc node 2621) (0.12608, 0.0300425)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2622 (proc node 2622) (0.119194, 0.030023)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2623 (proc node 2623) (0.112211, 0.0300093)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 2624 (proc node 2624) (0.371697, 0)
+ R_MOMENTUM1     gets   VELO_SLIP       (18) from SS 99
+			VELO_NORMAL     (20) from SS 60
+ R_MOMENTUM2     gets   VELO_SLIP       (18) from SS 99
+			VELO_TANGENT    (19) from SS 60
+ R_MESH2         gets   GD_LINEAR       (29) from SS 60
+ R_SHELL_CURVATURE gets   SH_FLUID_STRESS (44) from SS 60
+ R_SHELL_TENSION gets   SH_FLUID_STRESS (44) from SS 60
+
+At global node 2680 (proc node 2680) (0.375697, 0)
+ R_MOMENTUM1     gets   U               (23) from NS 200
+ R_MOMENTUM2     gets   V               (24) from NS 200
+ R_MESH1         gets   CA              (28) from NS 200
+ R_MESH2         gets   GD_LINEAR       (29) from SS 60
+ R_SHELL_CURVATURE gets   SH_FLUID_STRESS (44) from SS 60
+ R_SHELL_TENSION gets   SH_FLUID_STRESS (44) from SS 60
+
+At global node 2681 (proc node 2681) (0.373697, 0)
+ R_MOMENTUM1     gets   VELO_SLIP       (18) from SS 99
+			VELO_NORMAL     (20) from SS 60
+ R_MOMENTUM2     gets   VELO_SLIP       (18) from SS 99
+			VELO_TANGENT    (19) from SS 60
+ R_MESH2         gets   GD_LINEAR       (29) from SS 60
+ R_SHELL_CURVATURE gets   SH_FLUID_STRESS (44) from SS 60
+ R_SHELL_TENSION gets   SH_FLUID_STRESS (44) from SS 60
+
+At global node 3093 (proc node 3093) (0.1, 0.43)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3094 (proc node 3094) (0.1, 0.0579998)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3095 (proc node 3095) (0.1, 0.0611405)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3096 (proc node 3096) (0.1, 0.0644286)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3097 (proc node 3097) (0.1, 0.067871)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3098 (proc node 3098) (0.1, 0.0714752)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3099 (proc node 3099) (0.1, 0.0752485)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3100 (proc node 3100) (0.1, 0.079199)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3101 (proc node 3101) (0.1, 0.083335)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3102 (proc node 3102) (0.1, 0.0876651)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3103 (proc node 3103) (0.1, 0.0921986)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3104 (proc node 3104) (0.1, 0.096945)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3105 (proc node 3105) (0.1, 0.101914)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3106 (proc node 3106) (0.1, 0.107117)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3107 (proc node 3107) (0.1, 0.112563)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3108 (proc node 3108) (0.1, 0.118266)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3109 (proc node 3109) (0.1, 0.124236)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3110 (proc node 3110) (0.1, 0.130487)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3111 (proc node 3111) (0.1, 0.137031)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3112 (proc node 3112) (0.1, 0.143882)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3113 (proc node 3113) (0.1, 0.151055)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3114 (proc node 3114) (0.1, 0.158564)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3115 (proc node 3115) (0.1, 0.166427)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3116 (proc node 3116) (0.1, 0.174658)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3117 (proc node 3117) (0.1, 0.183276)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3118 (proc node 3118) (0.1, 0.192299)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3119 (proc node 3119) (0.1, 0.201745)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3120 (proc node 3120) (0.1, 0.211634)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3121 (proc node 3121) (0.1, 0.221988)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3122 (proc node 3122) (0.1, 0.232829)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3123 (proc node 3123) (0.1, 0.244178)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3124 (proc node 3124) (0.1, 0.25606)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3125 (proc node 3125) (0.1, 0.268499)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3126 (proc node 3126) (0.1, 0.281523)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3127 (proc node 3127) (0.1, 0.295159)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3128 (proc node 3128) (0.1, 0.309434)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3129 (proc node 3129) (0.1, 0.32438)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3130 (proc node 3130) (0.1, 0.340028)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3131 (proc node 3131) (0.1, 0.35641)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3132 (proc node 3132) (0.1, 0.373561)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3133 (proc node 3133) (0.1, 0.391518)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3134 (proc node 3134) (0.1, 0.410318)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 3135 (proc node 3135) (-0.1, 0.43)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3146 (proc node 3146) (-0.1, 0.410318)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3147 (proc node 3147) (-0.1, 0.391518)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3148 (proc node 3148) (-0.1, 0.373561)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3149 (proc node 3149) (-0.1, 0.35641)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3150 (proc node 3150) (-0.1, 0.340028)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3151 (proc node 3151) (-0.1, 0.32438)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3152 (proc node 3152) (-0.1, 0.309434)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3153 (proc node 3153) (-0.1, 0.295159)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3154 (proc node 3154) (-0.1, 0.281523)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3155 (proc node 3155) (-0.1, 0.268499)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3156 (proc node 3156) (-0.1, 0.25606)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3157 (proc node 3157) (-0.1, 0.244178)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3158 (proc node 3158) (-0.1, 0.232829)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3159 (proc node 3159) (-0.1, 0.221988)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3160 (proc node 3160) (-0.1, 0.211634)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3161 (proc node 3161) (-0.1, 0.201745)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3162 (proc node 3162) (-0.1, 0.192299)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3163 (proc node 3163) (-0.1, 0.183276)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3164 (proc node 3164) (-0.1, 0.174658)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3165 (proc node 3165) (-0.1, 0.166427)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3166 (proc node 3166) (-0.1, 0.158564)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3167 (proc node 3167) (-0.1, 0.151055)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3168 (proc node 3168) (-0.1, 0.143882)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3169 (proc node 3169) (-0.1, 0.137031)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3170 (proc node 3170) (-0.1, 0.130487)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3171 (proc node 3171) (-0.1, 0.124236)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3172 (proc node 3172) (-0.1, 0.118266)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3173 (proc node 3173) (-0.1, 0.112563)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3174 (proc node 3174) (-0.1, 0.107117)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3175 (proc node 3175) (-0.1, 0.101914)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3176 (proc node 3176) (-0.1, 0.096945)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3177 (proc node 3177) (-0.1, 0.0921986)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3178 (proc node 3178) (-0.1, 0.0876651)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3179 (proc node 3179) (-0.1, 0.083335)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3180 (proc node 3180) (-0.1, 0.079199)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3181 (proc node 3181) (-0.1, 0.0752485)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3182 (proc node 3182) (-0.1, 0.0714752)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3183 (proc node 3183) (-0.1, 0.067871)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3184 (proc node 3184) (-0.1, 0.0644286)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3185 (proc node 3185) (-0.1, 0.0611405)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 3186 (proc node 3186) (-0.1, 0.0579998)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4017 (proc node 4017) (0.1, 2.03)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   DX              (16) from NS 20
+ R_MESH2         gets   DY              (17) from NS 20
+
+At global node 4018 (proc node 4018) (0.1, 0.45)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4019 (proc node 4019) (0.1, 0.47)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4020 (proc node 4020) (0.1, 0.49)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4021 (proc node 4021) (0.1, 0.51)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4022 (proc node 4022) (0.1, 0.53)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4023 (proc node 4023) (0.1, 0.55)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4024 (proc node 4024) (0.1, 0.57)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4025 (proc node 4025) (0.1, 0.59)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4026 (proc node 4026) (0.1, 0.61)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4027 (proc node 4027) (0.1, 0.63)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4028 (proc node 4028) (0.1, 0.65)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4029 (proc node 4029) (0.1, 0.67)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4030 (proc node 4030) (0.1, 0.69)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4031 (proc node 4031) (0.1, 0.71)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4032 (proc node 4032) (0.1, 0.73)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4033 (proc node 4033) (0.1, 0.75)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4034 (proc node 4034) (0.1, 0.77)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4035 (proc node 4035) (0.1, 0.79)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4036 (proc node 4036) (0.1, 0.81)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4037 (proc node 4037) (0.1, 0.83)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4038 (proc node 4038) (0.1, 0.85)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4039 (proc node 4039) (0.1, 0.87)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4040 (proc node 4040) (0.1, 0.89)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4041 (proc node 4041) (0.1, 0.91)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4042 (proc node 4042) (0.1, 0.93)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4043 (proc node 4043) (0.1, 0.95)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4044 (proc node 4044) (0.1, 0.97)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4045 (proc node 4045) (0.1, 0.99)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4046 (proc node 4046) (0.1, 1.01)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4047 (proc node 4047) (0.1, 1.03)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4048 (proc node 4048) (0.1, 1.05)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4049 (proc node 4049) (0.1, 1.07)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4050 (proc node 4050) (0.1, 1.09)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4051 (proc node 4051) (0.1, 1.11)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4052 (proc node 4052) (0.1, 1.13)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4053 (proc node 4053) (0.1, 1.15)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4054 (proc node 4054) (0.1, 1.17)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4055 (proc node 4055) (0.1, 1.19)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4056 (proc node 4056) (0.1, 1.21)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4057 (proc node 4057) (0.1, 1.23)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4058 (proc node 4058) (0.1, 1.25)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4059 (proc node 4059) (0.1, 1.27)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4060 (proc node 4060) (0.1, 1.29)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4061 (proc node 4061) (0.1, 1.31)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4062 (proc node 4062) (0.1, 1.33)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4063 (proc node 4063) (0.1, 1.35)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4064 (proc node 4064) (0.1, 1.37)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4065 (proc node 4065) (0.1, 1.39)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4066 (proc node 4066) (0.1, 1.41)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4067 (proc node 4067) (0.1, 1.43)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4068 (proc node 4068) (0.1, 1.45)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4069 (proc node 4069) (0.1, 1.47)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4070 (proc node 4070) (0.1, 1.49)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4071 (proc node 4071) (0.1, 1.51)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4072 (proc node 4072) (0.1, 1.53)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4073 (proc node 4073) (0.1, 1.55)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4074 (proc node 4074) (0.1, 1.57)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4075 (proc node 4075) (0.1, 1.59)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4076 (proc node 4076) (0.1, 1.61)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4077 (proc node 4077) (0.1, 1.63)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4078 (proc node 4078) (0.1, 1.65)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4079 (proc node 4079) (0.1, 1.67)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4080 (proc node 4080) (0.1, 1.69)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4081 (proc node 4081) (0.1, 1.71)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4082 (proc node 4082) (0.1, 1.73)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4083 (proc node 4083) (0.1, 1.75)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4084 (proc node 4084) (0.1, 1.77)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4085 (proc node 4085) (0.1, 1.79)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4086 (proc node 4086) (0.1, 1.81)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4087 (proc node 4087) (0.1, 1.83)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4088 (proc node 4088) (0.1, 1.85)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4089 (proc node 4089) (0.1, 1.87)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4090 (proc node 4090) (0.1, 1.89)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4091 (proc node 4091) (0.1, 1.91)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4092 (proc node 4092) (0.1, 1.93)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4093 (proc node 4093) (0.1, 1.95)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4094 (proc node 4094) (0.1, 1.97)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4095 (proc node 4095) (0.1, 1.99)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4096 (proc node 4096) (0.1, 2.01)
+ R_MOMENTUM1     gets   U               (9) from NS 10
+ R_MOMENTUM2     gets   V               (10) from NS 10
+ R_MESH1         gets   GD_LINEAR       (3) from SS 10
+			GD_TABLE        (4) from SS 10
+
+At global node 4097 (proc node 4097) (-0.1, 2.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   DX              (16) from NS 20
+ R_MESH2         gets   DY              (17) from NS 20
+
+At global node 4098 (proc node 4098) (0.0818182, 2.03)
+ R_MOMENTUM2     gets   GD_LINEAR       (13) from SS 20
+			GD_PARAB        (14) from SS 20
+ R_MESH1         gets   DX              (16) from NS 20
+ R_MESH2         gets   DY              (17) from NS 20
+
+At global node 4099 (proc node 4099) (0.0636364, 2.03)
+ R_MOMENTUM2     gets   GD_LINEAR       (13) from SS 20
+			GD_PARAB        (14) from SS 20
+ R_MESH1         gets   DX              (16) from NS 20
+ R_MESH2         gets   DY              (17) from NS 20
+
+At global node 4100 (proc node 4100) (0.0454545, 2.03)
+ R_MOMENTUM2     gets   GD_LINEAR       (13) from SS 20
+			GD_PARAB        (14) from SS 20
+ R_MESH1         gets   DX              (16) from NS 20
+ R_MESH2         gets   DY              (17) from NS 20
+
+At global node 4101 (proc node 4101) (0.0272727, 2.03)
+ R_MOMENTUM2     gets   GD_LINEAR       (13) from SS 20
+			GD_PARAB        (14) from SS 20
+ R_MESH1         gets   DX              (16) from NS 20
+ R_MESH2         gets   DY              (17) from NS 20
+
+At global node 4102 (proc node 4102) (0.00909091, 2.03)
+ R_MOMENTUM2     gets   GD_LINEAR       (13) from SS 20
+			GD_PARAB        (14) from SS 20
+ R_MESH1         gets   DX              (16) from NS 20
+ R_MESH2         gets   DY              (17) from NS 20
+
+At global node 4103 (proc node 4103) (-0.00909091, 2.03)
+ R_MOMENTUM2     gets   GD_LINEAR       (13) from SS 20
+			GD_PARAB        (14) from SS 20
+ R_MESH1         gets   DX              (16) from NS 20
+ R_MESH2         gets   DY              (17) from NS 20
+
+At global node 4104 (proc node 4104) (-0.0272727, 2.03)
+ R_MOMENTUM2     gets   GD_LINEAR       (13) from SS 20
+			GD_PARAB        (14) from SS 20
+ R_MESH1         gets   DX              (16) from NS 20
+ R_MESH2         gets   DY              (17) from NS 20
+
+At global node 4105 (proc node 4105) (-0.0454545, 2.03)
+ R_MOMENTUM2     gets   GD_LINEAR       (13) from SS 20
+			GD_PARAB        (14) from SS 20
+ R_MESH1         gets   DX              (16) from NS 20
+ R_MESH2         gets   DY              (17) from NS 20
+
+At global node 4106 (proc node 4106) (-0.0636364, 2.03)
+ R_MOMENTUM2     gets   GD_LINEAR       (13) from SS 20
+			GD_PARAB        (14) from SS 20
+ R_MESH1         gets   DX              (16) from NS 20
+ R_MESH2         gets   DY              (17) from NS 20
+
+At global node 4107 (proc node 4107) (-0.0818182, 2.03)
+ R_MOMENTUM2     gets   GD_LINEAR       (13) from SS 20
+			GD_PARAB        (14) from SS 20
+ R_MESH1         gets   DX              (16) from NS 20
+ R_MESH2         gets   DY              (17) from NS 20
+
+At global node 4108 (proc node 4108) (-0.1, 2.01)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4109 (proc node 4109) (-0.1, 1.99)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4110 (proc node 4110) (-0.1, 1.97)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4111 (proc node 4111) (-0.1, 1.95)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4112 (proc node 4112) (-0.1, 1.93)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4113 (proc node 4113) (-0.1, 1.91)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4114 (proc node 4114) (-0.1, 1.89)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4115 (proc node 4115) (-0.1, 1.87)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4116 (proc node 4116) (-0.1, 1.85)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4117 (proc node 4117) (-0.1, 1.83)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4118 (proc node 4118) (-0.1, 1.81)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4119 (proc node 4119) (-0.1, 1.79)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4120 (proc node 4120) (-0.1, 1.77)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4121 (proc node 4121) (-0.1, 1.75)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4122 (proc node 4122) (-0.1, 1.73)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4123 (proc node 4123) (-0.1, 1.71)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4124 (proc node 4124) (-0.1, 1.69)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4125 (proc node 4125) (-0.1, 1.67)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4126 (proc node 4126) (-0.1, 1.65)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4127 (proc node 4127) (-0.1, 1.63)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4128 (proc node 4128) (-0.1, 1.61)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4129 (proc node 4129) (-0.1, 1.59)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4130 (proc node 4130) (-0.1, 1.57)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4131 (proc node 4131) (-0.1, 1.55)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4132 (proc node 4132) (-0.1, 1.53)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4133 (proc node 4133) (-0.1, 1.51)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4134 (proc node 4134) (-0.1, 1.49)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4135 (proc node 4135) (-0.1, 1.47)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4136 (proc node 4136) (-0.1, 1.45)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4137 (proc node 4137) (-0.1, 1.43)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4138 (proc node 4138) (-0.1, 1.41)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4139 (proc node 4139) (-0.1, 1.39)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4140 (proc node 4140) (-0.1, 1.37)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4141 (proc node 4141) (-0.1, 1.35)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4142 (proc node 4142) (-0.1, 1.33)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4143 (proc node 4143) (-0.1, 1.31)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4144 (proc node 4144) (-0.1, 1.29)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4145 (proc node 4145) (-0.1, 1.27)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4146 (proc node 4146) (-0.1, 1.25)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4147 (proc node 4147) (-0.1, 1.23)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4148 (proc node 4148) (-0.1, 1.21)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4149 (proc node 4149) (-0.1, 1.19)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4150 (proc node 4150) (-0.1, 1.17)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4151 (proc node 4151) (-0.1, 1.15)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4152 (proc node 4152) (-0.1, 1.13)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4153 (proc node 4153) (-0.1, 1.11)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4154 (proc node 4154) (-0.1, 1.09)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4155 (proc node 4155) (-0.1, 1.07)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4156 (proc node 4156) (-0.1, 1.05)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4157 (proc node 4157) (-0.1, 1.03)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4158 (proc node 4158) (-0.1, 1.01)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4159 (proc node 4159) (-0.1, 0.99)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4160 (proc node 4160) (-0.1, 0.97)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4161 (proc node 4161) (-0.1, 0.95)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4162 (proc node 4162) (-0.1, 0.93)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4163 (proc node 4163) (-0.1, 0.91)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4164 (proc node 4164) (-0.1, 0.89)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4165 (proc node 4165) (-0.1, 0.87)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4166 (proc node 4166) (-0.1, 0.85)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4167 (proc node 4167) (-0.1, 0.83)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4168 (proc node 4168) (-0.1, 0.81)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4169 (proc node 4169) (-0.1, 0.79)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4170 (proc node 4170) (-0.1, 0.77)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4171 (proc node 4171) (-0.1, 0.75)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4172 (proc node 4172) (-0.1, 0.73)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4173 (proc node 4173) (-0.1, 0.71)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4174 (proc node 4174) (-0.1, 0.69)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4175 (proc node 4175) (-0.1, 0.67)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4176 (proc node 4176) (-0.1, 0.65)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4177 (proc node 4177) (-0.1, 0.63)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4178 (proc node 4178) (-0.1, 0.61)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4179 (proc node 4179) (-0.1, 0.59)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4180 (proc node 4180) (-0.1, 0.57)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4181 (proc node 4181) (-0.1, 0.55)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4182 (proc node 4182) (-0.1, 0.53)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4183 (proc node 4183) (-0.1, 0.51)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4184 (proc node 4184) (-0.1, 0.49)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4185 (proc node 4185) (-0.1, 0.47)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+
+At global node 4186 (proc node 4186) (-0.1, 0.45)
+ R_MOMENTUM1     gets   U               (11) from NS 30
+ R_MOMENTUM2     gets   V               (12) from NS 30
+ R_MESH1         gets   GD_LINEAR       (0) from SS 30
+			GD_TABLE        (1) from SS 30
+

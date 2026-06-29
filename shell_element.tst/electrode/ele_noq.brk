@@ -1,0 +1,73 @@
+################################################################################
+# brkfix file for electrode problem with shell surface charge
+
+# Bottom solid insulator
+1		# Element block number
+1		# Number of basic eqnvars
+28 1 1 1	# Potential (V)
+
+# Variable / equation interactions
+#	U	 	Equation	Elem
+	1	 	# Potential 	Q1
+
+4		# Number of nodes / element in this block
+28		# Node 1
+28		# Node 2
+28		# Node 3
+28		# Node 4
+
+# Top solid insulator
+2		# Element block number
+1		# Number of basic eqnvars
+28 1 1 1	# Potential (V)
+
+# Variable / equation interactions
+#	U	 	Equation	Elem
+	1	 	# Potential 	Q1
+
+4		# Number of nodes / element in this block
+28		# Node 1
+28		# Node 2
+28		# Node 3
+28		# Node 4
+
+# Leaky dielectric fluid
+3		# Element block number
+4		# Number of basic eqnvars
+ 0 2 1 1	# Momentum (U)
+ 5 2 1 1	# Mesh displacement (D)
+ 9 1 1 1	# Continuity / pressure (P)
+28 1 1 1	# Potential (V)
+
+# Variable / equation interactions
+#   U   D   P   V       Equation        Elem
+    1   1   1   1       # Momentum (U)
+    1   1   0   0       # Mesh displacement (D)
+    1   1   0   0       # Continuity (P)
+    1   1   0   1       # Potential (V)
+
+4		# Number of nodes / element in this block
+0 5 9 28        # Node 1
+0 5 9 28        # Node 2
+0 5 9 28        # Node 3
+0 5 9 28        # Node 4
+
+# Ambient gas above fluid
+4		# Element block number
+2		# Number of basic eqnvars
+ 5 2 1 1	# Mesh displacement (D)
+28 1 1 1	# Potential (V)
+
+# Variable / equation interactions
+#   D       V           Equation        Elem
+    1       0           # Mesh displacement (D)
+    1       1           # Potential (V)
+
+4		# Number of nodes / element in this block
+5 28            # Node 1
+5 28            # Node 2
+5 28            # Node 3
+5 28            # Node 4
+
+################################################################################
+################################################################################

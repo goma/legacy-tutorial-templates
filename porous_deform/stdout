@@ -1,0 +1,14 @@
+4.6.0
+Warning: Time step error prefers 1 flt 8 ints
+Best guess:   d=0, v=1, T=1, y=1, P=0, S=1, V=0, sd=0
+
+
+
+Initial guess read from "contin.exoII" ...
+Nodal variable DMX found in exoII database - reading.
+Nodal variable DMY found in exoII database - reading.
+Nodal variable P_LIQ found in exoII database - reading.
+Nodal variable P_POR found in exoII database - reading.
+
+-done
+

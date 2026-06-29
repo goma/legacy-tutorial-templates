@@ -1,0 +1,1098 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 1 (proc node 1) (0.5, 2)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 2 (proc node 2) (-0.5, 2)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 3 (proc node 3) (0.5, 3)
+ R_MOMENTUM1     gets   U               (2) from NS 1
+ R_MOMENTUM2     gets   GD_LINEAR       (0) from SS 1
+			GD_PARAB        (1) from SS 1
+
+At global node 4 (proc node 4) (-0.5, 3)
+ R_MOMENTUM1     gets   U               (2) from NS 1
+ R_MOMENTUM2     gets   GD_LINEAR       (0) from SS 1
+			GD_PARAB        (1) from SS 1
+
+At global node 5 (proc node 5) (-0.5, 1)
+ R_MOMENTUM1     gets   U               (14) from NS 100
+ R_MOMENTUM2     gets   V               (15) from NS 100
+
+At global node 6 (proc node 6) (-3, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   V               (3) from NS 50
+
+At global node 7 (proc node 7) (-3, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   V               (3) from NS 50
+
+At global node 8 (proc node 8) (3, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   V               (4) from NS 60
+
+At global node 9 (proc node 9) (3, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   V               (4) from NS 60
+
+At global node 10 (proc node 10) (0.5, 1)
+ R_MOMENTUM1     gets   U               (16) from NS 200
+ R_MOMENTUM2     gets   V               (17) from NS 200
+
+At global node 20 (proc node 20) (-0.5, 1.9)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 21 (proc node 21) (-0.5, 1.8)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 22 (proc node 22) (-0.5, 1.7)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 23 (proc node 23) (-0.5, 1.6)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 24 (proc node 24) (-0.5, 1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 25 (proc node 25) (-0.5, 1.4)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 26 (proc node 26) (-0.5, 1.3)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 27 (proc node 27) (-0.5, 1.2)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 28 (proc node 28) (-0.5, 1.1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 29 (proc node 29) (-0.596154, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 30 (proc node 30) (-0.692308, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 31 (proc node 31) (-0.788462, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 32 (proc node 32) (-0.884615, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 33 (proc node 33) (-0.980769, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 34 (proc node 34) (-1.07692, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 35 (proc node 35) (-1.17308, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 36 (proc node 36) (-1.26923, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 37 (proc node 37) (-1.36538, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 38 (proc node 38) (-1.46154, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 39 (proc node 39) (-1.55769, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 40 (proc node 40) (-1.65385, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 41 (proc node 41) (-1.75, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 42 (proc node 42) (-1.84615, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 43 (proc node 43) (-1.94231, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 44 (proc node 44) (-2.03846, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 45 (proc node 45) (-2.13462, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 46 (proc node 46) (-2.23077, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 47 (proc node 47) (-2.32692, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 48 (proc node 48) (-2.42308, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 49 (proc node 49) (-2.51923, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 50 (proc node 50) (-2.61538, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 51 (proc node 51) (-2.71154, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 52 (proc node 52) (-2.80769, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 53 (proc node 53) (-2.90385, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 63 (proc node 63) (-2.90323, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 64 (proc node 64) (-2.80645, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 65 (proc node 65) (-2.70968, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 66 (proc node 66) (-2.6129, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 67 (proc node 67) (-2.51613, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 68 (proc node 68) (-2.41935, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 69 (proc node 69) (-2.32258, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 70 (proc node 70) (-2.22581, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 71 (proc node 71) (-2.12903, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 72 (proc node 72) (-2.03226, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 73 (proc node 73) (-1.93548, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 74 (proc node 74) (-1.83871, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 75 (proc node 75) (-1.74194, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 76 (proc node 76) (-1.64516, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 77 (proc node 77) (-1.54839, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 78 (proc node 78) (-1.45161, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 79 (proc node 79) (-1.35484, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 80 (proc node 80) (-1.25806, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 81 (proc node 81) (-1.16129, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 82 (proc node 82) (-1.06452, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 83 (proc node 83) (-0.967742, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 84 (proc node 84) (-0.870968, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 85 (proc node 85) (-0.774194, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 86 (proc node 86) (-0.677419, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 87 (proc node 87) (-0.580645, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 88 (proc node 88) (-0.483871, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 89 (proc node 89) (-0.387097, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 90 (proc node 90) (-0.290323, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 91 (proc node 91) (-0.193548, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 92 (proc node 92) (-0.0967742, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 93 (proc node 93) (0, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 94 (proc node 94) (0.0967742, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 95 (proc node 95) (0.193548, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 96 (proc node 96) (0.290323, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 97 (proc node 97) (0.387097, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 98 (proc node 98) (0.483871, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 99 (proc node 99) (0.580645, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 100 (proc node 100) (0.677419, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 101 (proc node 101) (0.774194, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 102 (proc node 102) (0.870968, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 103 (proc node 103) (0.967742, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 104 (proc node 104) (1.06452, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 105 (proc node 105) (1.16129, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 106 (proc node 106) (1.25806, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 107 (proc node 107) (1.35484, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 108 (proc node 108) (1.45161, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 109 (proc node 109) (1.54839, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 110 (proc node 110) (1.64516, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 111 (proc node 111) (1.74194, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 112 (proc node 112) (1.83871, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 113 (proc node 113) (1.93548, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 114 (proc node 114) (2.03226, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 115 (proc node 115) (2.12903, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 116 (proc node 116) (2.22581, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 117 (proc node 117) (2.32258, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 118 (proc node 118) (2.41935, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 119 (proc node 119) (2.51613, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 120 (proc node 120) (2.6129, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 121 (proc node 121) (2.70968, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 122 (proc node 122) (2.80645, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 123 (proc node 123) (2.90323, 0)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (11) from SS 40
+			VELO_NORMAL     (13) from SS 40
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (11) from SS 40
+
+At global node 133 (proc node 133) (2.90385, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 134 (proc node 134) (2.80769, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 135 (proc node 135) (2.71154, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 136 (proc node 136) (2.61538, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 137 (proc node 137) (2.51923, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 138 (proc node 138) (2.42308, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 139 (proc node 139) (2.32692, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 140 (proc node 140) (2.23077, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 141 (proc node 141) (2.13462, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 142 (proc node 142) (2.03846, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 143 (proc node 143) (1.94231, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 144 (proc node 144) (1.84615, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 145 (proc node 145) (1.75, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 146 (proc node 146) (1.65385, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 147 (proc node 147) (1.55769, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 148 (proc node 148) (1.46154, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 149 (proc node 149) (1.36538, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 150 (proc node 150) (1.26923, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 151 (proc node 151) (1.17308, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 152 (proc node 152) (1.07692, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 153 (proc node 153) (0.980769, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 154 (proc node 154) (0.884615, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 155 (proc node 155) (0.788462, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 156 (proc node 156) (0.692308, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 157 (proc node 157) (0.596154, 1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 158 (proc node 158) (0.5, 1.1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 159 (proc node 159) (0.5, 1.2)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 160 (proc node 160) (0.5, 1.3)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 161 (proc node 161) (0.5, 1.4)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 162 (proc node 162) (0.5, 1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 163 (proc node 163) (0.5, 1.6)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 164 (proc node 164) (0.5, 1.7)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 165 (proc node 165) (0.5, 1.8)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 166 (proc node 166) (0.5, 1.9)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 806 (proc node 806) (0.5, 2.1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 807 (proc node 807) (0.5, 2.2)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 808 (proc node 808) (0.5, 2.3)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 809 (proc node 809) (0.5, 2.4)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 810 (proc node 810) (0.5, 2.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 811 (proc node 811) (0.5, 2.6)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 812 (proc node 812) (0.5, 2.7)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 813 (proc node 813) (0.5, 2.8)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 814 (proc node 814) (0.5, 2.9)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			VELO_NORMAL     (10) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (8) from SS 20
+			WETTING_SPEED_LINEAR (9) from SS 20
+			WETTING_SPEED_LINEAR (12) from SS 20
+
+At global node 815 (proc node 815) (0.4, 3)
+ R_MOMENTUM1     gets   U               (2) from NS 1
+ R_MOMENTUM2     gets   GD_LINEAR       (0) from SS 1
+			GD_PARAB        (1) from SS 1
+
+At global node 816 (proc node 816) (0.3, 3)
+ R_MOMENTUM1     gets   U               (2) from NS 1
+ R_MOMENTUM2     gets   GD_LINEAR       (0) from SS 1
+			GD_PARAB        (1) from SS 1
+
+At global node 817 (proc node 817) (0.2, 3)
+ R_MOMENTUM1     gets   U               (2) from NS 1
+ R_MOMENTUM2     gets   GD_LINEAR       (0) from SS 1
+			GD_PARAB        (1) from SS 1
+
+At global node 818 (proc node 818) (0.1, 3)
+ R_MOMENTUM1     gets   U               (2) from NS 1
+ R_MOMENTUM2     gets   GD_LINEAR       (0) from SS 1
+			GD_PARAB        (1) from SS 1
+
+At global node 819 (proc node 819) (0, 3)
+ R_MOMENTUM1     gets   U               (2) from NS 1
+ R_MOMENTUM2     gets   GD_LINEAR       (0) from SS 1
+			GD_PARAB        (1) from SS 1
+
+At global node 820 (proc node 820) (-0.1, 3)
+ R_MOMENTUM1     gets   U               (2) from NS 1
+ R_MOMENTUM2     gets   GD_LINEAR       (0) from SS 1
+			GD_PARAB        (1) from SS 1
+
+At global node 821 (proc node 821) (-0.2, 3)
+ R_MOMENTUM1     gets   U               (2) from NS 1
+ R_MOMENTUM2     gets   GD_LINEAR       (0) from SS 1
+			GD_PARAB        (1) from SS 1
+
+At global node 822 (proc node 822) (-0.3, 3)
+ R_MOMENTUM1     gets   U               (2) from NS 1
+ R_MOMENTUM2     gets   GD_LINEAR       (0) from SS 1
+			GD_PARAB        (1) from SS 1
+
+At global node 823 (proc node 823) (-0.4, 3)
+ R_MOMENTUM1     gets   U               (2) from NS 1
+ R_MOMENTUM2     gets   GD_LINEAR       (0) from SS 1
+			GD_PARAB        (1) from SS 1
+
+At global node 824 (proc node 824) (-0.5, 2.9)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 825 (proc node 825) (-0.5, 2.8)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 826 (proc node 826) (-0.5, 2.7)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 827 (proc node 827) (-0.5, 2.6)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 828 (proc node 828) (-0.5, 2.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 829 (proc node 829) (-0.5, 2.4)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 830 (proc node 830) (-0.5, 2.3)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 831 (proc node 831) (-0.5, 2.2)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+
+At global node 832 (proc node 832) (-0.5, 2.1)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+			VELO_NORMAL     (7) from SS 10
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (5) from SS 10
+			WETTING_SPEED_LINEAR (6) from SS 10
+

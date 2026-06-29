@@ -1,0 +1,33 @@
+## /net/sass2248/usr/local/eng_sci/cubit/bin/cubit_SUN.5.0_exe
+## Cubit Version 5.0-01091
+## Revised 04/01/2001 03:02:57 AM
+## Running 04/12/2001 12:36:48 PM
+## Command Options:
+## -warning = On
+## -information = On
+## mesh.jou 
+brick x 3 y 3.0 z 0.5
+$create cylinder height 0.5 radius 1.00 
+$body 2 move 0 -1.0 0
+list body 
+hidden
+
+surface 1 size 0.1
+$surface 9 size 0.1
+surface all scheme auto 
+mesh surface 1 9
+block 1 surface 1
+$block 2 surface 9 
+nodeset 1 curve 14 
+sideset 1 curve 14
+nodeset 2 curve 4
+sideset 2 curve 4
+nodeset 3 curve 3
+sideset 3 curve 3
+nodeset 4 curve 2
+sideset 4 curve 2
+nodeset 5 curve 1
+sideset 5 curve 1
+
+block 1 2 element type quad9 
+export genesis "drop.gen" 

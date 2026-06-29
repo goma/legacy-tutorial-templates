@@ -1,0 +1,101 @@
+$ Aprepro (Revision: 2.08) Fri Oct 23 10:34:54 2009
+$ Thermo-Physical Properties  (all units mks)
+$
+$ Base viscosity 			0.01
+$ density 				1000
+$ surface tension			0.03
+$ gravity 				9.8
+$
+$
+$ GEOMETRY AND OPERATING CONDITIONS (MKS) 
+$ gap (leading edge to substrate)        0.0005
+$ blade thickness                        0.002
+$ final thickness guess for geometry     0.0005
+$ bevel angle of blade tip		 0.9817477042 0.9817477042
+$ angle of blade face with gravity 	 0.3141592654 0.3141592654
+$ length of outflow plane                0.015
+$ height of open boundary                0.006
+$ distance from tip to inflow bndry	 0.005
+$ substrate thickness (for penetration)  0.0004
+$ webspeed				 0.1
+
+$
+$  MESH PARAMETERS
+$
+$7
+$7
+$4
+$9
+$6
+$6
+$3
+$5
+Point	10	-0.005	-0.0004
+Point	11	-0	-0.0004
+Point	12	0.001924910473	-0.0004
+Point	13	0.015	-0.0004
+Point	20	-0.005	0
+Point	21	-0	0
+Point	22	0.001924910473	0
+Point	23	0.015	0
+Point	30	-0.005	0.0005
+Point	31	0	0.0005
+Point	32	0.001924910473 0.0005428808997
+$$$$ 0.001924910473 0.0005428808997
+ Point   33	0.015	0.0005
+Point   40      -0.005	0.006
+Point   41	-0.001787058329 0.006
+
+$ Kramers rule for the solution of two equations and two unknowns
+$ is needed for the input of the line segments to salsa.
+$
+Line	10	STR	10	11	0	9 0.8
+Line	11	STR	11	12	0	7 1.
+Line	12	STR	12	13	0	7 1.2
+
+Line	20	STR	20	21	0	9 0.8
+Line	21	STR	21	22	0	7 1.
+Line	22	STR	22	23	0	7 1.2
+Line	40	STR	40	41	0	6 1.0
+Line	31	STR	31	32	0	7 1.
+Line	32	STR	32	33	0	7 1.2
+Line	100	STR	10	20	0	3 1.
+Line	110	STR	20	40	0	6 1.
+Line	120	STR	41	31	0	5 0.8
+Line    200     STR     31      21      0       4 1.
+Line    210     STR     32      22      0       4 1
+Line    220     STR     33      23      0       4 1
+Line    240     STR     23      13      0       3 1
+
+$$REGION  4 2 -100 -10 -11 -12 -240  -22 -21 -20
+REGION  1 1 -20 -200 -120 -40 -110
+REGION  2 1 -200 -21 -210 -31
+REGION  3 1 -210 -22 -220 -32
+
+BODY 1 2 3 
+
+SCHEME 1 X
+SCHEME 2 M
+SCHEME 3 M
+SCHEME 4 M
+
+POINBC 100 32
+POINBC 200 33
+
+NODEBC 2 20 21 22
+NODEBC 3 110
+NODEBC 4 40
+NODEBC 5 120
+NODEBC 6 31
+NODEBC 8 220
+
+ELEMBC 2 20 21 22
+ELEMBC 3 110
+ELEMBC 4 40
+ELEMBC 5 120
+ELEMBC 6 31
+ELEMBC 7 32
+ELEMBC 8 220
+
+
+EXIT

@@ -1,0 +1,10 @@
+For remesh
+mapvar
+time 6
+map 2 to 2
+map 1 to 1
+search 0.2 (because default leaves noisy dmx_rs field)
+
+Don't compress too far before remeshing
+Make sure pseudo-solid lames are the same for liquid and solid
+and forget all that contact line rot.

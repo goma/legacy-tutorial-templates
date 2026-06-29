@@ -1,0 +1,149 @@
+{include(geometry)}
+
+------------------------------------------------------------
+                 FEM File Specifications
+------------------------------------------------------------
+FEM file                         = knife.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results       = no
+------------------------------------------------------------
+                 General Specifications
+------------------------------------------------------------
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0
+Initial Guess                    = read
+------------------------------------------------------------
+                 Time Integration Specifications
+------------------------------------------------------------
+Time integration                 = steady
+delta_t                          = 5.0e-7
+Maximum number of time steps     = 1000
+Maximum time                     = 10.0e+0
+Minimum time step                = 1.e-9
+Time step parameter              = 0.
+Time step error                  = 0.002  1  0  0  1  0
+Printing Frequency               = 5
+------------------------------------------------------------
+                 Solver Specifications
+------------------------------------------------------------
+Solution Algorithm               = umf
+Polynomial                       = LS,1
+Size of Krylov subspace          = 64
+Orthogonalization                = classical
+Maximum Linear Solve Iterations  = 1000
+Number of Newton Iterations      = 10
+Newton correction factor         = 1
+Normalized Residual Tolerance    = 1.0e-13
+Residual Ratio Tolerance         = 1.0e-13
+------------------------------------------------------------
+	Boundary Condition Specifications                 
+------------------------------------------------------------
+-------------------------------------------------------------
+             Related SS bc's on position
+-------------------------------------------------------------
+$ SET c's to zero for 2D problem 
+$   {c1=0} {c2=0} {c3=0} {c4=0} {c5=0} {c6=0} {c7=0} {c8=0}
+$
+$ Calculate coefficients for general equation a*x + b*y +c*z +d = 0
+$
+$   {a2=(y20-y23)/(x23-x20)}
+$   {d2=(-y23-a2*x23)}
+$   {b2=1}
+$
+$ NB: this is a vertical line
+$   {b3=(x20-x40)/(y40-y20)}
+$   {d3=-x40-b3*y40}
+$   {a3=1}
+$ NB: this could be a vertical line
+$   {b5=(x41-x31)/(y31-y41)}
+$   {d5=-x31-b5*y31}
+$   {a5=1}
+$
+$   {a6=(y31-y32_new)/(x32_new-x31)}
+$   {d6=(-y32_new-a6*x32_new)}
+$   {b6=1}
+
+
+Number of BC			 = -1
+BC				 = PLANE SS 2 {a2} {b2} {c2} {d2}
+BC				 = PLANE SS 3 {a3} {b3} {c3} {d3}
+BC				 = PLANE SS 4 0. 1. 0. -{H}
+BC				 = PLANE SS 5 {a5} {b5} {c5} {d5}
+BC				 = PLANE SS 6 {a6} {b6} {c6} {d6}
+BC				 = PLANE SS 8 1. 0. 0. {-S}
+
+BC	= U NS 2 {websp}
+BC	= V NS 2 0.
+
+BC	= V NS 3 0.
+
+BC	= V NS 4 0.
+
+BC      = U NS 5 0.
+BC      = V NS 5 0.
+
+BC      = U NS 6 0.
+BC      = V NS 6 0.
+
+$$BC      = VELO_NORMAL SS 7 0.
+BC      = KINEMATIC SS 7 0.
+BC      = CAPILLARY SS 7 {st} 0. 0.
+BC      = SURFTANG  NS 200  1. 0. 0. {st}
+
+BC      = VELO_TANGENT SS 8 0  0. 0. 0.
+BC      = V NS 8 0.
+
+BC = DX NS 100 {x32_new - x32} 1.0
+BC = DY NS 100 {y32_new - y32} 1.0
+
+
+END OF BC
+###########
+----
+Problem Description
+---
+
+Number of Materials = 1
+
+MAT = coating_liq    1
+
+	Coordinate System = CARTESIAN
+ 
+	Element Mapping  = isoparametric
+
+	Mesh Motion = ARBITRARY
+ 
+	Number of bulk species = 0
+
+	Number of EQ   = 5
+	EQ = mesh1	Q1  D1  Q1        0.   0.   1.   1.   0.
+	EQ = mesh2	Q1  D2	Q1	  0.   0.   1.   1.   0.
+	EQ = momentum1  Q2  U1	Q2	  0.   1.   1.   1.   0.   0.
+	EQ = momentum2  Q2  U2	Q2	  0.   1.   1.   1.   0.   0.
+	EQ = continuity	P1  P 	P1   1.                       0.
+                                    div   ms  adv  bnd  dif  src  por
+
+
+Post Processing Specifications
+
+Stream Function = yes
+Streamwise normal stress = no
+Pressure contours = yes
+Second Invarient of Strain = no
+Mesh Dilatation = no
+Navier Stokes Residuals = yes
+Moving Mesh Residuals = yes
+Mass Diffusion Vectors = no
+Mass Fluxlines = no
+Energy Conduction Vectors = no
+Energy Fluxlines = no
+Time Derivatives = no
+Mesh Stress Tensor = no
+Mesh Strain Tensor = no
+Lagrangian Convection = no
+
+
+

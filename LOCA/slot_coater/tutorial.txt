@@ -1,0 +1,346 @@
+LOCA Tutorial: Slot coater stability
+Edward D. Wilkes    10/17/2001
+
+This tutorial will demonstrate the use of Goma with the
+Library of Continuation Algorithms (LOCA) to locate the
+stability limit of a fluid flow process associated with
+one operating parameter, and determine how this limit
+varies when a second operating parameter is changed.
+
+The problem of interest here is a simple slot coater.
+This problem is taken from the thesis of Ian Gates, and
+consists of a fluid which is forced through a narrow die
+onto a moving web substrate, where a film of uniform
+thickness is formed downstream of the die.  The operating
+parameters of interest are the back pressure (vacuum)
+applied at the upstream side of the coating bead and the
+speed of the moving web.  The ranges of these two
+parameters within which the operating process is stable
+to small disturbances is called its "operating window"
+which can be represented by a curve on a 2D plot of the
+parameters.  LOCA has a turning point tracking algorithm
+which locks on to this stability boundary and follows it
+directly through this 2D operating space, thus enabling
+this window to be mapped quickly and efficiently.
+
+The starting point for this tutorial is an initial steady
+state obtained by a separate procedure at a web speed of
+50.0 (units: cm/s) and a vacuum of -11444.0 (units: dyn/cm2).
+This initial solution is stored in the Exodus II file which
+will be used for the first step of continuation.  From this
+point, steady state solutions will be sought at successively
+higher (more negative) vacuum increments and the same web
+speed until convergence can no longer be attained -- this
+indicates that the stability limit, or turning point
+bifurcation, has been reached.  At this point, the arc length
+continuation algorithm provided in LOCA can be used to verify
+that this limit is indeed a turning point and obtain an
+approximate value of the vacuum stability limit corresponding
+to a web speed of 50.0.  However, it is necessary to obtain a
+solution as close to the actual turning point as possible to
+use as a starting point for the turning point tracking
+algorithm.  Once this starting solution is obtained, the
+location of the turning point can be tracked from there.  The
+other parameter (here, web speed) is then specified as a
+continuation parameter, and the solution is continued in
+increments of this parameter along the stability curve, with
+the corresponding vacuum value solved for at each increment.
+
+The files provided are as follows:
+fluid.mat  (fluid property inputs)
+slot.geom  (contains problem dimension data)
+upstream_land.dat1  (contains problem dimension data)
+downstream_land.dat1  (contains problem dimension data)
+remesh.jou  (Cubit input file for remeshing)
+cont1.exoII  (Initial steady state solution file)
+cont[1..8].input  (Goma input files for each continuation segment)
+alc.input  (Goma input file for arc length continuation)
+tpu.input  (Goma input file for upward turning point tracking)
+tpd[1..2].input  (Goma input files for downward turning point tracking)
+
+This tutorial requires access to the Cubit and Mapvar utilities in
+addition to the Goma executable.  Goma's memory requirement is about
+285MB for this problem.  The input and output solution files can be
+viewed using BLOT.  The commands to be given for each step are
+given on the indented lines below.  Performing the steps in the given
+order will ensure that the input files for each step will be created
+before the step is started.
+
+To begin the continuation procedure, everything needed for the first
+segment has been provided to continue in vacuum from the initial
+value to -12000. The nominal continuation step size is 100, which
+works well for most of the vacuum continuation range used.
+The command for the first continuation segment is:
+
+	goma -a -i cont1.input
+
+This will take the vacuum from -11444 to -12000 in seven steps, and
+write the output file "cont1-out.exoII".  View this file using BLOT,
+and the major effect observed is that the static (upper) and dynamic
+(lower) contact lines on the upstream side of the coating bead move
+backward with increasing vacuum; the downstream side is virtually
+unchanged (as it must be).  Because the bead size and shape has been
+deformed, it is necessary to stop at this point and construct a new
+mesh.  The instructions for Cubit to perform this task are contained
+in the file "remesh.jou", but a copy of the output file needs to be
+made for Cubit:
+
+	cp cont1-out.exoII remesh-in.exoII
+
+Cubit is then invoked as follows:
+
+	cubit -batch -nojournal remesh.jou
+
+This command will open a window in which the new mesh is displayed;
+to suppress this window, add -nographics to the command line arguments.
+This will create a file called "remap.g" which contains all of
+the information for the new mesh which was just generated.  The next
+step is to interpolate the last steady state solution from the old
+mesh onto the new mesh.  Mapvar performs this function, but also
+requires its own copy of the old output file:
+
+	cp cont1-out.exoII remap.e
+
+Mapvar is then invoked as follows:
+
+	mapvar remap
+
+This tells Mapvar to transfer the solution in remap.e to the
+mesh in remap.g and write the new mesh with the interpolated
+solution to a new file "remap.int".  After Mapvar is started, it will
+prompt for a menu choice. Type:
+
+	def 2
+
+This will tell Mapvar to reset the mesh node coordinates such that
+the displacements will start at zero when Goma is restarted.
+This is referred to as "annealing" in Goma.  At the next prompt,
+type:
+
+	run
+
+When Mapvar stops, the new mesh file "remap.int" will be ready, but
+it must be renamed for the next continuation segment:
+
+	cp remap.int cont2.exoII
+
+The second segment takes vacuum from -12000 to -12800 in increments
+of 100.  Execute:
+
+	goma -a -i cont2.input
+
+Then carry out the remesh/remap procedure as follows:
+
+	cp cont2-out.exoII remesh-in.exoII
+	cubit -batch -nojournal remesh.jou
+	cp cont2-out.exoII remap.e
+	mapvar remap
+		>def 2
+		>run
+	cp remap.int cont3.exoII
+
+For the third segment (vacuum from -12800 to -13600):
+
+	goma -a -i cont3.input
+	cp cont3-out.exoII remesh-in.exoII
+	cubit -batch -nojournal remesh.jou
+	cp cont3-out.exoII remap.e
+	mapvar remap
+		>def 2
+		>run
+	cp remap.int cont4.exoII
+
+For the fourth segment (vacuum from -13600 to -14400):
+
+	goma -a -i cont4.input
+	cp cont4-out.exoII remesh-in.exoII
+	cubit -batch -nojournal remesh.jou
+	cp cont4-out.exoII remap.e
+	mapvar remap
+		>def 2
+		>run
+	cp remap.int cont5.exoII
+
+Note that when vacuum reaches this value, the upstream contact line
+has reached the rear lip of the upstream die (which is modeled as a
+rounded corner).  After reaching this point, the bead deforms at a
+smaller rate with increasing vacuum, thus remeshing will be
+required less often.  The next two segments will cover vacuum
+ranges of 1600 instead of 800.
+
+For the fourth segment (vacuum from -14400 to -16000):
+
+	goma -a -i cont5.input
+	cp cont5-out.exoII remesh-in.exoII
+	cubit -batch -nojournal remesh.jou
+	cp cont5-out.exoII remap.e
+	mapvar remap
+		>def 2
+		>run
+	cp remap.int cont6.exoII
+
+For the sixth segment (vacuum from -16000 to -17600):
+
+	goma -a -i cont6.input
+	cp cont6-out.exoII remesh-in.exoII
+	cubit -batch -nojournal remesh.jou
+	cp cont6-out.exoII remap.e
+	mapvar remap
+		>def 2
+		>run
+	cp remap.int cont6.exoII
+
+At this point, the stability limit is being approached and
+smaller steps need to be taken.  The next step will take
+vacuum from -17600 to -17800 in increments of 50.  A final
+mesh will be generated at the latter value:
+
+For the seventh segment (vacuum from -17600 to -17800):
+
+	goma -a -i cont7.input
+	cp cont7-out.exoII remesh-in.exoII
+	cubit -batch -nojournal remesh.jou
+	cp cont7-out.exoII remap.e
+	mapvar remap
+		>def 2
+		>run
+	cp remap.int cont8.exoII
+
+The "final" mesh generated and written to "cont8.exoII" is
+the last mesh needed for continuation up to the turning point,
+but additional remeshing may be required during the actual
+turning point tracking.
+
+Optionally, the LOCA arc length algorithm can be invoked at
+this point.  This algorithm recasts the continuation parameter
+in terms of a combination of the actual parameter and the
+solution, referred to as the arc length.  The problem is
+bordered with one more equation and one more unknown for the
+arc length, which alleviates the singularity of the Jacobian
+matrix and thus enables continuation past a turning point
+toward unstable solutions.  When a turning point is detected,
+the continuation parameter reverses direction.
+
+In the provided input file "alc.input", the arc length
+algorithm is invoked with the card:    LOCA method = alc
+Note that the initial step size is negative, yet the final
+parameter value is higher (less negative) than the initial
+value.  The values are set this way so that after the parameter
+change reverses direction, its value can return to its original
+value.  There are also a few additional cards, but these are
+optional.  Run arc length continuation as follows:
+
+	goma -a -i alc.input
+
+This algorithm will follow the stable solution branch by continuing
+in vacuum from -17800 to the turning point (about -17823), and then
+back to -17790 along an unstable solution branch.  After completing
+the tenth step with vacuum = -17823.3, the algorithm detects that a
+turning point was passed, displays a message to this effect, and
+the sign of the subsequent steps is reversed.
+
+As previously mentioned, the turning point algorithm requires
+an initial solution as close as possible to the actual turning
+point.  The eighth continuation segment will locate this
+solution by "brute force", or by taking smaller and smaller steps
+(with several failures) until a certain number of significant
+figures are determined.  This is not very efficient, but will do
+the job:
+
+	goma -a -i cont8.input
+
+After many steps, the turning point is located at a vacuum of
+-17823.4 and the solution is in "cont8-out.exoII".  Turning point
+tracking can now begin with this solution as a starting point.
+The algorithm works by specifying another continuation parameter
+(here, web speed) and taking prescribed incremental steps in its
+value.  At each step, three things are solved for:
+1) A null vector of the Jacobian (corresponding to a zero eigenvalue),
+2) The value of the turning point parameter (here, vacuum) which
+   yields this null vector, and
+3) The solution at these two parameter values.
+
+In the provided input file "tpu.input", note that the web speed is
+designated as the continuation parameter (whereas vacuum was used
+in this place for the previous continuation runs), and vacuum is
+designated as the second, or "turning point" parameter.  This means
+the algorithm will take a known step in the first parameter and
+solve for the corresponding step size of the second parameter on
+the stability boundary.  Note also that when web speed is changed,
+the fluid inflow rate must be changed proportionately in order to
+preserve the downstream film thickness.  Therefore, it is necessary
+to specify continuation conditions for this parameter.  These
+additional cards specify any other boundary condition or material
+property parameters which must be changed concurrently with the
+specified continuation parameter, and define the relationship
+between these parameters and the continuation parameter.  In this
+case, the web speed is imposed as a Dirichlet boundary condition
+but is also needed to evaluate the Navier slip condition.  Also,
+in order to adjust the inflow rate in proportion to the web speed,
+the three floating point constants in the "GD_PARAB" parabolic
+boundary condition must also have continuation conditions specified.
+These continuation conditions perform the same functions as the
+hunting feature of Goma, but with fewer required inputs and smaller
+memory usage.
+
+To track the instability path in the direction of increasing web
+speed, the initial solution is the last stable output from the
+continuation runs, in file "cont8-out.exoII".  Web speed will be
+increased from 50 to 55 in increments of 0.5.  Run as follows:
+
+	goma -a -i tpu.input
+
+On the first iteration, the actual turning point vacuum for the
+initial web speed of 50 is sought using an initial guess from
+the input deck as a starting point.  An initial guess for the
+null vector is also generated and corrected on each iteration.
+Thus, the first few steps tend to require more iterations than
+subsequent steps will.  At the end of each step, the two
+parameter values (which represent one point on the stability
+limit curve) are displayed.  The results show that over this
+part of the stability curve, or window, there is a nearly linear
+relationship between web speed and vacuum.
+
+Tracking the turning point downward in web speed from this point
+is a little more difficult.  It turns out that a smaller web
+speed increment is needed at first, then a larger one can be used.
+This will be done in two steps.  First, continue in web speed
+from 50 to 48 in increments of -0.25:
+
+	goma -a -i tpd1.input
+
+Then continue to 45 in increments of -0.5:
+
+	goma -a -i tpd2.input
+
+These two runs show that the nearly linear relation between
+web speed and high vacuum stability limit also holds as web speed
+is decreased.
+
+ADDED 11/30/2001:
+
+Continuation in web speed can now also be done by defining user
+functions which identify each quantity to be updated and calculate
+each new value as a function of the primary parameter. The new
+functions are entered in file "user_continuation.c" and called
+each time a parameter update is requested.  No hunting or
+continuation (HC or CC) cards are required, and the update
+quantities can be nonlinear functions of the parameter (e.g.
+you can continue in sin(theta) or cos(theta) with theta as the
+primary parameter).
+
+As an example, an alternate input file "tpuf.input" has been added
+which uses this method rather than CC cards. To do the upward
+turning point tracking by this method:
+
+1) Replace the "user_continuation.c" file in your Goma source
+   directory with the "user_continuation.c.SC" file provided herein
+   and rebuild Goma.
+
+2) Run:
+	goma -a -i tpuf.input
+   The results will be the same as running tpu.input (see above).
+
+Detailed instructions on how to use the user-defined continuation
+condition feature, and an example, are contained in the comments
+of "user_continuation.c.SC".

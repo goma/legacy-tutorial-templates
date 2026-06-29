@@ -1,0 +1,12 @@
+#/bin/csh
+/home/prschun/fem/gomadir/goma/goma_for_rcg_04/src/goma -a -i step6.input -r 0.001 -n 100
+cp soln.dat contin.dat
+/home/prschun/fem/gomadir/goma/goma_for_rcg_04/src/goma -a -i step6.input -r 0.008 -n 100
+cp soln.dat contin.dat
+/home/prschun/fem/gomadir/goma/goma_for_rcg_04/src/goma -a -i step6.input -r 0.01 -n 40
+cp soln.dat contin.dat
+/home/prschun/fem/gomadir/goma/goma_for_rcg_04/src/goma -a -i step6.input -r 0.05 -n 20
+cp soln.dat contin.dat
+/home/prschun/fem/gomadir/goma/goma_for_rcg_04/src/goma -a -i step6.input -r 0.1 -n 20
+cp soln.dat contin.dat
+

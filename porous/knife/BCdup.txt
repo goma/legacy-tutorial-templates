@@ -1,0 +1,376 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 1 (proc node 1) (-0.005, -0.0004)
+ R_MESH1         gets   DX              (8) from NS 1001
+ R_MESH2         gets   DY              (9) from NS 1001
+ R_POR_LIQ_PRES  gets   POROUS_LIQ_PRESSURE (27) from NS 1001
+
+At global node 37 (proc node 37) (-0.005, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   V               (16) from NS 3
+ R_MESH1         gets   DX              (10) from NS 1000
+ R_MESH2         gets   DY              (11) from NS 1000
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 38 (proc node 38) (-0.00442249, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 40 (proc node 40) (-0.00384498, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 41 (proc node 41) (-0.00338296, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 44 (proc node 44) (-0.00292096, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 45 (proc node 45) (-0.00255135, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 60 (proc node 60) (-0.00218174, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 62 (proc node 62) (-0.00188605, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 91 (proc node 91) (-0.00159037, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 93 (proc node 93) (-0.00135382, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 132 (proc node 132) (-0.00111727, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 134 (proc node 134) (-0.000928029, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 182 (proc node 182) (-0.00073879, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 184 (proc node 184) (-0.000587399, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 193 (proc node 193) (0, 0.0005)
+ R_MOMENTUM1     gets   U               (18) from NS 5
+ R_MOMENTUM2     gets   V               (19) from NS 5
+ R_MESH1         gets   PLANE           (3) from SS 5
+ R_MESH2         gets   PLANE           (4) from SS 6
+
+At global node 220 (proc node 220) (-0.00178706, 0.006)
+ R_MOMENTUM1     gets   U               (18) from NS 5
+ R_MOMENTUM2     gets   V               (17) from NS 4
+ R_MESH1         gets   PLANE           (2) from SS 4
+ R_MESH2         gets   PLANE           (3) from SS 5
+
+At global node 236 (proc node 236) (-0.000436007, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 238 (proc node 238) (-0.000314894, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 268 (proc node 268) (-0.005, 0.006)
+ R_MOMENTUM2     gets   V               (16) from NS 3
+ R_MESH1         gets   PLANE           (1) from SS 3
+ R_MESH2         gets   PLANE           (2) from SS 4
+
+At global node 281 (proc node 281) (-0.000193781, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 283 (proc node 283) (-9.68904e-05, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 323 (proc node 323) (-0, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 325 (proc node 325) (0.000137494, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 365 (proc node 365) (0.000274987, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 366 (proc node 366) (0.000412481, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 367 (proc node 367) (0.000549974, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 368 (proc node 368) (0.000687468, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 370 (proc node 370) (0.000824962, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 371 (proc node 371) (0.000962455, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 390 (proc node 390) (0.00109995, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 392 (proc node 392) (0.00123744, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 428 (proc node 428) (0.00137494, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 430 (proc node 430) (0.00151243, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 466 (proc node 466) (0.00164992, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 468 (proc node 468) (0.00178742, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 485 (proc node 485) (0.00192491, 0.000542881)
+ R_MOMENTUM1     gets   U               (20) from NS 6
+ R_MOMENTUM2     gets   V               (21) from NS 6
+ R_MESH1         gets   DX              (25) from NS 100
+ R_MESH2         gets   DY              (26) from NS 100
+
+At global node 501 (proc node 501) (0.00192491, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 503 (proc node 503) (0.00243107, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 531 (proc node 531) (0.00293723, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 533 (proc node 533) (0.00354463, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 561 (proc node 561) (0.00415202, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 563 (proc node 563) (0.0048809, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 591 (proc node 591) (0.00560977, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 593 (proc node 593) (0.00648442, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 621 (proc node 621) (0.00735907, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 623 (proc node 623) (0.00840865, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 651 (proc node 651) (0.00945823, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 653 (proc node 653) (0.0107177, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 681 (proc node 681) (0.0119772, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 683 (proc node 683) (0.0134886, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT_SOLID (12) from SS 2
+ R_MESH1         gets   PLANE           (0) from SS 2
+ R_MESH2         gets   SOLID_FLUID     (13) from SS 2
+
+At global node 695 (proc node 695) (0.015, 0.0005)
+ R_MOMENTUM1     gets   VELO_NORMAL     (22) from SS 7
+			VELO_NORMAL     (22) from SS 7
+ R_MOMENTUM2     gets   V               (24) from NS 8
+ R_MESH1         gets   PLANE           (5) from SS 8
+
+At global node 696 (proc node 696) (0.015, 0.0004375)
+ R_MOMENTUM2     gets   V               (24) from NS 8
+ R_MESH1         gets   PLANE           (5) from SS 8
+
+At global node 697 (proc node 697) (0.015, 0.000375)
+ R_MOMENTUM2     gets   V               (24) from NS 8
+ R_MESH1         gets   PLANE           (5) from SS 8
+
+At global node 698 (proc node 698) (0.015, 0.0003125)
+ R_MOMENTUM2     gets   V               (24) from NS 8
+ R_MESH1         gets   PLANE           (5) from SS 8
+
+At global node 699 (proc node 699) (0.015, 0.00025)
+ R_MOMENTUM2     gets   V               (24) from NS 8
+ R_MESH1         gets   PLANE           (5) from SS 8
+
+At global node 700 (proc node 700) (0.015, 0.0001875)
+ R_MOMENTUM2     gets   V               (24) from NS 8
+ R_MESH1         gets   PLANE           (5) from SS 8
+
+At global node 701 (proc node 701) (0.015, 0.000125)
+ R_MOMENTUM2     gets   V               (24) from NS 8
+ R_MESH1         gets   PLANE           (5) from SS 8
+
+At global node 702 (proc node 702) (0.015, 6.25e-05)
+ R_MOMENTUM2     gets   V               (24) from NS 8
+ R_MESH1         gets   PLANE           (5) from SS 8
+
+At global node 703 (proc node 703) (0.015, 0)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (15) from SS 2
+ R_MOMENTUM2     gets   V               (24) from NS 8
+ R_MESH1         gets   DX              (6) from NS 1002
+ R_MESH2         gets   DY              (7) from NS 1002
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (14) from SS 2
+
+At global node 709 (proc node 709) (0.015, -0.0004)
+ R_MESH1         gets   DX              (6) from NS 1002
+ R_MESH2         gets   DY              (7) from NS 1002
+ R_POR_LIQ_PRES  gets   POROUS_LIQ_PRESSURE (27) from NS 1001
+

@@ -1,0 +1,83 @@
+{include(Defs_noscale)}
+Material Data File for the Corrosion Product (Copper Sulfide) Layer 
+
+/**********Form of each property card *********/
+PROPERTY   = MODEL   FLOAT#1 FLOAT#2 .....FLOAT#5
+
+/**********Form of each Constitutive card *********/
+MECHANICS_TYPE   = MODEL 
+
+Of the many available options, MODEL can be USER
+/************************************************/
+
+
+---Physical Properties
+Density			= CONSTANT  1.
+#Density                 = REACTIVE_FOAM  {1/rho_liq}
+
+---Mechanical Properties and Constitutive Equations
+Solid Constitutive Equation 	= LINEAR	
+Lame MU 			= CONSTANT 	1.
+Lame LAMBDA 			= CONSTANT 	1.
+Stress Free Solvent Vol Frac	= CONSTANT	0.
+Liquid Constitutive Equation 	= THERMAL
+#Liquid Constitutive Equation 	= NEWTONIAN
+Viscosity			= CONSTANT	{base_mu}
+Low Rate Viscosity		= CONSTANT	{base_mu}
+Power Law Exponent		= CONSTANT	0.
+High Rate Viscosity		= CONSTANT	0.
+Time Constant			= CONSTANT	0.
+Aexp 				= CONSTANT	0.
+Thermal Exponent                = CONSTANT      {E_mu}
+---Thermal Properties
+Conductivity		= CONSTANT	1.
+Heat Capacity		= CONSTANT	1.
+Volume Expansion	= CONSTANT	1.
+Reference Temperature	= CONSTANT	0.
+Liquidus Temperature	= CONSTANT	1.
+Solidus Temperature	= CONSTANT	1.
+ 
+---Electrical Properties
+Electrical Conductivity = CONSTANT      1.
+
+---Microstructure Properties
+Media Type                = CONTINUOUS
+Permeability	  	  = CONSTANT	1.
+---Brinkman-equation parameters
+Brinkman Porosity         = CONSTANT    0.9
+Brinkman Permeability     = CONSTANT    1.0e-04
+FlowingLiquid Viscosity   = CONSTANT    1.0
+Inertia Coefficient       = CONSTANT    0.0
+---Species Properties
+Diffusion Constitutive Equation = FICKIAN
+Diffusivity                     = CONSTANT  0   1.
+Latent Heat Vaporization        = CONSTANT  0   0.
+Latent Heat Fusion              = CONSTANT  0   0.
+Vapor Pressure                  = CONSTANT  0   1.
+Species Volume Expansion        = CONSTANT  0   1.
+Reference Concentration         = CONSTANT  0   0.
+Diffusion Constitutive Equation = FICKIAN
+Diffusivity                     = CONSTANT  1   1.
+Latent Heat Vaporization        = CONSTANT  1   0.
+Latent Heat Fusion              = CONSTANT  1   0.
+Vapor Pressure                  = CONSTANT  1   1.
+Species Volume Expansion        = CONSTANT  1   1.
+Reference Concentration         = CONSTANT  1   0.
+Diffusion Constitutive Equation = FICKIAN
+Diffusivity                     = CONSTANT  2   1.
+Latent Heat Vaporization        = CONSTANT  2   0.
+Latent Heat Fusion              = CONSTANT  2   0.
+Vapor Pressure                  = CONSTANT  2   1.
+Species Volume Expansion        = CONSTANT  2   1.
+Reference Concentration         = CONSTANT  2   0.
+
+----Source Terms
+Navier-Stokes Source		= CONSTANT	0.  {0.1*f_y}  0.
+Solid Body Source		= CONSTANT	0.  0.  0.
+Mass Source			= CONSTANT	0.
+Heat Source			= CONSTANT	0.
+Species Source                   = CONSTANT 0 0.
+Species Source                   = CONSTANT 1 0.
+Species Source                   = CONSTANT 2 0.
+Current Source                  = CONSTANT      0.
+

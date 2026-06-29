@@ -1,0 +1,27 @@
+${include(Defs)}
+TITLE 
+
+ POINT     1      0.0000000E+00      0.0000000E+00
+ POINT     2      0.0000000E+00      {R0}
+ POINT     3      {L0}               {R0}
+ POINT     4      {L0}                0.0000000E-00
+ LINE      1   STR     1     2     0     15  1.0000
+ LINE      2   STR     2     3     0     55  1.0000
+ LINE      3   STR     3     4     0     15  1.0000
+ LINE      4   STR     4     1     0     55  1.0000
+ REGION     1     1    -1    -2    -3    -4 
+ SCHEME    0 M
+ BODY       1
+ POINBC   100     1
+ POINBC   200     2
+ POINBC   300     3
+ POINBC   400     4
+ NODEBC     1     1
+ NODEBC     2     2
+ NODEBC     3     3
+ NODEBC     4     4
+ ELEMBC     1     1
+ ELEMBC     2     2
+ ELEMBC     3     3
+ ELEMBC     4     4
+ EXIT  

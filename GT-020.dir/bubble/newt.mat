@@ -1,0 +1,81 @@
+$ rho+ = {rho_fluid = 1.0  }
+$ mu+ =  {mu_fluid =  1.0  }
+
+$ rho- = {rho_gas = rho_fluid/1000.0 }
+$ mu-  = {mu_gas  = mu_fluid/100.0 }
+
+$ alpha = {alpha = 0.25 }
+
+
+Material Data File for SAMPLE
+
+/**********Form of each property card *********/
+PROPERTY   = MODEL   FLOAT#1 FLOAT#2 .....FLOAT#5
+
+/**********Form of each Constitutive card *********/
+MECHANICS_TYPE   = MODEL 
+
+Of the many available options, MODEL can be USER
+/************************************************/
+
+
+---Physical Properties
+Density			= CONSTANT 	 {rho_fluid} 
+Second Level Set Density = CONSTANT {rho_gas} NEGATIVE
+
+---Mechanical Properties and Constitutive Equations
+Solid Constitutive Equation 	= NONLINEAR	
+Convective Lagrangian Velocity  = NONE
+Lame MU 			= CONSTANT 	1.
+Lame LAMBDA 			= CONSTANT 	10.
+
+Stress Free Solvent Vol Frac	= CONSTANT	0.
+Liquid Constitutive Equation 	= NEWTONIAN
+Viscosity			= CONSTANT	{mu_fluid} 
+Second Level Set Viscosity      = CONSTANT      {mu_gas} NEGATIVE
+Polymer Constitutive Equation   = NOPOLYMER
+
+Surface Tension                 = CONSTANT 10.0
+
+---Thermal Properties
+Conductivity		= CONSTANT	1.
+Heat Capacity		= CONSTANT	1.
+Volume Expansion	= CONSTANT	1.
+Reference Temperature	= CONSTANT	0.
+Liquidus Temperature	= CONSTANT	1.
+Solidus Temperature	= CONSTANT	1.
+
+---Electrical Properties
+#Electrical Conductivity	= CONSTANT	100.
+Electrical Conductivity	= CONSTANT	 .0943
+
+---Microstructure Properties
+Media Type             	 = CONTINUOUS
+Porosity       		 = CONSTANT    0.9
+Permeability		 = CONSTANT	1.
+FlowingLiquid Viscosity   = CONSTANT    1.0
+Inertia Coefficient       = CONSTANT    0.0
+
+---Species Properties
+Diffusion Constitutive Equation = FICKIAN
+Diffusivity  			= CONSTANT  0   0.00
+#Species Time Integration 	= TAYLOR_GALERKIN_EXP 0
+#Species Time Integration 	= TAYLOR_GALERKIN 0
+Species Time Integration 	= STANDARD 0
+Latent Heat Vaporization	= CONSTANT  0	0.
+Latent Heat Fusion		= CONSTANT  0	0.
+Vapor Pressure  		= CONSTANT  0	0.
+Species Volume Expansion	= CONSTANT  0	0.
+Reference Concentration         = CONSTANT  0   0.
+				            ^
+********Species Number**********************|
+
+----Source Terms
+Navier-Stokes Source		= CONSTANT     {-rho_fluid*980.} 0.0 0.0
+Second Level Set Momentum Source = CONSTANT    {-rho_gas*980.}  0.0 0.0 NEGATIVE
+#Navier-Stokes Source		= CONSTANT     0.0  0.  .0
+Solid Body Source		= CONSTANT	0.  0.  0.
+Mass Source			= CONSTANT	0.
+Heat Source			= CONSTANT	0.
+Species Source			= CONSTANT  0   0.
+Current Source			= CONSTANT	0.

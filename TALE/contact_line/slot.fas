@@ -1,0 +1,94 @@
+ TITLE 
+  Slot-coating flow simulation 
+ point  1   -0.000125   0.0005
+ point  2   -0.001325   0.0005
+ point  3   -0.001325   0.0
+ point  33  -0.001325   -0.00025
+ point  4   -0.000125   0.0
+ point  44   -0.000125   -0.00025
+ point  5   -0.001490   0.00025 
+ point  6   -0.001220   0.0
+ point  66   -0.001220   -0.00025
+ point  7   -0.001300   0.0
+ point  8   -0.001220   0.0005
+ point 11    0.000125   0.0
+ point 12    0.000125   0.0005
+ point 13    0.000125   0.00152
+ point 14   -0.000125   0.00152
+ point 15    0.001000   0.0
+ point 16    0.001145   0.0005
+ point 17    0.001800   0.0
+ point 18    0.001800   0.0005 
+ point 19   -0.001220   0.00025
+ point 20    0.003000   0.0
+ point 21    0.003000   0.0005 
+ point 22    0.001000   0.0005
+ point 23   -0.001220  0.00025
+ point 100  -0.002 -0.00025
+ point 101  -0.002 0.
+ LINE     18   STR     1     8     0     4 0.9 
+ LINE     82   STR     8     2     0     2  0.8
+ LINE     25   CIRC    2     5    19     5  1.25
+ LINE     35   CIRC    5     3    19     5  0.8
+ LINE     76   STR     3     6     0     2  1.25
+ LINE     64   STR     6     4     0     4 1.1111 
+ LINE     41   STR     4     1     0     7 1.0
+ LINE    411   STR     4    11     0     3  1.0
+ LINE   1112   STR    11    12     0     3  1.0
+ LINE   1213   STR    12    13     0     3  1.25
+ LINE    114   STR    14     1     0     3  0.8
+ LINE    121   STR    12     1     0     3  1.0
+ LINE   1314   STR    13    14     0     3  1.0      
+ LINE    623   STR     6    23     0     3  1.0 
+ LINE    238   STR    23     8     0     4  1.0 
+ LINE    523   STR     5    23     0     6  1.2 
+ LINE   1511   STR    15    11     0     7  1.0      
+ LINE   1622   STR    16    22     0     4  1.1      
+ LINE   2212   STR    22    12     0     7  1.1      
+ LINE   1715   STR    17    15     0     6  1.0
+ LINE   1718   STR    17    18     0     4  1.0
+ LINE   1816   STR    18    16     0     7 0.9 
+ LINE   2017   STR    20    17     0     4  0.8
+ LINE   2021   STR    20    21     0     4  1.0 
+ LINE   2118   STR    21    18     0     4  0.8 
+ LINE   1522   STR    15    22     0     6  1.0
+
+ LINE   1000   str    4     44     0     3  1.0
+ LINE   1001   str   44     66     0     4  1.0
+ LINE   1002   str   33     66     0     2  1.0
+ LINE   1003   str   33    100     0     4   1.0
+ LINE   1004   str   100   101     0     3   1.0
+ LINE   1005   str   101   3      0     4   1.0
+ REGION     1     2  -623  -523    -35   -76       
+ REGION     2     2  -523  -238    -82    -25 
+ REGION     3     2   -41   -18   -238   -623  -64  
+ REGION     4     1  -1000 -1001 -1002 -1003 -1004 -1005 -76 -64   
+ SCHEME  1 X 
+ SCHEME  2 X 
+ SCHEME  3 M
+ SCHEM   4 M
+ BODY       1  2  3  4
+ NODEBC     1    18    82  
+ NODEBC     3    76
+ NODEBC     4    76    64   411   1511   1715   2017  
+ NODEBC    41 41
+ NODEBC   1000  1000
+ NODEBC   1001   1001 1002 1003
+ NODEBC   1004   1004
+NODEBC    1005   1005
+ ELEMBC     1    18    82  2212   1622       
+ ELEMBC     2    25    35 
+ ELEMBC     3    76
+ ELEMBC     4    64   411   1511   1715   2017 76
+ ELEMBC    10  1314  
+ ELEMBC    41  41
+ ELEMBC   1000  1000
+ ELEMBC   1001   1001 1002 1003
+ ELEMBC   1004   1004
+ ELEMBC   1005   1005
+ NODEBC    1005   1005
+ POINBC   100     3
+ POINBC   200     2
+ NINE
+ RENUMBER
+ EXIT  

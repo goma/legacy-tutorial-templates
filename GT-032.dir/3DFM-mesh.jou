@@ -1,0 +1,36 @@
+import acis "3DFM.sat"
+webcut body 3  with plane vertex 20  vertex 17  vertex 19
+webcut body 4  with plane vertex 27  vertex 25  vertex 26
+imprint all
+merge all
+vol all size 0.09
+volume 4  6 scheme TetPrimitive
+volume 6  scheme TetPrimitive
+mesh vol all
+block 1 vol all
+nodeset 10 surface 1 18 7 25
+nodeset 20 surface 3
+nodeset 30 surface 5
+nodeset 50 surface 4
+nodeset 80 surface 6
+nodeset 100 surface 36 17 14 27 47 45 8 21 24 43
+nodeset 101 surface 43 45
+nodeset 102 surface 47
+nodeset 103 surface 8 36
+nodeset 301 curve 88 83 17 18 19
+
+sideset 10 surface 1 18 7 25
+sideset 20 surface 3
+sideset 30 surface 5
+sideset 50 surface 4
+sideset 80 surface 6
+sideset 100 surface 36 17 14 27 47 45 8 21 24 43
+sideset 101 surface 43 45
+sideset 102 surface 47
+sideset 103 surface 8 36
+sideset 201 surface 17 14 21 24
+sideset 202 surface 27
+
+transform mesh output scale 0.1
+
+export mesh "3DFM.exoII"

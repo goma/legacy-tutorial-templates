@@ -1,0 +1,288 @@
+Oct 14 13:33:14 P_1 --------------
+Oct 14 13:33:14 P_1 GOMA begins...
+Oct 14 13:33:14 P_1 Allocating mp, gn, ...
+Oct 14 13:33:14 P_1 Reading mesh from EXODUS II file...
+Oct 14 13:33:14 P_1 Assembly allocation...
+Oct 14 13:33:14 P_1 Pre processing of mesh...
+Oct 14 13:33:14 P_1 Basis function initialization...
+Oct 14 13:33:15 P_1 setup_dof_comm_map...
+Oct 14 13:33:15 P_1 set_up_Surf_BC...
+Oct 14 13:33:15 P_1 set_up_Edge_BC...
+Oct 14 13:33:15 P_1 Solving problem
+Oct 14 13:33:15 P_1 alloc_MSR_sparse_arrays...
+Oct 14 13:33:16 P_1 solve_nonlinear_problem: Newton iteration 0
+Oct 14 13:33:22 P_1 residual norm (L_oo)                   =  2.5680398529179707e-02
+Oct 14 13:33:22 P_1 residual norm (L_1)                    =  1.6303063468847228e+01
+Oct 14 13:33:22 P_1 residual norm (L_2)                    =  5.6502723048467018e-01
+Oct 14 13:33:27 P_1 correction norm (L_oo)                 =  2.0794033892739899e+05
+Oct 14 13:33:27 P_1 correction norm (L_1)                  =  1.6162697366410609e+07
+Oct 14 13:33:27 P_1 correction norm (L_2)                  =  9.1023284342614037e+05
+Oct 14 13:33:27 P_1 solve_nonlinear_problem: Newton iteration 1
+Oct 14 13:33:34 P_1 residual norm (L_oo)                   =  4.7798585492377266e-06
+Oct 14 13:33:34 P_1 residual norm (L_1)                    =  6.1515382750630492e-04
+Oct 14 13:33:34 P_1 residual norm (L_2)                    =  2.2679410134191021e-05
+Oct 14 13:33:38 P_1 correction norm (L_oo)                 =  1.0794794635802591e+00
+Oct 14 13:33:38 P_1 correction norm (L_1)                  =  2.2902927384134804e+02
+Oct 14 13:33:38 P_1 correction norm (L_2)                  =  8.0355542814423107e+00
+Oct 14 13:33:38 P_1 solve_nonlinear_problem: Newton iteration 2
+Oct 14 13:33:44 P_1 residual norm (L_oo)                   =  1.2045066713706820e-12
+Oct 14 13:33:44 P_1 residual norm (L_1)                    =  2.0216533847749949e-09
+Oct 14 13:33:44 P_1 residual norm (L_2)                    =  1.9649156161069260e-11
+Oct 14 13:33:49 P_1 correction norm (L_oo)                 =  2.8049462748433220e-09
+Oct 14 13:33:49 P_1 correction norm (L_1)                  =  1.5125803861760096e-06
+Oct 14 13:33:49 P_1 correction norm (L_2)                  =  2.0573755309738956e-08
+Oct 14 13:33:49 P_1 Constant delta_t
+Oct 14 13:33:49 P_1 Predictor details:
+Oct 14 13:33:49 P_1                  0  e_d = 0
+Oct 14 13:33:49 P_1                  1  e_v = 0.0290123
+Oct 14 13:33:49 P_1                  1  e_T = 0
+Oct 14 13:33:49 P_1                  0  e_y = 0
+Oct 14 13:33:49 P_1                  0  e_P = 0.0121007
+Oct 14 13:33:49 P_1                  0  e_S = 0
+Oct 14 13:33:49 P_1                  0  e_V = 0
+Oct 14 13:33:49 P_1                  1  e_AC = 0
+Oct 14 13:33:50 P_1 solve_nonlinear_problem: Newton iteration 0
+Oct 14 13:33:57 P_1 residual norm (L_oo)                   =  2.5680398529179711e-02
+Oct 14 13:33:57 P_1 residual norm (L_1)                    =  2.4644249076856440e+01
+Oct 14 13:33:57 P_1 residual norm (L_2)                    =  5.6688546525272554e-01
+Oct 14 13:34:02 P_1 correction norm (L_oo)                 =  2.1432108891769790e+05
+Oct 14 13:34:02 P_1 correction norm (L_1)                  =  1.6261806687872482e+07
+Oct 14 13:34:02 P_1 correction norm (L_2)                  =  9.3058583996380086e+05
+Oct 14 13:34:02 P_1 solve_nonlinear_problem: Newton iteration 1
+Oct 14 13:34:08 P_1 residual norm (L_oo)                   =  2.0423453014054211e-05
+Oct 14 13:34:08 P_1 residual norm (L_1)                    =  3.4776609741877899e-03
+Oct 14 13:34:08 P_1 residual norm (L_2)                    =  1.6942962261151377e-04
+Oct 14 13:34:13 P_1 correction norm (L_oo)                 =  6.0701890827459870e+01
+Oct 14 13:34:13 P_1 correction norm (L_1)                  =  1.0032315250600474e+04
+Oct 14 13:34:13 P_1 correction norm (L_2)                  =  3.5472918677679507e+02
+Oct 14 13:34:13 P_1 solve_nonlinear_problem: Newton iteration 2
+Oct 14 13:34:20 P_1 residual norm (L_oo)                   =  8.6355901140999041e-11
+Oct 14 13:34:20 P_1 residual norm (L_1)                    =  1.7226494359885198e-08
+Oct 14 13:34:20 P_1 residual norm (L_2)                    =  2.3746970204756594e-10
+Oct 14 13:34:25 P_1 correction norm (L_oo)                 =  2.3894867928246663e-06
+Oct 14 13:34:25 P_1 correction norm (L_1)                  =  4.6739826486106624e-04
+Oct 14 13:34:25 P_1 correction norm (L_2)                  =  1.4144153518280313e-05
+Oct 14 13:34:25 P_1 Constant delta_t
+Oct 14 13:34:25 P_1 Predictor details:
+Oct 14 13:34:25 P_1                  0  e_d = 0
+Oct 14 13:34:25 P_1                  1  e_v = 0.0279933
+Oct 14 13:34:25 P_1                  1  e_T = 0
+Oct 14 13:34:25 P_1                  0  e_y = 0
+Oct 14 13:34:25 P_1                  0  e_P = 0.012761
+Oct 14 13:34:25 P_1                  0  e_S = 0
+Oct 14 13:34:25 P_1                  0  e_V = 0
+Oct 14 13:34:25 P_1                  1  e_AC = 0
+Oct 14 13:34:26 P_1 solve_nonlinear_problem: Newton iteration 0
+Oct 14 13:34:32 P_1 residual norm (L_oo)                   =  9.1629770564249646e-03
+Oct 14 13:34:32 P_1 residual norm (L_1)                    =  8.6118109949436636e+00
+Oct 14 13:34:32 P_1 residual norm (L_2)                    =  1.0688166856660281e-01
+Oct 14 13:34:37 P_1 correction norm (L_oo)                 =  3.9717339956760125e+03
+Oct 14 13:34:37 P_1 correction norm (L_1)                  =  7.2252308212330879e+05
+Oct 14 13:34:37 P_1 correction norm (L_2)                  =  2.4599218505554360e+04
+Oct 14 13:34:37 P_1 solve_nonlinear_problem: Newton iteration 1
+Oct 14 13:34:44 P_1 residual norm (L_oo)                   =  1.0282012646736056e-01
+Oct 14 13:34:44 P_1 residual norm (L_1)                    =  4.2746732165765799e-01
+Oct 14 13:34:44 P_1 residual norm (L_2)                    =  1.9736868230412255e-01
+Oct 14 13:34:48 P_1 correction norm (L_oo)                 =  6.5214102148504808e+03
+Oct 14 13:34:48 P_1 correction norm (L_1)                  =  6.1354848299934223e+04
+Oct 14 13:34:48 P_1 correction norm (L_2)                  =  9.9837670716152879e+03
+Oct 14 13:34:48 P_1 solve_nonlinear_problem: Newton iteration 2
+Oct 14 13:34:55 P_1 residual norm (L_oo)                   =  6.3631615816385920e-09
+Oct 14 13:34:55 P_1 residual norm (L_1)                    =  1.0506026924123186e-05
+Oct 14 13:34:55 P_1 residual norm (L_2)                    =  1.0291964379881417e-07
+Oct 14 13:34:59 P_1 correction norm (L_oo)                 =  4.4816478996604210e-04
+Oct 14 13:34:59 P_1 correction norm (L_1)                  =  1.3750929266263298e-02
+Oct 14 13:34:59 P_1 correction norm (L_2)                  =  5.5597439633260192e-04
+Oct 14 13:34:59 P_1 Constant delta_t
+Oct 14 13:34:59 P_1 Predictor details:
+Oct 14 13:34:59 P_1                  0  e_d = 0
+Oct 14 13:34:59 P_1                  1  e_v = 0.00206467
+Oct 14 13:34:59 P_1                  1  e_T = 0
+Oct 14 13:34:59 P_1                  0  e_y = 0
+Oct 14 13:34:59 P_1                  0  e_P = 0.000366982
+Oct 14 13:34:59 P_1                  0  e_S = 0
+Oct 14 13:34:59 P_1                  0  e_V = 0
+Oct 14 13:34:59 P_1                  1  e_AC = 0
+Oct 14 13:35:00 P_1 solve_nonlinear_problem: Newton iteration 0
+Oct 14 13:35:07 P_1 residual norm (L_oo)                   =  1.9861600926066889e-01
+Oct 14 13:35:07 P_1 residual norm (L_1)                    =  1.7242919696748931e+00
+Oct 14 13:35:07 P_1 residual norm (L_2)                    =  3.6646726308716648e-01
+Oct 14 13:35:11 P_1 correction norm (L_oo)                 =  2.0218768507024492e+05
+Oct 14 13:35:11 P_1 correction norm (L_1)                  =  6.3409346442138136e+05
+Oct 14 13:35:11 P_1 correction norm (L_2)                  =  2.2566665484052504e+05
+Oct 14 13:35:11 P_1 solve_nonlinear_problem: Newton iteration 1
+Oct 14 13:35:18 P_1 residual norm (L_oo)                   =  3.7849561016751513e-07
+Oct 14 13:35:18 P_1 residual norm (L_1)                    =  2.7494890482117634e-05
+Oct 14 13:35:18 P_1 residual norm (L_2)                    =  5.4296099927922093e-07
+Oct 14 13:35:22 P_1 correction norm (L_oo)                 =  5.1479952778390278e-02
+Oct 14 13:35:22 P_1 correction norm (L_1)                  =  5.6448720043982059e-01
+Oct 14 13:35:22 P_1 correction norm (L_2)                  =  8.4700079522968597e-02
+Oct 14 13:35:22 P_1 Predictor was OK, 0.00269458 < 1.5 * -0.1
+Oct 14 13:35:22 P_1 Predictor details:
+Oct 14 13:35:22 P_1                  0  e_d = 0
+Oct 14 13:35:22 P_1                  1  e_v = 0.00269458
+Oct 14 13:35:22 P_1                  1  e_T = 0
+Oct 14 13:35:22 P_1                  0  e_y = 0
+Oct 14 13:35:22 P_1                  0  e_P = 0.00293887
+Oct 14 13:35:22 P_1                  0  e_S = 0
+Oct 14 13:35:22 P_1                  0  e_V = 0
+Oct 14 13:35:22 P_1                  1  e_AC = 0
+Oct 14 13:35:23 P_1 solve_nonlinear_problem: Newton iteration 0
+Oct 14 13:35:30 P_1 residual norm (L_oo)                   =  3.0474095924614075e-01
+Oct 14 13:35:30 P_1 residual norm (L_1)                    =  1.4463405766365294e+00
+Oct 14 13:35:30 P_1 residual norm (L_2)                    =  4.7515204351704482e-01
+Oct 14 13:35:34 P_1 correction norm (L_oo)                 =  3.0821242703430320e+05
+Oct 14 13:35:34 P_1 correction norm (L_1)                  =  9.2828431206628366e+05
+Oct 14 13:35:34 P_1 correction norm (L_2)                  =  3.4420111697307916e+05
+Oct 14 13:35:34 P_1 solve_nonlinear_problem: Newton iteration 1
+Oct 14 13:35:40 P_1 residual norm (L_oo)                   =  8.9217020534182642e-07
+Oct 14 13:35:40 P_1 residual norm (L_1)                    =  5.9348103713134423e-05
+Oct 14 13:35:40 P_1 residual norm (L_2)                    =  1.7134631666305931e-06
+Oct 14 13:35:46 P_1 correction norm (L_oo)                 =  4.6485220188827719e-01
+Oct 14 13:35:46 P_1 correction norm (L_1)                  =  3.2759497159219189e+00
+Oct 14 13:35:46 P_1 correction norm (L_2)                  =  6.3238560986881420e-01
+Oct 14 13:35:46 P_1 solve_nonlinear_problem: Newton iteration 2
+Oct 14 13:35:52 P_1 residual norm (L_oo)                   =  8.4018631624131380e-14
+Oct 14 13:35:52 P_1 residual norm (L_1)                    =  1.6613908009826830e-10
+Oct 14 13:35:52 P_1 residual norm (L_2)                    =  1.5359768116503143e-12
+Oct 14 13:35:57 P_1 correction norm (L_oo)                 =  4.7634866322359951e-09
+Oct 14 13:35:57 P_1 correction norm (L_1)                  =  5.3012779754737053e-07
+Oct 14 13:35:57 P_1 correction norm (L_2)                  =  2.1260826039003665e-08
+Oct 14 13:35:57 P_1 Predictor was OK, 0.00468212 < 1.5 * -0.1
+Oct 14 13:35:57 P_1 Predictor details:
+Oct 14 13:35:57 P_1                  0  e_d = 0
+Oct 14 13:35:57 P_1                  1  e_v = 0.00468212
+Oct 14 13:35:57 P_1                  1  e_T = 0
+Oct 14 13:35:57 P_1                  0  e_y = 0
+Oct 14 13:35:57 P_1                  0  e_P = 0.0048789
+Oct 14 13:35:57 P_1                  0  e_S = 0
+Oct 14 13:35:57 P_1                  0  e_V = 0
+Oct 14 13:35:57 P_1                  1  e_AC = 0
+Oct 14 13:35:57 P_1 solve_nonlinear_problem: Newton iteration 0
+Oct 14 13:36:04 P_1 residual norm (L_oo)                   =  6.7877048540380697e-03
+Oct 14 13:36:04 P_1 residual norm (L_1)                    =  2.4644915607973666e-01
+Oct 14 13:36:04 P_1 residual norm (L_2)                    =  1.0877210373222031e-02
+Oct 14 13:36:09 P_1 correction norm (L_oo)                 =  3.3863237798054924e+03
+Oct 14 13:36:09 P_1 correction norm (L_1)                  =  3.4798390945422754e+04
+Oct 14 13:36:09 P_1 correction norm (L_2)                  =  3.9714612335193797e+03
+Oct 14 13:36:09 P_1 solve_nonlinear_problem: Newton iteration 1
+Oct 14 13:36:16 P_1 residual norm (L_oo)                   =  3.0177489823681840e-09
+Oct 14 13:36:16 P_1 residual norm (L_1)                    =  8.8347588613924224e-07
+Oct 14 13:36:16 P_1 residual norm (L_2)                    =  1.2448781635188812e-08
+Oct 14 13:36:20 P_1 correction norm (L_oo)                 =  6.1769204993287908e-03
+Oct 14 13:36:20 P_1 correction norm (L_1)                  =  2.6749874969829457e-01
+Oct 14 13:36:20 P_1 correction norm (L_2)                  =  2.0824174992488564e-02
+Oct 14 13:36:20 P_1 Predictor was OK, 0.000361051 < 1.5 * -0.1
+Oct 14 13:36:20 P_1 Predictor details:
+Oct 14 13:36:20 P_1                  0  e_d = 0
+Oct 14 13:36:20 P_1                  1  e_v = 0.000361051
+Oct 14 13:36:20 P_1                  1  e_T = 0
+Oct 14 13:36:20 P_1                  0  e_y = 0
+Oct 14 13:36:20 P_1                  0  e_P = 5.76126e-05
+Oct 14 13:36:20 P_1                  0  e_S = 0
+Oct 14 13:36:20 P_1                  0  e_V = 0
+Oct 14 13:36:20 P_1                  1  e_AC = 0
+Oct 14 13:36:21 P_1 solve_nonlinear_problem: Newton iteration 0
+Oct 14 13:36:28 P_1 residual norm (L_oo)                   =  4.0875621268621161e-04
+Oct 14 13:36:28 P_1 residual norm (L_1)                    =  3.7804618207679226e-02
+Oct 14 13:36:28 P_1 residual norm (L_2)                    =  1.0970406777553166e-03
+Oct 14 13:36:33 P_1 correction norm (L_oo)                 =  3.3942974791525751e+02
+Oct 14 13:36:33 P_1 correction norm (L_1)                  =  1.6264952213529932e+04
+Oct 14 13:36:33 P_1 correction norm (L_2)                  =  1.0923715425730163e+03
+Oct 14 13:36:33 P_1 solve_nonlinear_problem: Newton iteration 1
+Oct 14 13:36:40 P_1 residual norm (L_oo)                   =  5.1042343771456035e-09
+Oct 14 13:36:40 P_1 residual norm (L_1)                    =  3.2899563103045044e-07
+Oct 14 13:36:40 P_1 residual norm (L_2)                    =  1.4777951709878042e-08
+Oct 14 13:36:46 P_1 correction norm (L_oo)                 =  2.3443873824758796e-02
+Oct 14 13:36:46 P_1 correction norm (L_1)                  =  1.2687911109799750e+00
+Oct 14 13:36:46 P_1 correction norm (L_2)                  =  9.7633711275576227e-02
+Oct 14 13:36:46 P_1 Predictor was OK, 0.000175134 < 1.5 * -0.1
+Oct 14 13:36:46 P_1 Predictor details:
+Oct 14 13:36:46 P_1                  0  e_d = 0
+Oct 14 13:36:46 P_1                  1  e_v = 0.000175134
+Oct 14 13:36:46 P_1                  1  e_T = 0
+Oct 14 13:36:46 P_1                  0  e_y = 0
+Oct 14 13:36:46 P_1                  0  e_P = 1.64053e-05
+Oct 14 13:36:46 P_1                  0  e_S = 0
+Oct 14 13:36:46 P_1                  0  e_V = 0
+Oct 14 13:36:46 P_1                  1  e_AC = 0
+Oct 14 13:36:47 P_1 solve_nonlinear_problem: Newton iteration 0
+Oct 14 13:36:54 P_1 residual norm (L_oo)                   =  5.6555087411441806e-04
+Oct 14 13:36:54 P_1 residual norm (L_1)                    =  1.5797334085016705e-02
+Oct 14 13:36:54 P_1 residual norm (L_2)                    =  1.4762331712410161e-03
+Oct 14 13:36:59 P_1 correction norm (L_oo)                 =  5.0604365662779844e+02
+Oct 14 13:36:59 P_1 correction norm (L_1)                  =  3.5447502855274244e+04
+Oct 14 13:36:59 P_1 correction norm (L_2)                  =  2.1368375051142102e+03
+Oct 14 13:36:59 P_1 solve_nonlinear_problem: Newton iteration 1
+Oct 14 13:37:05 P_1 residual norm (L_oo)                   =  2.6810700015031769e-08
+Oct 14 13:37:05 P_1 residual norm (L_1)                    =  9.9290297603044559e-07
+Oct 14 13:37:05 P_1 residual norm (L_2)                    =  5.8997698566587664e-08
+Oct 14 13:37:11 P_1 correction norm (L_oo)                 =  1.1248978568400447e-01
+Oct 14 13:37:11 P_1 correction norm (L_1)                  =  6.1830931799286297e+00
+Oct 14 13:37:11 P_1 correction norm (L_2)                  =  4.6834375265361949e-01
+Oct 14 13:37:11 P_1 Predictor was OK, 0.000292706 < 1.5 * -0.1
+Oct 14 13:37:11 P_1 Predictor details:
+Oct 14 13:37:11 P_1                  0  e_d = 0
+Oct 14 13:37:11 P_1                  1  e_v = 0.000292706
+Oct 14 13:37:11 P_1                  1  e_T = 0
+Oct 14 13:37:11 P_1                  0  e_y = 0
+Oct 14 13:37:11 P_1                  0  e_P = 3.38297e-05
+Oct 14 13:37:11 P_1                  0  e_S = 0
+Oct 14 13:37:11 P_1                  0  e_V = 0
+Oct 14 13:37:11 P_1                  1  e_AC = 0
+Oct 14 13:37:12 P_1 solve_nonlinear_problem: Newton iteration 0
+Oct 14 13:37:18 P_1 residual norm (L_oo)                   =  5.4278283014494325e-04
+Oct 14 13:37:18 P_1 residual norm (L_1)                    =  1.1692167941217092e-02
+Oct 14 13:37:18 P_1 residual norm (L_2)                    =  1.1903173407733175e-03
+Oct 14 13:37:23 P_1 correction norm (L_oo)                 =  6.6818775578158113e+02
+Oct 14 13:37:23 P_1 correction norm (L_1)                  =  5.7280497325702534e+04
+Oct 14 13:37:23 P_1 correction norm (L_2)                  =  3.6929908580147535e+03
+Oct 14 13:37:23 P_1 solve_nonlinear_problem: Newton iteration 1
+Oct 14 13:37:30 P_1 residual norm (L_oo)                   =  4.5975656748711080e-08
+Oct 14 13:37:30 P_1 residual norm (L_1)                    =  3.1356722445770137e-06
+Oct 14 13:37:30 P_1 residual norm (L_2)                    =  1.6844959601360821e-07
+Oct 14 13:37:35 P_1 correction norm (L_oo)                 =  5.2571257505126301e-01
+Oct 14 13:37:35 P_1 correction norm (L_1)                  =  2.9549446903643126e+01
+Oct 14 13:37:35 P_1 correction norm (L_2)                  =  2.1981964468044075e+00
+Oct 14 13:37:35 P_1 Predictor was OK, 0.000282739 < 1.5 * -0.1
+Oct 14 13:37:35 P_1 Predictor details:
+Oct 14 13:37:35 P_1                  0  e_d = 0
+Oct 14 13:37:35 P_1                  1  e_v = 0.000282739
+Oct 14 13:37:35 P_1                  1  e_T = 0
+Oct 14 13:37:35 P_1                  0  e_y = 0
+Oct 14 13:37:35 P_1                  0  e_P = 6.34195e-05
+Oct 14 13:37:35 P_1                  0  e_S = 0
+Oct 14 13:37:35 P_1                  0  e_V = 0
+Oct 14 13:37:35 P_1                  1  e_AC = 0
+Oct 14 13:37:36 P_1 solve_nonlinear_problem: Newton iteration 0
+Oct 14 13:37:43 P_1 residual norm (L_oo)                   =  1.4968370329625302e-01
+Oct 14 13:37:43 P_1 residual norm (L_1)                    =  1.1499740738294910e+00
+Oct 14 13:37:43 P_1 residual norm (L_2)                    =  3.3600543973886932e-01
+Oct 14 13:37:47 P_1 correction norm (L_oo)                 =  1.3602380550492989e+05
+Oct 14 13:37:47 P_1 correction norm (L_1)                  =  8.0644479317185422e+05
+Oct 14 13:37:47 P_1 correction norm (L_2)                  =  2.1281546385731109e+05
+Oct 14 13:37:47 P_1 solve_nonlinear_problem: Newton iteration 1
+Oct 14 13:37:54 P_1 residual norm (L_oo)                   =  4.8826488997746480e-05
+Oct 14 13:37:54 P_1 residual norm (L_1)                    =  2.5558780328804241e-04
+Oct 14 13:37:54 P_1 residual norm (L_2)                    =  8.2136042067996399e-05
+Oct 14 13:37:58 P_1 correction norm (L_oo)                 =  2.3951038326774046e+00
+Oct 14 13:37:58 P_1 correction norm (L_1)                  =  1.4227648607278641e+02
+Oct 14 13:37:58 P_1 correction norm (L_2)                  =  9.9940211156061256e+00
+Oct 14 13:37:58 P_1 solve_nonlinear_problem: Newton iteration 2
+Oct 14 13:38:04 P_1 residual norm (L_oo)                   =  2.6086173505612775e-12
+Oct 14 13:38:04 P_1 residual norm (L_1)                    =  4.3049664229400440e-09
+Oct 14 13:38:04 P_1 residual norm (L_2)                    =  4.2427653843760806e-11
+Oct 14 13:38:09 P_1 correction norm (L_oo)                 =  2.8801244375892806e-09
+Oct 14 13:38:09 P_1 correction norm (L_1)                  =  5.2039283766933878e-06
+Oct 14 13:38:09 P_1 correction norm (L_2)                  =  5.5742012102461414e-08
+Oct 14 13:38:09 P_1 Predictor was OK, 0.0028554 < 1.5 * -0.1
+Oct 14 13:38:09 P_1 Predictor details:
+Oct 14 13:38:09 P_1                  0  e_d = 0
+Oct 14 13:38:09 P_1                  1  e_v = 0.0028554
+Oct 14 13:38:09 P_1                  1  e_T = 0
+Oct 14 13:38:09 P_1                  0  e_y = 0
+Oct 14 13:38:09 P_1                  0  e_P = 0.00414017
+Oct 14 13:38:09 P_1                  0  e_S = 0
+Oct 14 13:38:09 P_1                  0  e_V = 0
+Oct 14 13:38:09 P_1                  1  e_AC = 0
+Oct 14 13:38:10 P_1 GOMA ends normally.

@@ -1,0 +1,42 @@
+
+This is a fun and interesting problem, and an
+educational one for me (prs 4/7/97)
+
+To get a solution here i first specified the 
+flowrate over nset 5 (left and side) which is
+kind of hokey, but necessary as I had not a clue
+what it should be.  
+$$BC = U NS 5  {h_t*rollsp_b*2/(y15-y5)}
+$$BC = V NS 5 0.
+
+I first got a fixed grid solution with 
+velo_normal applied to SSET 100 (the free
+surface).
+
+Then I continued (i.e. cp soln.dat contin.dat
+and edited the file to make the surface free
+with the kinematic, capillary and surftang cards
+and set the initial guess card to read).
+
+First with 20 its at a relaxation factor of 0.05
+Followed with 10 of 0.1
+Followed with 10 of 0.4
+Followed with full Newton.
+
+
+Then, for yuks, I thought that really we would rather 
+specify a pressure on the inflow plane, and make it
+an open boundary.  Plotting the pressure of the solution
+with blot we see that it is 5300, and so I switched the inflow
+to that.   i.e.,
+
+BC = FLOW_PRESSURE SS 5 5184.
+
+instead of
+
+$$BC = U NS 5  {h_t*rollsp_b*2/(y15-y5)}
+$$BC = V NS 5 0.
+
+ 
+
+PRS 4/7/97

@@ -1,0 +1,176 @@
+# cont3.input:  Third zero-order continuation step toward stability boundary.
+#
+
+{Include(slot.geom)}
+
+-------------------------------------------------------------------------------
+		      FEM Problem Specifications
+-------------------------------------------------------------------------------
+FEM file			= cont3.exoII
+Output EXODUS II file		= cont3-out.exoII
+GUESS file			= WHOCARES
+SOLN file			= cont3-out.dat
+Write intermediate results	= no
+
+-------------------------------------------------------------------------------
+			General Specifications
+-------------------------------------------------------------------------------
+Number of processors	= 1
+Output Level		= 0
+Debug			= 0 
+Initial Guess		= read_exoII
+Pad Sparse Matrix	= no
+Anneal Mesh on Output	= no
+
+-------------------------------------------------------------------------------
+		   Time Integration Specifications
+-------------------------------------------------------------------------------
+Time integration = steady
+
+-------------------------------------------------------------------------------
+			Solver Specifications
+-------------------------------------------------------------------------------
+Solution Algorithm			= umf
+UMF XDIM				= 20000000
+UMF IDIM				= 20000000
+Number of Newton Iterations		= 10
+Newton correction factor		= 1.0
+Normalized Residual Tolerance		= 1.0e-10
+Residual Ratio Tolerance		= 1.0e-2
+
+-------------------------------------------------------------------------------
+		     Continuation Specifications
+-------------------------------------------------------------------------------
+Continuation                            = loca
+Continuation Type                       = BC
+Boundary condition ID                   = 24
+Boundary condition data float tag       = 1
+Material id                             = 1
+Material property tag                   = 0
+Material property tag subindex          = 0
+Initial parameter value                 = -12800.0
+Final parameter value                   = -13600.0
+delta_s                                 = -100.0
+Maximum number of path steps            = 11
+Minimum path step                       = 2.0e+1
+Maximum path step                       = 1.0e+2
+Continuation Printing Frequency         = 1
+LOCA method                             = zero
+Step control aggressiveness             = 0.0
+
+-------------------------------------------------------------------------------
+		  Boundary Condition Specifications
+-------------------------------------------------------------------------------
+Number of BC = -1
+
+## Geometry first
+##
+BC = GD_LINEAR  SS  1  R_MESH_NORMAL  0  MESH_POSITION2  0  0.0  -1.0
+BC = GD_TABLE   SS  1  R_MESH_NORMAL  0  MESH_POSITION1  0  1.0  LINEAR FILE=upstream_land.dat1
+# BC = PLANE  SS  2  {a2}  {b2}  {c2}  {d2}
+BC = PLANE  SS  3  {a3}  {b3}  {c3}  {d3}
+# BC = PLANE  SS  4  {a4}  {b4}  {c4}  {d4}
+# BC = PLANE  SS  5  {a5}  {b5}  {c5}  {d5}
+BC = GD_LINEAR  SS  5  R_MESH_NORMAL  0  MESH_POSITION2  0  0.0  -1.0
+BC = GD_TABLE   SS  5  R_MESH_NORMAL  0  MESH_POSITION1  0  1.0  LINEAR FILE=downstream_land.dat1
+BC = PLANE  SS  8  {a8}  {b8}  {c8}  {d8}
+BC = PLANE  SS  9  {a9}  {b9}  {c9}  {d9}
+# BC = DX  NS  400  { x4_new - x4 }  1.0
+# BC = DY  NS  400  { y4_new - y4 }  1.0
+## To release this you have to start with theta=1.45
+##
+BC = CA  NS  400  1.65000  0 0 0
+## This next bc is to keep the upstream motion of the mesh from distorting
+## the downstream motion.
+##
+# BC = DX  NS  17  0.0
+
+## No slip surfaces
+##
+BC =  U  NS  1  0.0
+BC =  V  NS  1  0.0
+
+## Inflow 
+##
+BC = GD_LINEAR  SS  3  R_MOMENTUM1  0  VELOCITY2  0  0.0  1.0
+BC = GD_PARAB   SS  3  R_MOMENTUM1  0  MESH_POSITION1  0  { -6.0 * inflow_speed * x6_new * x5_new/S2/S2 }  { 6.0 * inflow_speed * (x6_new + x5_new)/S2/S2 }  { -6.0 * inflow_speed/S2/S2 }
+BC = VELO_TANGENT  SS  3  0  0.0  0.0  0.0
+
+## Web
+##
+BC = VELO_SLIP	SS  21  {1.0/beta}  {webspeed}  0.0  0.0 
+BC = U  NS  9  {webspeed}
+BC = V  NS  9  0.0  
+BC = V  NS  21  0.0
+
+## Contact lines
+##
+## Upstream static contact line
+##
+BC =  U  NS  100  0.0
+BC =  V  NS  100  0.0
+
+## DCL
+##
+BC =  U  NS  700  0.0
+BC =  V  NS  700  0.0
+
+## Downstream static separation line
+##
+BC =  U  NS  400  0.0
+BC =  V  NS  400  0.0
+
+## Now for menisci and DCL disting conditions
+##
+## First upstream
+## Do you want the kinematic condition at the upstream meniscus?
+##
+# BC = VELO_NORMAL  SS  23  0.0
+BC = KINEMATIC  SS  23  0.0
+BC = CAPILLARY  SS  23  {surface_tension}  {vacuum}  0.0
+## Use this to get to really low backpressures
+##
+# BC = CA  NS  700  1.50757  0.0  -1.0  0.0
+BC = CA  NS  700  0.90757  0.0  -1.0  0.0
+BC = CA  NS  100  { 3.14159 - 2.05949 }  0.0  0.0  0.0
+
+## The downstream
+## Do you want the kinematic condition at the downstream meniscus?
+##
+# BC = VELO_NORMAL  SS  6  0.0
+BC = KINEMATIC  SS  6  0.0
+BC = CAPILLARY  SS  6  {surface_tension}  0.0  0.0
+BC = CAP_ENDFORCE  NS  1400  1.0  0.0  0.0  {surface_tension}
+
+## This is for the outflow boundary
+##
+BC = VELO_TANGENT  SS  8  0  0.0  0.0  0.0  0.0
+
+END OF BC
+
+------------------------------------------------------------------------------
+			 Problem Description
+-------------------------------------------------------------------------------
+Number of Materials	= 1
+MAT			= fluid 1
+Coordinate System	= CARTESIAN
+Element Mapping		= isoparametric
+Mesh Motion		= ARBITRARY
+Number of bulk species	= 0
+
+Number of EQ = 5
+EQ = momentum1  Q2	U1	Q2  0.0  1.0  1.0  1.0  1.0  0.0
+EQ = momentum2  Q2	U2	Q2  0.0  1.0  1.0  1.0  1.0  0.0
+EQ = continuity	Q1	P 	Q1	 1.0                 0.0
+EQ = mesh1	Q2	D1	Q2  0.0  0.0  0.0  1.0  0.0  0.0
+EQ = mesh2	Q2	D2	Q2  0.0  0.0  0.0  1.0  0.0  0.0
+                                    div  mas  adv  bnd  dif  src   porous
+
+------------------------------------------------------------------------------
+		    Post Processing Specifications
+------------------------------------------------------------------------------
+Stream Function			= no
+Streamwise normal stress	= yes
+Pressure contours		= yes
+Vorticity Vector		= yes
+Velocity Divergence		= yes

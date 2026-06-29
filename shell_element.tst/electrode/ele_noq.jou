@@ -1,0 +1,69 @@
+## /home/edwilke/cubit/cubit_LINUX.8.0.1_exe
+## Cubit Version 8.0.1
+## Cubit Build 91
+## Revised 05/23/2003 10:44:20 MST
+## Running 07/17/2003 09:50:33 AM
+## Command Options:
+## -warning = On
+## -information = On
+# {include(ele.def)}
+brick x {DX16} y {DY12} z {Z0}
+body 1 move {X16} 0 0
+body 1 move 0 {Y12} 0 
+brick x {DX12} y {DY23} z {Z0}
+body 2 move {X12} 0 0 
+body 2 move 0 {Y23} 0 
+brick x {DX34} y {DY23} z {Z0}
+body 3 move {X34} 0 0
+body 3 move 0 {Y23} 0 
+brick x {DX56} y {DY23} z {Z0}
+body 4 move {X56} 0 0 
+body 4 move 0 {Y23} 0 
+imprint body 1 with body 2 3 4 
+brick x {DX16} y {DY34} z {Z0}
+body 5 move {X16} 0 0
+body 5 move 0 {Y34} 0 
+imprint body 5 with body 2 3 4 
+brick x {DX16} y {DY45} z {Z0}
+body 6 move {X16} 0 0
+body 6 move 0 {Y45} 0 
+brick x {DX16} y {DY56} z {Z0}
+body 7 move {X16} 0 0
+body 7 move 0 {Y56} 0 
+merge all 
+surface 1 7 13 19 30 41 47 size 0.5 
+mesh surface 1 7 13 19 30 41 47 
+block 1 surface 1 7 13 19 
+block 2 surface 30 
+block 3 surface 41 
+block 4 surface 47 
+block 1 2 3 4 element type quad4 
+nodeset 10 curve 4 
+nodeset 20 curve 1 37 63 89 101 
+nodeset 25 curve 89 
+nodeset 28 curve 101
+nodeset 30 curve 102 
+nodeset 40 curve 103 91 65 15 3 
+nodeset 45 curve 91 
+nodeset 48 curve 103
+nodeset 50 curve 38 78 26 84 14 
+nodeset 60 curve 64 
+nodeset 70 curve 90 
+nodeset 80 curve 13 84 27 56 
+nodeset 90 curve 25 78 39 52 
+nodeset 99 curve 99 
+nodeset 100 curve 100 
+sideset 10 curve 4 
+sideset 20 curve 1 37 63 89 101 
+sideset 25 curve 89 
+sideset 28 curve 101
+sideset 30 curve 102 
+sideset 40 curve 103 91 65 15 3 
+sideset 45 curve 91 
+sideset 48 curve 103
+sideset 50 curve 38 78 26 84 14 
+sideset 60 curve 64 
+sideset 70 curve 90 
+sideset 80 curve 13 84 27 56 
+sideset 90 curve 25 78 39 52 
+export genesis "ele_noq.exoII"

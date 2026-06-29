@@ -1,0 +1,5 @@
+tried the wild big step of 
+Gap from 0.035 to -0.05
+Visc from 2.3 to 5.3
+Lame_mu from 2.7e8 to 1.7e6
+and relaxing DX_RS on ends of roll

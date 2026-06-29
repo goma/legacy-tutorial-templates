@@ -1,0 +1,91 @@
+ TITLE 
+  Flooded-roll nip
+
+$ GEOMETRY AND OPERATING CONDITIONS (MKS) 
+$ gap (leading edge to substrate)        {Gap = 0.001} {Gap_new = 0.001}
+$ roll cover thickness (1" = 0.0254)     {d = 0.0254/2.}
+$ bottom roll speed			 {rollsp_b = 0.01}
+$ top roll speed			 {rollsp_t = 0.1}
+
+$ Roll Radius                            {R_I = 5.*0.0254}
+$ Outer Roll Radius                      {R_O = R_I + d}
+$
+$  Peclet number is rho*L*Cp*U/K  and U is  rollsp_b*R_O
+
+$ Roll extent   {theta1 = 60}   {theta2 = 120}
+
+$
+$  MESH PARAMETERS
+$
+${no_elem_along_roll = 30}
+${no_elem_across_roll_cover = 3}
+${no_elem_outflow = 5}
+
+ point  1   {x1= 0}           {y1=0}
+ point  2   {x2= R_I*cosd(theta1)}   {y2=R_I*sind(theta1)}
+ point  3   {x3= R_I*cosd(theta2)}   {y3=R_I*sind(theta2)}
+ point  4   {x4= R_O*cosd(theta1)}   {y4=R_O*sind(theta1)}
+ point  5   {x5= R_O*cosd(theta2)}   {y5=R_O*sind(theta2)}
+
+ {y11 = Gap + y1 + 2.*R_I + 2.*d}
+ {ym  = y1 + R_O + Gap/2}
+
+ point 11   {x11 = 0}    {y11}
+ point 12   {x12 = x2}   {y12 = 2.*ym - y2}
+ point 13   {x13 = x3}   {y13 = 2.*ym - y3}
+ point 14   {x14 = x4}   {y14 = 2.*ym - y4}
+ point 15   {x15 = x5}   {y15 = 2.*ym - y5}
+
+ LINE     1  CIRC     2     3    1    {no_elem_along_roll}  1.0
+ LINE     2  CIRC     4     5    1    {no_elem_along_roll}  1.0
+ LINE     3  CIRC     13    12   11    {no_elem_along_roll}  1.0
+ LINE     4  CIRC     15    14   11    {no_elem_along_roll}  1.0
+ LINE     5  STR     15     5    0    {no_elem_outflow}  1.0
+ LINE     6  STR     14     4    0    {no_elem_outflow}  1.0
+ LINE     7  STR     2     4    0    {no_elem_across_roll_cover}  1.0
+ LINE     8  STR     3     5    0    {no_elem_across_roll_cover}  1.0
+ LINE     9  STR     12     14    0    {no_elem_across_roll_cover}  1.0
+ LINE     10  STR    13     15    0    {no_elem_across_roll_cover}  1.0
+
+
+ REGION     1     1  -1 -7 -2 -8
+ REGION     2     2  -3 -9 -4 -10
+ REGION     3     3  -2 -5 -4 -6
+ SCHEME 1 M
+ SCHEME 2 M
+
+ BODY       1 2 3
+
+ NODEBC 1 1
+ NODEBC 2 2
+ NODEBC 3 3
+ NODEBC 4 4
+ NODEBC 5 5
+ NODEBC 6 6
+ NODEBC 7 7
+ NODEBC 8 8
+ NODEBC 9 9
+ NODEBC 10 10
+
+ ELEMBC 1 1
+ ELEMBC 2 2
+ ELEMBC 3 3
+ ELEMBC 4 4
+ ELEMBC 5 5
+ ELEMBC 6 6
+ ELEMBC 7 7
+ ELEMBC 8 8
+ ELEMBC 9 9
+ ELEMBC 10 10
+
+ POINBC 150 15
+ POINBC 50   5
+ POINBC 20   2
+ POINBC 40   4
+ POINBC 30   3
+ POINBC 130  13
+ POINBC 140  14
+ POINBC 120  12
+ RENUM
+ NINE
+ EXIT  

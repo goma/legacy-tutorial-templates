@@ -1,0 +1,400 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 83 (proc node 83) (-2.06567, 4.92163)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 84 (proc node 84) (-2.06567, 5.001)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+			VELO_TANGENT    (7) from SS 500
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 85 (proc node 85) (-2.06567, 0.001)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   V               (8) from NS 400
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 86 (proc node 86) (-2.06567, 0.0803651)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 89 (proc node 89) (-2.06567, 0.15973)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 91 (proc node 91) (-2.06567, 0.239095)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 93 (proc node 93) (-2.06567, 0.31846)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 95 (proc node 95) (-2.06567, 0.397825)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 97 (proc node 97) (-2.06567, 0.47719)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 99 (proc node 99) (-2.06567, 0.556556)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 101 (proc node 101) (-2.06567, 0.635921)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 103 (proc node 103) (-2.06567, 0.715286)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 105 (proc node 105) (-2.06567, 0.794651)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 107 (proc node 107) (-2.06567, 0.874016)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 109 (proc node 109) (-2.06567, 0.953381)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 111 (proc node 111) (-2.06567, 1.03275)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 113 (proc node 113) (-2.06567, 1.11211)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 115 (proc node 115) (-2.06567, 1.19148)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 117 (proc node 117) (-2.06567, 1.27084)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 119 (proc node 119) (-2.06567, 1.35021)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 121 (proc node 121) (-2.06567, 1.42957)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 123 (proc node 123) (-2.06567, 1.50894)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 125 (proc node 125) (-2.06567, 1.5883)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 127 (proc node 127) (-2.06567, 1.66767)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 129 (proc node 129) (-2.06567, 1.74703)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 131 (proc node 131) (-2.06567, 1.8264)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 133 (proc node 133) (-2.06567, 1.90576)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 135 (proc node 135) (-2.06567, 1.98513)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 137 (proc node 137) (-2.06567, 2.06449)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 139 (proc node 139) (-2.06567, 2.14386)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 141 (proc node 141) (-2.06567, 2.22322)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 143 (proc node 143) (-2.06567, 2.30259)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 145 (proc node 145) (-2.06567, 2.38195)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 147 (proc node 147) (-2.06567, 2.46132)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 149 (proc node 149) (-2.06567, 2.54068)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 151 (proc node 151) (-2.06567, 2.62005)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 153 (proc node 153) (-2.06567, 2.69941)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 155 (proc node 155) (-2.06567, 2.77878)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 157 (proc node 157) (-2.06567, 2.85814)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 159 (proc node 159) (-2.06567, 2.93751)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 161 (proc node 161) (-2.06567, 3.01687)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 163 (proc node 163) (-2.06567, 3.09624)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 165 (proc node 165) (-2.06567, 3.1756)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 167 (proc node 167) (-2.06567, 3.25497)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 169 (proc node 169) (-2.06567, 3.33433)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 171 (proc node 171) (-2.06567, 3.4137)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 173 (proc node 173) (-2.06567, 3.49306)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 175 (proc node 175) (-2.06567, 3.57243)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 177 (proc node 177) (-2.06567, 3.65179)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 179 (proc node 179) (-2.06567, 3.73116)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 181 (proc node 181) (-2.06567, 3.81052)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 183 (proc node 183) (-2.06567, 3.88989)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 185 (proc node 185) (-2.06567, 3.96925)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 187 (proc node 187) (-2.06567, 4.04862)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 189 (proc node 189) (-2.06567, 4.12798)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 191 (proc node 191) (-2.06567, 4.20735)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 193 (proc node 193) (-2.06567, 4.28671)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 195 (proc node 195) (-2.06567, 4.36608)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 197 (proc node 197) (-2.06567, 4.44544)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 199 (proc node 199) (-2.06567, 4.52481)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 201 (proc node 201) (-2.06567, 4.60417)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 203 (proc node 203) (-2.06567, 4.68354)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 205 (proc node 205) (-2.06567, 4.7629)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 207 (proc node 207) (-2.06567, 4.84227)
+ R_MOMENTUM1     gets   DARCY_CONTINUOUS (1) from SS 100
+			LINEAR_WETTING_SIC (2) from SS 100
+ R_MOMENTUM2     gets   LINEAR_WETTING_SIC (2) from SS 100
+ R_POR_LIQ_PRES  gets   POR_LIQ_FLUX_FILL (0) from SS 100
+
+At global node 1767 (proc node 1767) (1.101, 1.601)
+ R_MOMENTUM1     gets   U               (5) from NS 200
+ R_MOMENTUM2     gets   V               (6) from NS 200
+
+At global node 1899 (proc node 1899) (-0.399, 5.001)
+ R_MOMENTUM1     gets   VELO_NORMAL     (3) from SS 150
+			VELO_NORMAL     (3) from SS 150
+
+At global node 1979 (proc node 1979) (1.101, 0.001)
+ R_MOMENTUM1     gets   U               (5) from NS 200
+ R_MOMENTUM2     gets   V               (6) from NS 200
+

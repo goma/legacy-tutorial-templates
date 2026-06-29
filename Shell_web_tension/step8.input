@@ -1,0 +1,299 @@
+# step1.input: Find the steady-state solution on the coarse
+# mesh with all contact lines fixed.
+#
+
+{Include(slot.geom)}
+
+-------------------------------------------------------------------------------
+		      FEM Problem Specifications
+-------------------------------------------------------------------------------
+FEM file			= tmp.int
+Output EXODUS II file		= step7_out.exoII
+GUESS file			= contin.dat
+SOLN file			= soln.dat
+Write intermediate results	= yes
+
+-------------------------------------------------------------------------------
+			General Specifications
+-------------------------------------------------------------------------------
+Number of processors	= 1
+Output Level		= 0
+Debug			= 0 
+$Initial Guess		= read_exoII_file tmp.int
+Initial Guess		= read
+Pad Sparse Matrix	= no
+Anneal Mesh on Output	= no
+
+-------------------------------------------------------------------------------
+		   Time Integration Specifications
+-------------------------------------------------------------------------------
+Time integration = steady
+
+-------------------------------------------------------------------------------
+	   		Continuation Specifications
+-------------------------------------------------------------------------------
+Continuation                      = none
+$Continuation                      = loca
+Continuation Type                 = BC
+Boundary condition ID             = 19
+Boundary condition data float tag = 1
+Material id                       = 1
+Material property tag             = 1600
+Material property tag subindex    = 0
+Initial parameter value           = {webspeed}
+Final parameter value             = {10.0 * webspeed}
+delta_s                           = 200.
+Maximum number of path steps      = 92
+Minimum path step                 = 20
+Maximum path step                 = 500
+Continuation Printing Frequency   = 1
+LOCA method                       = zero
+Step control aggressiveness       = 0.08
+Number of continuation conditions = -1
+$CC = BC 20 0 1 {webspeed} {10.0 * webspeed}
+$CC = BC 15 0 1 {gd_c0} {10.0 * gd_c0}
+$CC = BC 15 1 1 {gd_c1} {10.0 * gd_c1}
+$CC = BC 15 2 1 {gd_c2} {10.0 * gd_c2}
+END OF CC
+
+-------------------------------------------------------------------------------
+			Solver Specifications
+-------------------------------------------------------------------------------
+# GMRES
+# Solution Algorithm			= gmres
+# Preconditioner			= dom_decomp
+# Subdomain Solver			= ilut
+# Size of Krylov subspace		= 200
+# Maximum Linear Solve Iterations	= 100
+# Orthogonalization			= modified
+#
+# LU
+# Solution Algorithm			= lu
+#
+# UMF
+Solution Algorithm			= umf
+#
+Number of Newton Iterations		= 30
+Newton correction factor		= 1
+Normalized Residual Tolerance		= 4.0e-6
+Residual Ratio Tolerance		= 1.0e-2
+Pressure Stabilization                  = yes
+Pressure Stabilization Scaling          = 1.0
+Linear Stability                        = no
+
+------------------------------------------------------------
+               Eigensolver Specifications                 
+------------------------------------------------------------
+Eigen Algorithm                  = cayley
+Eigen Cayley Sigma               = -100.0
+Eigen Cayley Mu                  = -700.0
+Eigen Number of modes            = 6
+Eigen Record modes               = 2
+Eigen Size of Krylov subspace    = 480
+Eigen Matrix Output              = no
+Eigen Relative tolerance         = 1.0e-12
+Eigen Linear Solver tolerance    = 5.0e-6
+Eigenvalue output frequency      = 1
+Eigenvector output frequency     = 1
+
+-------------------------------------------------------------------------------
+		  Boundary Condition Specifications
+-------------------------------------------------------------------------------
+Number of BC = -1
+
+## Geometry first
+##
+BC = GD_LINEAR  SS 30  R_MESH_NORMAL  0  MESH_POSITION2  0  0.0  -1.0
+BC = GD_TABLE   SS 30  R_MESH_NORMAL  0  MESH_POSITION1  0  1.0  LINEAR FILE=downstream_land.dat
+#BC = PLANE SS 20 1.0 0.0 0.0 {slot_width} 
+BC = PLANE SS 20 0.0 1.0 0.0 {-y7} 
+#BC = PLANE SS 40 1.0 0.0 0.0 0.0 
+BC = GD_LINEAR  SS 10  R_MESH_NORMAL  0  MESH_POSITION2  0  0.0  -1.0
+BC = GD_TABLE   SS 10  R_MESH_NORMAL  0  MESH_POSITION1  0  1.0  LINEAR FILE=upstream_land.dat
+#BC = PLANE  SS 60  0.0 1.0 0.0 {-y1}
+BC = PLANE  SS 50  {a50} {b50} 0.0 {d50}
+$BC = DX  NS 60  0.0 1.0
+$BC = DY  NS 60  0.0 1.0
+#BC = DY  NS 61  0.0 1.0
+#BC = DY  NS 62  0.0 1.0
+#BC = DX  NS 63  0.0 1.0
+#BC = DY  NS 63  0.0 1.0
+#BC = GD_CIRC  SS 63  R_MESH_NORMAL 0 MESH_POSITION1 0 3.305622703 0.1 1.0
+#BC = GD_CIRC  SS 63  R_MESH_NORMAL 0 MESH_POSITION2 0 0.0 3.305622703 1.0
+
+## This next bc is to keep the upstream motion of the mesh from distorting
+## the downstream motion.
+##
+# BC = DX  NS  17  0.0
+BC = DX  NS  91  0.0
+$$BC = DY  NS  91  0.0
+BC = DY  NS  92  0.0
+BC = DX  NS  93  0.0
+
+## No slip surfaces
+##
+BC =  U  NS 10  0.0
+BC =  V  NS 10  0.0
+BC =  U  NS 30  0.0
+BC =  V  NS 30  0.0
+$BC = DX  NS 10  0.0
+$BC = DY  NS 10  0.0
+$BC = DX  NS 30  0.0
+$BC = DY  NS 30  0.0
+#BC =  U  NS 20  0.0
+#BC =  V  NS 20  0.0
+#BC =  U  NS 40  0.0
+#BC =  V  NS 40  0.0
+#BC =  U  NS 50  0.0
+#BC =  V  NS 50  0.0
+
+
+## Inflow 
+##
+BC = GD_LINEAR  SS 20  R_MOMENTUM2  0  VELOCITY2  0  0.0  1.0
+BC = GD_PARAB   SS 20  R_MOMENTUM2  0  MESH_POSITION1 0 {gd_c0} {gd_c1} {gd_c2}
+BC = VELO_TANGENT  SS 20  0  0.0  0.0  0.0
+BC = DX NS 20 0.0
+BC = DY NS 20 0.0
+
+## Web
+##
+BC = VELO_SLIP	SS 99  {1.0/beta}  {webspeed}  0.0  0.0 
+#BC = V  NS 99  0.0
+#BC = U  NS 60  {webspeed}
+#BC = V  NS 60  0.0  
+BC = VELO_TANGENT SS 60 0 {webspeed} 0.0 0.0
+BC = VELO_NORMAL SS 60 0.0
+
+## Contact lines
+##
+## Upstream static contact line
+##
+BC =  U  NS 100  0.0
+BC =  V  NS 100  0.0
+$BC =  DX NS 100  0.0
+$BC =  DY NS 100  0.0
+
+## DCL
+##
+BC =  U  NS 200  0.0
+#BC =  U  NS 200  {webspeed}
+BC =  V  NS 200  0.0
+#BC =  DX NS 200  0.0
+#BC =  DY NS 200  0.0
+
+## Now for menisci and DCL disting conditions
+##
+## First upstream
+## Do you want the kinematic condition at the upstream meniscus?
+##
+$BC = VELO_NORMAL  SS 70  0.0
+ BC = KINEMATIC_COLLOC  SS 70  0.0
+ BC = CAPILLARY  SS 70  {surface_tension}  {0.0}  0.0
+ BC = CA  NS 100  0.90757  0.0  -1.0  0.0
+ BC = CA  NS 200  2.05949  0.0  1.0  0.0
+$$Remember this ol' trick. See tutorial. 
+ BC = GD_LINEAR SS 60 R_MESH2 0 MESH_POSITION1 0 -0 0.
+
+
+## The downstream
+## Do you want the kinematic condition at the downstream meniscus?
+##
+$BC = VELO_NORMAL  SS 40  0.0
+ BC = KINEMATIC_COLLOC  SS 40  0.0
+ BC = CAPILLARY  SS 40  {surface_tension}  0.0  0.0
+ BC = CAP_ENDFORCE  NS 400  1.0  0.0  0.0  {surface_tension}
+ BC = CA  NS 300  1.3  0.0  0.0  0.0
+$BC = DX  NS  300  0.0  1.0
+$BC = DY  NS  300  0.0  1.0
+ BC =  U  NS 300  0.0
+ BC =  V  NS 300  0.0
+
+
+
+## This is for the outflow boundary
+##
+BC = VELO_TANGENT  SS 50  0  0.0  0.0  0.0  0.0
+
+## Shell BC's for web
+#BC = DX NS 60 0.0
+#BC = DY NS 60 0.0
+$BC = DX NS 80 0.0
+$BC = DY NS 80 0.0
+
+$$$Upstream idler
+BC = DX NS 600 0.0
+BC = DY NS 600 {upstream_idler_y_displacement} 1.0
+
+$$Downstream idler
+$BC = DX NS 500 0.
+$BC = DY NS 500 0.
+BC = DX NS 500 {xnew_1 - xold_1} 1.0
+BC = DY NS 500 {ynew_1 - yold_1} 1.0
+
+
+
+
+#BC = SH_K NS 200 0.0
+BC = SH_K NS 500 0.0
+BC = SH_K NS 600 0.0
+$BC = SH_K NS 60 0.
+#BC = SH_K NS 80 0.0
+
+#BC = SH_TENS NS 200 10.0
+#BC = SH_TENS NS 500 10000.0
+BC = SH_TENS NS 600 {web_tension}
+BC = SH_FLUID_STRESS SS 60 1.0
+
+END OF BC
+
+------------------------------------------------------------------------------
+			 Problem Description
+-------------------------------------------------------------------------------
+Number of Materials	= 3
+
+MAT			= fluid 1
+Coordinate System	= CARTESIAN
+Element Mapping		= isoparametric
+Mesh Motion		= ARBITRARY
+Number of bulk species	= 0
+
+Number of EQ = 5
+EQ = momentum1  Q1	U1	Q1  0.0  1.0  1.0  1.0  1.0  0.0
+EQ = momentum2  Q1	U2	Q1  0.0  1.0  1.0  1.0  1.0  0.0
+EQ = continuity	Q1	P 	Q1	 1.0                 0.0
+EQ = mesh1	Q1	D1	Q1  0.0  0.0  0.0  1.0  0.0  0.0
+EQ = mesh2	Q1	D2	Q1  0.0  0.0  0.0  1.0  0.0  0.0
+                                    div  mas  adv  bnd  dif  src   porous
+MAT = shell 2
+
+Coordinate System      = CARTESIAN
+Element Mapping        = isoparametric
+Mesh Motion            = ARBITRARY
+Number of bulk species = 0
+
+Number of EQ = 4
+EQ = shell_curvature Q1  K     Q1        1. 
+EQ = shell_tension   Q1  TENS  Q1        1. 
+EQ = mesh1      Q1 D1 Q1  0 0 1 1 0
+EQ = mesh2      Q1 D2 Q1  0 0 1 1 0
+                                      dif  src  por
+                                    div  mas  adv  bnd  dif  src   porous
+MAT = shell 3
+
+Coordinate System      = CARTESIAN
+Element Mapping        = isoparametric
+Mesh Motion            = ARBITRARY
+Number of bulk species = 0
+
+Number of EQ = 4
+EQ = shell_curvature Q1  K     Q1        1. 
+EQ = shell_tension   Q1  TENS  Q1        1. 
+EQ = mesh1      Q1 D1 Q1  0 0 1 1 0
+EQ = mesh2      Q1 D2 Q1  0 0 1 1 0
+                                      dif  src  por
+
+------------------------------------------------------------------------------
+		    Post Processing Specifications
+------------------------------------------------------------------------------
+Stream Function			= no

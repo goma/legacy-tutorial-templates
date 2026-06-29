@@ -1,0 +1,262 @@
+
+{include(roll.fas)}
+ ---
+ FEM File Specifications
+ ---
+$$FEM file                         = 3d.exoII
+FEM file                         = tmp.int
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results	 = yes
+ ---
+General Specifications
+ ---
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0
+$$Initial Guess                    = read
+Initial Guess                    = read_exoII_file restart.exoII
+$$Initial Guess                    = read_exoII_file tmp.int
+Pad Sparse Matrix                = no
+ --- 
+Time integration                 = steady
+
+---
+Continuation Specifications
+---
+Continuation                     = none
+Continuation Type                = BC
+Boundary condition ID            = 3
+Boundary condition data float tag = 0
+Material id                       = 1
+Material property tag             = 5200
+Material property tag subindex     = 0
+$$Initial parameter value           =  6.225e+05
+Initial parameter value           =  {-rollsp_t}
+Final parameter value             = {-3*rollsp_t}
+delta_s                           = {rollsp_t/10}}
+Maximum number of path steps      = 40
+Minimum path step                 =  { rollsp_t/100}
+Maximum path step                 =  { 6.e7}
+Continuation Printing Frequency                = 1
+
+-----------------------------------
+Augmenting Conditions Specifications
+-----------------------------------
+Number of augmenting conditions = -1
+$$AC = VC   {mat_id = 1} {volid = 1} {bcid = 6} {dfid=0} {compid = 0} {const =3.158035e-05}
+END OF AC
+
+------------------------------------------------------------
+                 Hunting Specifications
+------------------------------------------------------------
+Number of hunting conditions  = -1
+HC = BC 0 0    1 {rollsp_b} {3.0*rollsp_b} {0.1*rollsp_b} {0.1*rollsp_b} {1.e7}
+HC = BC 3 0    1 {-rollsp_t} {-3.0*rollsp_t} {0.1*rollsp_t} {0.1*rollsp_t} {1.e7}
+END OF HC
+
+ ---
+Solver Specifications
+ ---
+Solution Algorithm               = gmres
+Preconditioner                   = dom_decomp
+Matrix subdomain solver          = ilu
+Matrix Scaling                   = row_sum
+Matrix output type               = 5
+Size of Krylov subspace          = 350
+$$Matrix reorder                   = rcm
+Orthogonalization                = classical
+Matrix factorization save = 1
+Maximum Linear Solve Iterations  = 350
+$$$Matrix drop tolerance            = 10.0
+Matrix ILUT fill factor = 5
+
+Number of Newton Iterations      = 10
+Newton correction factor         = 1
+Normalized Residual Tolerance    = 1.0e-7
+Residual Ratio Tolerance         = 1.0e-3
+Pressure Stabilization           = yes
+Pressure Stabilization Scaling   = 0.05 
+
+ ---
+Boundary Condition Specifications
+ ---
+Number of BC			 = -1              
+
+
+$$ Linear Velocity at roll surfaces
+BC = VELO_TANGENT_3D SS 2 {rollsp_b} 0. 0. -1.
+BC = W NS 2 0.
+BC = VELO_NORMAL SS 2 0
+BC = VELO_TANGENT_3D SS 4 {-rollsp_t} 0. 0. -1.
+BC = W NS 4 0.
+BC = VELO_NORMAL  SS 4 0
+
+$ Right now do nothing regarding flow
+$ at inflow and outflow bndrys
+ 
+$$ Inflow boundary  (specified pressure or velocity)
+BC = FLOW_PRESSURE SS 5 9.033860e+02
+BC = W NS 5 0.
+$$BC = U NS 5  {h_t*rollsp_b*2/(y15-y5)}
+BC = V NS 5 0.
+$
+$ Film Split Meniscus
+$
+$$BC = VELO_NORMAL SS 100 0.
+BC = KINEMATIC SS 100 0.
+BC = CAPILLARY SS 100 0.04 0 0 0
+BC = SURFTANG_EDGE SS 6 100 {sind(theta1)} {cosd(theta1)} 0. 0.04
+BC = SURFTANG_EDGE SS 66 100 {sind(theta1)} {-cosd(theta1)}  0. 0.04
+
+$$Fully developed outflow cards
+$$BC = VELO_TANGENT_3D SS 6 0. 0. 0. -1.
+$$BC = VELO_TANGENT_3D SS 66 0. 0. 0. -1.
+BC = W NS 6 0.
+BC = W NS 66 0.
+
+BC = W NS 11 0.
+BC = W NS 22 0.
+
+BC = PLANE SS  5    1.                0.   0.  {-x5} 
+BC = PLANE SS  6   {-tand(-theta1)}   1.   0.  {-y11_new}  
+BC = PLANE SS  66   {-tand(theta1)}   1.   0.  {-y1}  
+
+BC = PLANE SS 11 0. 0. 1. 0.
+BC = PLANE SS 22 0. 0. 1. 0.05
+
+$$ roll surfaces (the r_mesh_normal ones don't work because we cannot put
+$$                two ROT conditions on the same side set and same condition
+$$                So we won't rotate for now.  Need new conditions here.  GEOM
+
+BC = GD_PARAB SS 2 R_MESH2 0 MESH_POSITION2 0 {x1*x1 + y1*y1 - R_O_new*R_O_new} {-2.*y1} 1
+BC = GD_PARAB SS 2 R_MESH2 0 MESH_POSITION1 0 {0.} {-2.*x1} 1
+
+BC = GD_PARAB SS 4 R_MESH2 0 MESH_POSITION2 0 {x11*x11 + y11_new*y11_new - R_O_new*R_O_new} {-2.*y11_new} 1
+BC = GD_PARAB SS 4 R_MESH2 0 MESH_POSITION1 0 {0.} {-2.*x11} 1
+
+######
+END OF BC 
+######
+
+Rotation Specifications =
+
+
+ROT = MESH SURFACE 5  PLANE 5 T1  0  T2  0 SEED  -0. 0. 1. 
+ROT = MESH SURFACE 6  PLANE 6 T1  0  T2  0 SEED  -0. 0. 1. 
+ROT = MESH SURFACE 66  PLANE 66 T1  0  T2  0 SEED  -0. 0. 1. 
+ROT = MESH SURFACE 4  T1 0 GD_PARAB 4   T2  0 SEED  -0. 0. 1. 
+ROT = MESH SURFACE 2  T1 0 GD_PARAB 2   T2  0 SEED  -0. 0. 1. 
+ROT = MESH SURFACE 11  T1 0 T2 0 PLANE 11 BASIS_RESEED 0. -1. 0.
+ROT = MESH SURFACE 22  T1 0 T2 0 PLANE 22 BASIS_RESEED 0. -1. 0.
+
+$$ROT = MOM SURFACE 100  T1 0 VELO_NORMAL 100   T2 0 BASIS_RESEED  -0. 0. -1. 
+ROT = MESH SURFACE 100  T1  0  KINEMATIC   100 T2  0 BASIS_RESEED  -0. 0. -1. 
+
+ROT = MOM SURFACE  4  VELO_TANGENT_3D  4 VELO_NORMAL  4   T2  0 SEED  -1. 0. 0.
+ROT = MOM SURFACE  2  VELO_TANGENT_3D  2 VELO_NORMAL  2   T2  0 SEED  -1. 0. 0.
+$$$ROT = MOM SURFACE  4  T1 0  VELO_NORMAL  4   T2  0 SEED  -1. 0. 0.
+$$ROT = MOM SURFACE  2  T1 0  VELO_NORMAL  2   T2  0 SEED  -1. 0. 0.
+
+$$ROT = MOM SURFACE 6 VELO_TANGENT_3D  6 T1 0 T2 0 BASIS_RESEED 0. 0. 1
+$$ROT = MOM SURFACE 66 VELO_TANGENT_3D  66 T1 0 T2 0 BASIS_RESEED 0. 0. 1
+
+$$ROT = MOM SURFACE 6  T1 0 T2 0 W 6   BASIS_RESEED  -0. 0. 1. 
+$$ROT = MOM SURFACE 66 T1 0 T2 0 W 66  BASIS_RESEED  -0. 0. 1. 
+
+ROT = MESH EDGE 100 6 PLANE 6 KINEMATIC 100 T 0 NONE
+ROT = MESH EDGE 100 66 PLANE 66 KINEMATIC 100 T 0 NONE
+ROT = MESH EDGE 6 4 PLANE 6 GD_PARAB 4 T 0 NONE
+ROT = MESH EDGE 66 2 PLANE 66 GD_PARAB 2 T 0 NONE
+#ROT = MESH EDGE 2 5 PLANE 5 GD_PARAB 2 T 0 NONE
+#ROT = MESH EDGE 4 5 PLANE 5 GD_PARAB 4 T 0 NONE
+ROT = MESH EDGE 100 11 T 0 KINEMATIC 100 PLANE 11 NONE
+ROT = MESH EDGE 100 22 T 0 KINEMATIC 100 PLANE 22 NONE
+ROT = MESH EDGE 6 11 PLANE 6 T 0 PLANE 11 NONE
+ROT = MESH EDGE 66 11 PLANE 66 T 0 PLANE 11 NONE
+ROT = MESH EDGE 6 22 PLANE 6 T 0 PLANE 22 NONE
+ROT = MESH EDGE 66 22 PLANE 66 T 0 PLANE 22 NONE
+#ROT = MESH EDGE 5 11 PLANE 5 T 0 PLANE 11 NONE
+#ROT = MESH EDGE 5 22 PLANE 5 T 0 PLANE 22 NONE
+
+#ROT = MESH EDGE 4 11 T 0 GD_PARAB 4 PLANE 11 NONE
+#ROT = MESH EDGE 2 11 T 0 GD_PARAB 2 PLANE 11 NONE
+#ROT = MESH EDGE 4 22 T 0 GD_PARAB 4 PLANE 22 NONE
+#ROT = MESH EDGE 2 22 T 0 GD_PARAB 2 PLANE 22 NONE
+
+ROT = MOM EDGE 6 4 VELO_TANGENT_3D 4 VELO_NORMAL 4 T 0 NONE
+ROT = MOM EDGE 66 2 VELO_TANGENT_3D 2 VELO_NORMAL 2 T 0 NONE
+$$These are going to get surftangs
+$ROT = MOM EDGE 100 66 T 0  T 0  W 66 NONE
+$ROT = MOM EDGE 100 6  T 0 T 0  W 6 NONE
+ROT = MOM EDGE 100 11 T 0 T 0  W 11 NONE
+ROT = MOM EDGE 100 22 T 0 T 0  W 22 NONE
+$
+ROT = MOM EDGE 2 11 VELO_TANGENT_3D 2 VELO_NORMAL 2  W 11 NONE
+ROT = MOM EDGE 4 11 VELO_TANGENT_3D 4 VELO_NORMAL 4  W 11 NONE
+ROT = MOM EDGE 2 22 VELO_TANGENT_3D 2 VELO_NORMAL 2  W 22 NONE
+ROT = MOM EDGE 4 22 VELO_TANGENT_3D 4 VELO_NORMAL 4  W 22 NONE
+
+$
+$$ROT = MOM VERTEX 100 6 11 SURFTANG_EDGE 100 T 0  W 11 NONE
+$$ROT = MOM VERTEX 100 6 22 SURFTANG_EDGE 100 T 0  W 22 NONE
+$$ROT = MOM VERTEX 100 66 11 SURFTANG_EDGE 100 T 0  W 11 NONE
+$$ROT = MOM VERTEX 100 66 22 SURFTANG_EDGE 100 T 0  W 22 NONE
+ROT = MESH VERTEX 6 11 4 PLANE 6 GD_PARAB 4 PLANE 11 NONE
+ROT = MESH VERTEX 6 11 100 PLANE 6 KINEMATIC 100 PLANE 11 NONE
+ROT = MESH VERTEX 6 22 4 PLANE 6 GD_PARAB 4 PLANE 22 NONE
+ROT = MESH VERTEX 6 22 100 PLANE 6 KINEMATIC 100 PLANE 22 NONE
+ROT = MESH VERTEX 66 11 2 PLANE 66 GD_PARAB 2 PLANE 11 NONE
+ROT = MESH VERTEX 66 11 100 PLANE 66 KINEMATIC 100 PLANE 11 NONE
+ROT = MESH VERTEX 66 22 2 PLANE 66 GD_PARAB 2 PLANE 22 NONE
+ROT = MESH VERTEX 66 11 100 PLANE 66 KINEMATIC 100 PLANE 11 NONE
+
+END OF ROT
+
+----
+Problem Description
+---
+ 
+Number of Materials  =  1
+ 
+
+MAT = liquid   1
+
+  Coordinate System = CARTESIAN
+  Element Mapping   = isoparametric
+  Mesh Motion = ARBITRARY
+  Number of bulk species = 0
+
+Number of EQ			 = 7
+EQ = momentum1  Q1	U1	Q1	     0.  0.  1.   1.0    0.0    0.
+EQ = momentum2  Q1	U2	Q1	     0.  0.  1.   1.0   0.0    0
+EQ = momentum3  Q1	U3	Q1	     0.  0.  1.   1.0   0.0    0.
+EQ = continuity	Q1	P 	Q1	1.                          0.
+
+EQ = mesh1	Q1	D1	Q1	         0.   0.     1.   1.    0.  0.
+EQ = mesh2	Q1	D2	Q1	         0.   0.     1.   1.    0.  0.
+EQ = mesh3	Q1	D3	Q1	         0.   0.     1.   1.    0.  0.
+
+
+                                       div  ms  adv   bnd  dif    src   porous
+
+
+Post Processing Specifications
+ 
+Stream Function = yes 
+Streamwise normal stress = yes
+Pressure contours = yes
+Second Invarient of Strain = yes
+Mesh Dilatation = yes
+Navier Stokes Residuals = yes
+Moving Mesh Residuals = yes  
+Mass Diffusion Vectors = no
+Mass Fluxlines = no
+Energy Conduction Vectors = no
+Energy Fluxlines = no
+Time Derivatives = yes
+Mesh Stress Tensor = yes
+ 
+
+

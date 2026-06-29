@@ -1,0 +1,90 @@
+## /usr/local/bin/cubit_Sep1698, Cubit Version 2.0.3-16, Run on 09/16/98 at 03:24:51 PM
+## Command Options:
+## -warning = On
+## -information = On
+{include(slot.geom)}
+nodeset associativity on 
+set associativity complete on 
+import free mesh "step5_out.exoII" step last
+label surface on 
+display 
+
+curve 258 scheme bias fine size {el_med} coarse size {el_hug} start vertex 160 
+curve 286 scheme bias fine size {el_med} coarse size {el_hug} start vertex 174 
+curve 262 283 size {el_sml2}
+surface 180 scheme map 
+mesh surface 180 
+curve 309 scheme bias fine size {el_tny} coarse size {el_med} start vertex 182 
+curve 308 scheme bias fine size {el_tny} coarse size {el_med} start vertex 180 
+curve 295 size {el_tny}
+surface 196 scheme pave 
+mesh surface 196 
+curve 298 272 278 size {el_tny3}
+curve 310 314 size {el_tny}
+surface 200 scheme pave 
+mesh surface 200 
+curve 277 scheme bias fine size {el_tny} coarse size {el_med} start vertex 173 
+curve 325 scheme bias fine size {el_tny} coarse size {el_med} start vertex 188 
+curve 321 size {el_big}
+curve 245 interval 5
+surface 208 scheme pave 
+mesh surface 208 
+curve 276 336 334 337 250 330 size {el_big}
+surface 214 scheme pave 
+mesh surface 214 
+curve 367 size {el_slp}
+curve 209 size {el_tny2}
+curve 349 scheme bias fine size {el_tny3} coarse size {el_big} start vertex 144 
+curve 243 scheme bias fine size {el_tny3} coarse size {el_big} start vertex 131 
+surface 161 scheme pave 
+mesh surface 161 
+curve 345 scheme bias fine size {el_sml} coarse size {el_lrg} start vertex 203 
+curve 347 scheme bias fine size {el_sml} coarse size {el_lrg} start vertex 202 
+curve 48 188 191 192 size {el_lrg}
+surface 221 scheme pave 
+mesh surface 221 
+surface 126 scheme map 
+mesh surface 126 
+curve 374 scheme bias fine size {el_tny} coarse size {el_hug} start vertex 133 
+mesh curve 374 
+block 1 surface 180 196 200 208 214 161 221 126 
+block 1 element type quad4 
+block 2 curve 286 308 314 325 330 349 367 
+block 3 curve 374 
+block 2 3 element type bar2 
+sideset 10 curve 243 250 337 345 192 
+sideset 20 curve 48 
+sideset 30 curve 191 347 336 276 277 278 272 
+sideset 40 curve 298 309 258 
+sideset 50 curve 262 
+sideset 60 curve 286 308 314 325 330 349 367 
+sideset 61 curve 286 308 314 
+sideset 62 curve 325 330 
+sideset 63 curve 349 367 
+sideset 66 curve 286 308 314 325 330 349 
+sideset 70 curve 209 
+sideset 99 curve 367 
+nodeset 10 curve 243 250 337 345 192 
+nodeset 20 curve 48 
+nodeset 30 curve 191 347 336 276 277 278 272 
+nodeset 40 curve 298 309 258 
+nodeset 50 curve 262 
+nodeset 60 curve 286 308 314 325 330 349 367 
+nodeset 61 curve 286 308 314 
+nodeset 62 curve 325 330 
+nodeset 63 curve 349 367 
+nodeset 66 curve 286 308 314 325 330 349 
+nodeset 70 curve 209 
+nodeset 80 curve 374 
+nodeset 91 curve 245 
+nodeset 92 curve 334 
+nodeset 93 curve 321 
+nodeset 99 curve 367 
+nodeset 100 vertex 131 
+nodeset 200 vertex 133 
+nodeset 300 vertex 168 
+nodeset 400 vertex 158 
+nodeset 500 vertex 91 
+nodeset 600 vertex 90 
+export genesis "rem.gen" 
+

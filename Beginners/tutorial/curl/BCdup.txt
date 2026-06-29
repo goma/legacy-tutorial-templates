@@ -1,0 +1,11 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 1 (proc node 1) (0, 0)
+ R_MESH1         gets   DX              (1) from NS 100
+ R_MESH2         gets   DY              (2) from NS 100
+
+At global node 441 (proc node 441) (10, 1)
+ R_Y0            gets   YFLUX           (4) from SS 3
+			YFLUX           (5) from SS 2
+

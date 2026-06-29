@@ -1,0 +1,259 @@
+{include("new_weir.defs")}
+
+{A1 = 100.0 } 
+{A2 = 100.0 - 8.0 + PI*4/2 }
+
+FEM File Specifications
+-- ---- --------------
+FEM file                         = contin.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results       = no
+Anneal Mesh on Output            = yes
+
+General Specifications
+------- --------------
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0 
+#Initial Guess                    = zero
+Initial Guess                    = read_exoII
+
+Initialize                       = PRESSURE 0 0.0
+
+Time Integration Specifications
+---- ----------- --------------
+Time integration                 = steady
+delta_t                          = 5.0e-6
+Maximum number of time steps     = 200
+Maximum time                     = 1
+Minimum time step                = 1e-9
+Maximum time step                = .008
+Time step parameter		 = 0.5
+Time step error                  = 1e-1 0 1 1 0 0 0 0
+Printing Frequency		 = 10
+Initial Time 			 = 0.0
+
+
+Continuation Specification
+
+Continuation 			= none
+Continuation Type		= MT
+Boundary conditition ID		= 0
+Boundary condition data float tag = 0
+Material id			= 1
+Material property tag		= 1400
+Material property tag subindex  = 0
+Initial parameter value		=  {1./25}
+Final parameter value		= { 1./100.}
+delta_s				= {1./25.0 - 1./30.0 }
+Maximum number of path steps	= 10000
+Minimum path step 		= 0.00001
+Maximum path step		= {3.*(1./25.0 - 1./30.0) }
+Continuation Printing Frequency	= 1
+
+Solver Specifications
+------ --------------
+
+Solution Algorithm               = gmres
+Preconditioner                   = ilut
+#Matrix Scaling                   = row_sum
+Matrix reorder                   = rcm
+Matrix ILUT fill factor          = 1.0
+Matrix drop tolerance            = 1.e-9
+#Matrix Scaling                   = sym_diag
+Matrix residual norm type        = r0
+#Matrix output type               = 10
+#Matrix factorization overlap     = diag
+#Matrix factorization reuse       = calc
+
+Matrix polynomial order          = 3
+Size of Krylov subspace          = 500
+Orthogonalization                = modified
+Maximum Linear Solve Iterations  = 500
+Number of Newton Iterations      = 10 
+Newton correction factor         = 1  
+Normalized Residual Tolerance    = 1e-6
+Residual Ratio Tolerance         = 1e-6
+Pressure Stabilization           = yes
+Pressure Stabilization Scaling   = 1.0
+Boundary Condition Specifications
+-------- --------- --------------
+Number of BC			 = -1
+
+BC = U NS 35 0.
+BC = V NS 35 {0.25}
+BC = W NS 35 0.
+
+
+BC = U NS 10 0.
+#BC = V NS 10 0.0
+#BC = W NS 10 0.0
+
+#BC = PSPG SS 35
+
+BC = U NS 20 0.0
+BC = V NS 20 0.0
+BC = W NS 20 0.0
+
+BC = U NS 30 0.0
+BC = V NS 30 0.0
+BC = W NS 30 0.0
+
+
+BC = W NS 40 0.0
+
+BC = KINEMATIC SS 64 0.0
+
+
+BC = KINEMATIC SS 60 0.
+BC = CAPILLARY SS 60 1.0 0. 0. 0. 0.
+
+
+#BC = PSPG SS 80
+BC = V NS 80 {-1}
+
+BC = DX NS 10 0.0
+
+BC = DX NS 30 0.0
+BC = DY NS 30 0.0
+BC = DZ NS 30 0.0
+
+BC = DX NS 35 0.
+BC = DY NS 35 0.
+
+
+#BC = PLANEX SS 75 1. 0. 0. {-10.0*scale}
+BC = DX NS 75 0.0  1.0
+#BC = PLANEY SS 72 0. 1. 0. { 0.1*scale}
+BC = DY NS 72 0.0 1.0
+#BC = PLANEY SS 70 0. 1. 0. {10.0*scale}
+BC = DY NS 70 0.0 1.0
+BC = PLANEY SS 80 0. 1. 0. {50.0*scale}
+
+BC = PLANEZ SS 20 0. 0. 1. 0.
+BC = PLANEZ SS 40 0. 0. 1. {25.*scale}
+
+#BC = DX NS 100 0.
+#BC = DY NS 100 0.
+#BC = DZ NS 100 0.
+
+#BC = DX NS 200 0.
+BC = DY NS 200 0.
+BC = DZ NS 200 0.
+
+#BC = DZ NS 300 0.
+BC = DY NS 300 0.
+BC = DX NS 300 0.
+
+#BC = CA_EDGE SS 64 20 90.0 0. 0. 1.
+BC = CA_EDGE SS 60 20 90.0 0. 0. 1.
+
+#BC = SURFTANG_SCALAR NS 200 {1.0/Ca}
+
+#BC = SURFTANG_SCALAR NS 300 {-1/Ca}
+
+BC = DX NS 66 0.0
+
+
+END OF BC
+
+
+Rotation Specifications =
+
+ROT = MESH SURFACE 64  T2 0 KINEMATIC 64 T1 0 SEED 0 0 1
+
+ROT = MESH SURFACE 60  KINEMATIC 60  T1 0 T2 0 SEED 0 -1 0 
+
+ROT = MESH EDGE  64 10 DX 10 KINEMATIC 64 T 0 NONE
+#ROT = MESH EDGE  64 20 T 0 KINEMATIC 64 PLANEZ 20 NONE
+ROT = MESH EDGE  64 40 T 0 KINEMATIC 64 PLANEZ 40 NONE 
+
+ROT = MESH EDGE  60 10 DX 10 KINEMATIC 60 T 0 NONE
+ROT = MESH EDGE  60 40 KINEMATIC 60 T 0 PLANEZ 40 NONE
+ROT = MESH EDGE  70 20 X 0 DY 200 DZ 200 NONE
+ROT = MESH EDGE  20 64 T 0 CA_EDGE 60 PLANEZ 20 NONE
+ROT = MESH EDGE  20 60 CA_EDGE 60  T 0    PLANEZ 20 NONE
+ROT = MESH EDGE  60 80 KINEMATIC 60 PLANEY 80 T 0  NONE
+
+ROT = MESH EDGE  70 60 KINEMATIC 60 DY 70 T 0 NONE
+ROT = MESH EDGE  75 60 DX 75 KINEMATIC 60 T 0 NONE
+ROT = MESH EDGE  72 60 KINEMATIC 60  DY 72 T 0 NONE
+ROT = MESH EDGE  35 20 T 0 DY 35 PLANEZ 20 NONE
+
+ROT = MESH VERTEX 64 20 10 DX 10 CA_EDGE 60 PLANEZ 20 NONE
+ROT = MESH VERTEX 64 20 75 DX 75 CA_EDGE 60 PLANEZ 20 NONE
+
+ROT = MESH VERTEX 64 40 10 DX 10 KINEMATIC 64 PLANEZ 40 NONE
+
+ROT = MESH VERTEX 60 80 40 KINEMATIC 60 PLANEY 80 PLANEZ 40 NONE
+ROT = MESH VERTEX 60 10 20 DX 10 KINEMATIC 60 PLANEZ 20 NONE
+ROT = MESH VERTEX 60 10 40 DX 10 KINEMATIC 60 PLANEZ 40 NONE
+ROT = MESH VERTEX 60 20 70 X 0 DY 200 DZ 200 NONE
+
+ROT = MESH VERTEX  70 60 40 KINEMATIC 60 DY 70 PLANEZ 40  NONE
+ROT = MESH VERTEX  75 60 40 DX 75 KINEMATIC 60 PLANEZ 40 NONE
+ROT = MESH VERTEX  72 60 40 KINEMATIC 60 DY 72 PLANEZ 40 NONE
+
+
+END OF ROT
+
+
+
+Problem Description
+------- -----------
+Number of Materials		= 1
+MAT = newt 1
+	Coordinate System	= CARTESIAN
+	Element Mapping		= isoparametric
+	Mesh Motion		= ARBITRARY
+	Number of bulk species	= 0
+	Number of EQ		= 7
+
+
+	EQ = momentum1   Q1 U1 Q1   1 1 1 1 1 0 
+	EQ = momentum2   Q1 U2 Q1   1 1 1 1 1 0 
+	EQ = momentum3   Q1 U3 Q1   1 1 1 1 1 0 
+	EQ = continuity  Q1 P  Q1   1         0 
+	EQ = mesh1       Q1 D1 Q1   0 0 0 1 0 0 
+	EQ = mesh2       Q1 D2 Q1   0 0 0 1 0 0 
+	EQ = mesh3       Q1 D3 Q1   0 0 0 1 0 0 
+				  - - - - - - -
+                                  d m a b d s p
+				  i a d n i r o
+				  v s v d f c r
+				    s     f   o
+			                      u
+					      s
+Post Processing Specifications
+---- ---------- -------------- 
+Stream Function			= no
+Streamwise normal stress	= no
+Pressure contours		= no
+Second Invarient of Strain	= no
+Mesh Dilatation			= no
+Navier Stokes Residuals		= no
+Moving Mesh Residuals		= no
+Mass Diffusion Vectors		= no
+Mass Fluxlines			= no
+Energy Conduction Vectors	= no
+Energy Fluxlines		= no
+Time Derivatives		= no
+Mesh Stress Tensor		= no
+
+
+Post Processing Fluxes =
+
+	FLUX = VOLUME_FLUX 35 1 0 volume.dat
+	FLUX = VOLUME_FLUX 80 1 0 volume.dat
+	FLUX = VOLUME_FLUX 10 1 0 volume.dat
+	FLUX = VOLUME_FLUX 20 1 0 volume.dat
+	FLUX = VOLUME_FLUX 60 1 0 volume.dat
+	FLUX = VOLUME_FLUX 40 1 0 volume.dat
+	FLUX = VOLUME_FLUX 33 1 0 volume.dat
+	FLUX = VOLUME_FLUX 44 1 0 volume.dat
+	FLUX = VOLUME_FLUX 55 1 0 volume.dat
+	FLUX = VOLUME_FLUX 30 1 0 volume.dat
+	
+END OF FLUX

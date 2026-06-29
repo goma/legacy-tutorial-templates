@@ -1,0 +1,1604 @@
+<MIFFile 2.00> # xmgr
+<Units Uin>
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  6.800 ">
+     <Point  1.575 "  6.760 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  2.493 "  6.800 ">
+     <Point  2.493 "  6.760 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  3.412 "  6.800 ">
+     <Point  3.412 "  6.760 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  4.331 "  6.800 ">
+     <Point  4.331 "  6.760 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  5.250 "  6.800 ">
+     <Point  5.250 "  6.760 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  6.168 "  6.800 ">
+     <Point  6.168 "  6.760 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  7.087 "  6.800 ">
+     <Point  7.087 "  6.760 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.006 "  6.800 ">
+     <Point  8.006 "  6.760 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  6.800 ">
+     <Point  8.925 "  6.760 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  1.200 ">
+     <Point  1.575 "  1.240 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  2.493 "  1.200 ">
+     <Point  2.493 "  1.240 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  3.412 "  1.200 ">
+     <Point  3.412 "  1.240 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  4.331 "  1.200 ">
+     <Point  4.331 "  1.240 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  5.250 "  1.200 ">
+     <Point  5.250 "  1.240 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  6.168 "  1.200 ">
+     <Point  6.168 "  1.240 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  7.087 "  1.200 ">
+     <Point  7.087 "  1.240 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.006 "  1.200 ">
+     <Point  8.006 "  1.240 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  1.200 ">
+     <Point  8.925 "  1.240 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  6.800 ">
+     <Point  1.575 "  6.720 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  3.412 "  6.800 ">
+     <Point  3.412 "  6.720 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  5.250 "  6.800 ">
+     <Point  5.250 "  6.720 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  7.087 "  6.800 ">
+     <Point  7.087 "  6.720 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  6.800 ">
+     <Point  8.925 "  6.720 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  1.200 ">
+     <Point  1.575 "  1.280 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  3.412 "  1.200 ">
+     <Point  3.412 "  1.280 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  5.250 "  1.200 ">
+     <Point  5.250 "  1.280 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  7.087 "  1.200 ">
+     <Point  7.087 "  1.280 ">
+  >
+<Font
+  <FFamily `Helvetica'>
+<FSize 15>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 1.575000 7.037444>
+<Angle 0>
+<TLAlignment Center>
+<String `0'>
+>  # end of textline
+<Font
+  <FFamily `Helvetica'>
+<FSize 15>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 3.412000 7.037444>
+<Angle 0>
+<TLAlignment Center>
+<String `0.02'>
+>  # end of textline
+<Font
+  <FFamily `Helvetica'>
+<FSize 15>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 5.250000 7.037444>
+<Angle 0>
+<TLAlignment Center>
+<String `0.04'>
+>  # end of textline
+<Font
+  <FFamily `Helvetica'>
+<FSize 15>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 7.087000 7.037444>
+<Angle 0>
+<TLAlignment Center>
+<String `0.06'>
+>  # end of textline
+<Font
+  <FFamily `Helvetica'>
+<FSize 15>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 8.925000 7.037444>
+<Angle 0>
+<TLAlignment Center>
+<String `0.08'>
+>  # end of textline
+<Font
+  <FFamily `Helvetica'>
+<FSize 15>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 5.250000 7.304000>
+<Angle 0>
+<TLAlignment Center>
+<String `DISTANCE'>
+>  # end of textline
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  1.200 ">
+     <Point  8.925 "  1.280 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  6.800 ">
+     <Point  1.615 "  6.800 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  5.867 ">
+     <Point  1.615 "  5.867 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  4.934 ">
+     <Point  1.615 "  4.934 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  4.000 ">
+     <Point  1.615 "  4.000 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  3.067 ">
+     <Point  1.615 "  3.067 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  2.134 ">
+     <Point  1.615 "  2.134 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  1.200 ">
+     <Point  1.615 "  1.200 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  6.800 ">
+     <Point  8.885 "  6.800 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  5.867 ">
+     <Point  8.885 "  5.867 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  4.934 ">
+     <Point  8.885 "  4.934 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  4.000 ">
+     <Point  8.885 "  4.000 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  3.067 ">
+     <Point  8.885 "  3.067 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  2.134 ">
+     <Point  8.885 "  2.134 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  1.200 ">
+     <Point  8.885 "  1.200 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  6.800 ">
+     <Point  1.655 "  6.800 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  4.934 ">
+     <Point  1.655 "  4.934 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  3.067 ">
+     <Point  1.655 "  3.067 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  1.575 "  1.200 ">
+     <Point  1.655 "  1.200 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  6.800 ">
+     <Point  8.845 "  6.800 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  4.934 ">
+     <Point  8.845 "  4.934 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  3.067 ">
+     <Point  8.845 "  3.067 ">
+  >
+<Font
+  <FFamily `Helvetica'>
+<FSize 15>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 1.446000 6.869444>
+<Angle 0>
+<TLAlignment Right>
+<String `-20000'>
+>  # end of textline
+<Font
+  <FFamily `Helvetica'>
+<FSize 15>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 1.446000 5.003444>
+<Angle 0>
+<TLAlignment Right>
+<String `-10000'>
+>  # end of textline
+<Font
+  <FFamily `Helvetica'>
+<FSize 15>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 1.446000 3.136444>
+<Angle 0>
+<TLAlignment Right>
+<String `0'>
+>  # end of textline
+<Font
+  <FFamily `Helvetica'>
+<FSize 15>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 1.446000 1.269444>
+<Angle 0>
+<TLAlignment Right>
+<String `10000'>
+>  # end of textline
+<Font
+  <FFamily `Helvetica'>
+<FSize 15>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 0.443000 4.000000>
+<Angle 90>
+<TLAlignment Center>
+<String `T22'>
+>  # end of textline
+<Font
+  <FFamily `Helvetica'>
+<FSize 22>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 5.250000 0.633000>
+<Angle 0>
+<TLAlignment Center>
+<String `cubit(rem.gen): 04/26/99: 17:03:05'>
+>  # end of textline
+<Font
+  <FFamily `Helvetica'>
+<FSize 15>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 5.250000 1.032000>
+<Angle 0>
+<TLAlignment Center>
+<String `DISTANCE vs T22 NODES 476..457 at TIME 0.0000'>
+>  # end of textline
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  8.925 "  1.200 ">
+     <Point  8.845 "  1.200 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Dashed>
+     <NumSegments 2>
+     <DashSegment  8.0 pt>
+     <DashSegment  6.0 pt>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 30>
+     <Point  1.575 "  2.688 ">
+     <Point  1.799 "  2.634 ">
+     <Point  2.023 "  2.604 ">
+     <Point  2.247 "  2.574 ">
+     <Point  2.471 "  2.577 ">
+     <Point  2.695 "  2.587 ">
+     <Point  2.919 "  2.608 ">
+     <Point  3.143 "  2.638 ">
+     <Point  3.367 "  2.663 ">
+     <Point  3.591 "  2.701 ">
+     <Point  3.815 "  2.742 ">
+     <Point  4.039 "  2.800 ">
+     <Point  4.263 "  2.865 ">
+     <Point  4.487 "  2.947 ">
+     <Point  4.711 "  3.014 ">
+     <Point  4.935 "  3.113 ">
+     <Point  5.159 "  3.092 ">
+     <Point  5.383 "  3.067 ">
+     <Point  5.607 "  2.547 ">
+     <Point  5.831 "  2.024 ">
+     <Point  6.055 "  2.051 ">
+     <Point  6.279 "  2.236 ">
+     <Point  6.503 "  2.577 ">
+     <Point  6.727 "  2.827 ">
+     <Point  6.951 "  2.933 ">
+     <Point  7.175 "  3.040 ">
+     <Point  7.399 "  3.076 ">
+     <Point  7.623 "  3.111 ">
+     <Point  7.847 "  3.116 ">
+     <Point  8.071 "  3.122 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Dashed>
+     <NumSegments 2>
+     <DashSegment  8.0 pt>
+     <DashSegment  6.0 pt>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 30>
+     <Point  1.575 "  3.055 ">
+     <Point  1.799 "  3.036 ">
+     <Point  2.023 "  3.006 ">
+     <Point  2.247 "  2.967 ">
+     <Point  2.471 "  2.941 ">
+     <Point  2.695 "  2.905 ">
+     <Point  2.919 "  2.904 ">
+     <Point  3.143 "  2.896 ">
+     <Point  3.367 "  2.914 ">
+     <Point  3.591 "  2.928 ">
+     <Point  3.815 "  2.951 ">
+     <Point  4.039 "  2.971 ">
+     <Point  4.263 "  2.991 ">
+     <Point  4.487 "  3.006 ">
+     <Point  4.711 "  3.016 ">
+     <Point  4.935 "  3.005 ">
+     <Point  5.159 "  3.038 ">
+     <Point  5.383 "  3.204 ">
+     <Point  5.607 "  3.258 ">
+     <Point  5.831 "  3.146 ">
+     <Point  6.055 "  2.778 ">
+     <Point  6.279 "  2.632 ">
+     <Point  6.503 "  2.842 ">
+     <Point  6.727 "  2.920 ">
+     <Point  6.951 "  2.972 ">
+     <Point  7.175 "  3.012 ">
+     <Point  7.399 "  3.030 ">
+     <Point  7.623 "  3.048 ">
+     <Point  7.847 "  3.053 ">
+     <Point  8.071 "  3.060 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 2>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Dashed>
+     <NumSegments 4>
+     <DashSegment  12.0 pt>
+     <DashSegment  6.0 pt>
+     <DashSegment  2.0 pt>
+     <DashSegment  6.0 pt>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 39>
+     <Point  1.575 "  2.666 ">
+     <Point  1.741 "  2.630 ">
+     <Point  1.907 "  2.607 ">
+     <Point  2.074 "  2.585 ">
+     <Point  2.242 "  2.578 ">
+     <Point  2.411 "  2.577 ">
+     <Point  2.581 "  2.584 ">
+     <Point  2.752 "  2.603 ">
+     <Point  2.925 "  2.616 ">
+     <Point  3.098 "  2.643 ">
+     <Point  3.273 "  2.663 ">
+     <Point  3.449 "  2.689 ">
+     <Point  3.626 "  2.722 ">
+     <Point  3.803 "  2.759 ">
+     <Point  3.980 "  2.808 ">
+     <Point  4.158 "  2.861 ">
+     <Point  4.336 "  2.923 ">
+     <Point  4.514 "  2.979 ">
+     <Point  4.691 "  3.043 ">
+     <Point  4.868 "  3.110 ">
+     <Point  5.045 "  3.094 ">
+     <Point  5.220 "  3.076 ">
+     <Point  5.392 "  2.770 ">
+     <Point  5.556 "  2.543 ">
+     <Point  5.712 "  2.239 ">
+     <Point  5.863 "  2.142 ">
+     <Point  6.016 "  2.029 ">
+     <Point  6.168 "  2.195 ">
+     <Point  6.323 "  2.464 ">
+     <Point  6.483 "  2.666 ">
+     <Point  6.645 "  2.832 ">
+     <Point  6.809 "  2.909 ">
+     <Point  6.974 "  2.988 ">
+     <Point  7.140 "  3.049 ">
+     <Point  7.307 "  3.076 ">
+     <Point  7.474 "  3.102 ">
+     <Point  7.642 "  3.114 ">
+     <Point  7.810 "  3.118 ">
+     <Point  7.978 "  3.122 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 2>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Dashed>
+     <NumSegments 4>
+     <DashSegment  12.0 pt>
+     <DashSegment  6.0 pt>
+     <DashSegment  2.0 pt>
+     <DashSegment  6.0 pt>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 39>
+     <Point  1.575 "  3.048 ">
+     <Point  1.741 "  3.032 ">
+     <Point  1.907 "  3.010 ">
+     <Point  2.074 "  2.982 ">
+     <Point  2.242 "  2.959 ">
+     <Point  2.411 "  2.936 ">
+     <Point  2.581 "  2.909 ">
+     <Point  2.752 "  2.906 ">
+     <Point  2.925 "  2.900 ">
+     <Point  3.098 "  2.900 ">
+     <Point  3.273 "  2.914 ">
+     <Point  3.449 "  2.924 ">
+     <Point  3.626 "  2.941 ">
+     <Point  3.803 "  2.958 ">
+     <Point  3.980 "  2.974 ">
+     <Point  4.158 "  2.990 ">
+     <Point  4.336 "  3.002 ">
+     <Point  4.514 "  3.014 ">
+     <Point  4.691 "  3.014 ">
+     <Point  4.868 "  3.002 ">
+     <Point  5.045 "  3.029 ">
+     <Point  5.220 "  3.143 ">
+     <Point  5.392 "  3.295 ">
+     <Point  5.556 "  3.221 ">
+     <Point  5.712 "  3.151 ">
+     <Point  5.863 "  2.930 ">
+     <Point  6.016 "  2.704 ">
+     <Point  6.168 "  2.625 ">
+     <Point  6.323 "  2.780 ">
+     <Point  6.483 "  2.880 ">
+     <Point  6.645 "  2.923 ">
+     <Point  6.809 "  2.962 ">
+     <Point  6.974 "  2.994 ">
+     <Point  7.140 "  3.017 ">
+     <Point  7.307 "  3.030 ">
+     <Point  7.474 "  3.044 ">
+     <Point  7.642 "  3.051 ">
+     <Point  7.810 "  3.055 ">
+     <Point  7.978 "  3.060 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 2>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Dashed>
+     <NumSegments 4>
+     <DashSegment  12.0 pt>
+     <DashSegment  6.0 pt>
+     <DashSegment  2.0 pt>
+     <DashSegment  6.0 pt>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 39>
+     <Point  1.575 "  3.531 ">
+     <Point  1.741 "  3.639 ">
+     <Point  1.907 "  3.793 ">
+     <Point  2.074 "  3.959 ">
+     <Point  2.242 "  4.154 ">
+     <Point  2.411 "  4.396 ">
+     <Point  2.581 "  4.639 ">
+     <Point  2.752 "  4.872 ">
+     <Point  2.925 "  5.147 ">
+     <Point  3.098 "  5.347 ">
+     <Point  3.273 "  5.524 ">
+     <Point  3.449 "  5.691 ">
+     <Point  3.626 "  5.756 ">
+     <Point  3.803 "  5.797 ">
+     <Point  3.980 "  5.771 ">
+     <Point  4.158 "  5.668 ">
+     <Point  4.336 "  5.555 ">
+     <Point  4.514 "  5.354 ">
+     <Point  4.691 "  5.150 ">
+     <Point  4.868 "  4.880 ">
+     <Point  5.045 "  4.588 ">
+     <Point  5.220 "  4.364 ">
+     <Point  5.392 "  3.754 ">
+     <Point  5.556 "  2.813 ">
+     <Point  5.712 "  2.150 ">
+     <Point  5.863 "  1.942 ">
+     <Point  6.016 "  1.802 ">
+     <Point  6.168 "  2.072 ">
+     <Point  6.323 "  2.371 ">
+     <Point  6.483 "  2.563 ">
+     <Point  6.645 "  2.708 ">
+     <Point  6.809 "  2.783 ">
+     <Point  6.974 "  2.848 ">
+     <Point  7.140 "  2.898 ">
+     <Point  7.307 "  2.931 ">
+     <Point  7.474 "  2.960 ">
+     <Point  7.642 "  2.980 ">
+     <Point  7.810 "  2.996 ">
+     <Point  7.978 "  3.010 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 39>
+     <Point  1.575 "  2.637 ">
+     <Point  1.741 "  2.607 ">
+     <Point  1.907 "  2.575 ">
+     <Point  2.074 "  2.564 ">
+     <Point  2.242 "  2.551 ">
+     <Point  2.411 "  2.557 ">
+     <Point  2.581 "  2.566 ">
+     <Point  2.752 "  2.584 ">
+     <Point  2.925 "  2.604 ">
+     <Point  3.098 "  2.625 ">
+     <Point  3.273 "  2.652 ">
+     <Point  3.449 "  2.676 ">
+     <Point  3.626 "  2.711 ">
+     <Point  3.803 "  2.749 ">
+     <Point  3.980 "  2.797 ">
+     <Point  4.158 "  2.850 ">
+     <Point  4.336 "  2.915 ">
+     <Point  4.514 "  2.972 ">
+     <Point  4.691 "  3.044 ">
+     <Point  4.868 "  3.068 ">
+     <Point  5.045 "  3.120 ">
+     <Point  5.220 "  2.977 ">
+     <Point  5.392 "  2.835 ">
+     <Point  5.556 "  2.461 ">
+     <Point  5.712 "  2.059 ">
+     <Point  5.863 "  2.004 ">
+     <Point  6.016 "  2.004 ">
+     <Point  6.168 "  2.269 ">
+     <Point  6.323 "  2.490 ">
+     <Point  6.483 "  2.646 ">
+     <Point  6.645 "  2.809 ">
+     <Point  6.809 "  2.895 ">
+     <Point  6.974 "  2.989 ">
+     <Point  7.140 "  3.034 ">
+     <Point  7.307 "  3.081 ">
+     <Point  7.474 "  3.100 ">
+     <Point  7.642 "  3.119 ">
+     <Point  7.810 "  3.123 ">
+     <Point  7.978 "  3.128 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 39>
+     <Point  1.575 "  3.049 ">
+     <Point  1.741 "  3.026 ">
+     <Point  1.907 "  3.001 ">
+     <Point  2.074 "  2.973 ">
+     <Point  2.242 "  2.938 ">
+     <Point  2.411 "  2.917 ">
+     <Point  2.581 "  2.887 ">
+     <Point  2.752 "  2.884 ">
+     <Point  2.925 "  2.871 ">
+     <Point  3.098 "  2.887 ">
+     <Point  3.273 "  2.892 ">
+     <Point  3.449 "  2.914 ">
+     <Point  3.626 "  2.929 ">
+     <Point  3.803 "  2.951 ">
+     <Point  3.980 "  2.967 ">
+     <Point  4.158 "  2.985 ">
+     <Point  4.336 "  2.998 ">
+     <Point  4.514 "  3.013 ">
+     <Point  4.691 "  3.018 ">
+     <Point  4.868 "  3.048 ">
+     <Point  5.045 "  3.083 ">
+     <Point  5.220 "  3.170 ">
+     <Point  5.392 "  3.363 ">
+     <Point  5.556 "  3.357 ">
+     <Point  5.712 "  3.299 ">
+     <Point  5.863 "  2.852 ">
+     <Point  6.016 "  2.564 ">
+     <Point  6.168 "  2.666 ">
+     <Point  6.323 "  2.711 ">
+     <Point  6.483 "  2.818 ">
+     <Point  6.645 "  2.884 ">
+     <Point  6.809 "  2.933 ">
+     <Point  6.974 "  2.975 ">
+     <Point  7.140 "  2.999 ">
+     <Point  7.307 "  3.023 ">
+     <Point  7.474 "  3.034 ">
+     <Point  7.642 "  3.047 ">
+     <Point  7.810 "  3.051 ">
+     <Point  7.978 "  3.058 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 39>
+     <Point  1.575 "  3.563 ">
+     <Point  1.741 "  3.692 ">
+     <Point  1.907 "  3.832 ">
+     <Point  2.074 "  4.018 ">
+     <Point  2.242 "  4.217 ">
+     <Point  2.411 "  4.454 ">
+     <Point  2.581 "  4.698 ">
+     <Point  2.752 "  4.947 ">
+     <Point  2.925 "  5.191 ">
+     <Point  3.098 "  5.395 ">
+     <Point  3.273 "  5.586 ">
+     <Point  3.449 "  5.704 ">
+     <Point  3.626 "  5.802 ">
+     <Point  3.803 "  5.813 ">
+     <Point  3.980 "  5.801 ">
+     <Point  4.158 "  5.703 ">
+     <Point  4.336 "  5.584 ">
+     <Point  4.514 "  5.393 ">
+     <Point  4.691 "  5.184 ">
+     <Point  4.868 "  4.910 ">
+     <Point  5.045 "  4.611 ">
+     <Point  5.220 "  4.178 ">
+     <Point  5.392 "  3.686 ">
+     <Point  5.556 "  2.918 ">
+     <Point  5.712 "  2.134 ">
+     <Point  5.863 "  1.787 ">
+     <Point  6.016 "  1.774 ">
+     <Point  6.168 "  2.059 ">
+     <Point  6.323 "  2.311 ">
+     <Point  6.483 "  2.504 ">
+     <Point  6.645 "  2.650 ">
+     <Point  6.809 "  2.745 ">
+     <Point  6.974 "  2.820 ">
+     <Point  7.140 "  2.870 ">
+     <Point  7.307 "  2.912 ">
+     <Point  7.474 "  2.941 ">
+     <Point  7.642 "  2.966 ">
+     <Point  7.810 "  2.983 ">
+     <Point  7.978 "  2.999 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 5>
+     <Point  1.575 "  6.800 ">
+     <Point  1.575 "  1.200 ">
+     <Point  8.925 "  1.200 ">
+     <Point  8.925 "  6.800 ">
+     <Point  1.575 "  6.800 ">
+  >
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Dashed>
+     <NumSegments 2>
+     <DashSegment  8.0 pt>
+     <DashSegment  6.0 pt>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  5.478 "  4.769 ">
+     <Point  5.834 "  4.769 ">
+  >
+<Font
+  <FFamily `Helvetica'>
+<FSize 11>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 5.923000 4.819926>
+<Angle 0>
+<TLAlignment Left>
+<String `T11 before remesh'>
+>  # end of textline
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Dashed>
+     <NumSegments 2>
+     <DashSegment  8.0 pt>
+     <DashSegment  6.0 pt>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  5.478 "  4.957 ">
+     <Point  5.834 "  4.957 ">
+  >
+<Font
+  <FFamily `Helvetica'>
+<FSize 11>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 5.923000 5.007926>
+<Angle 0>
+<TLAlignment Left>
+<String `T12 before remesh'>
+>  # end of textline
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 2>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Dashed>
+     <NumSegments 4>
+     <DashSegment  12.0 pt>
+     <DashSegment  6.0 pt>
+     <DashSegment  2.0 pt>
+     <DashSegment  6.0 pt>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  5.478 "  5.145 ">
+     <Point  5.834 "  5.145 ">
+  >
+<Font
+  <FFamily `Helvetica'>
+<FSize 11>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 5.923000 5.195926>
+<Angle 0>
+<TLAlignment Left>
+<String `T11 after remesh/remap'>
+>  # end of textline
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 2>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Dashed>
+     <NumSegments 4>
+     <DashSegment  12.0 pt>
+     <DashSegment  6.0 pt>
+     <DashSegment  2.0 pt>
+     <DashSegment  6.0 pt>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  5.478 "  5.333 ">
+     <Point  5.834 "  5.333 ">
+  >
+<Font
+  <FFamily `Helvetica'>
+<FSize 11>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 5.923000 5.383926>
+<Angle 0>
+<TLAlignment Left>
+<String `T12 after remesh/remap'>
+>  # end of textline
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 2>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Dashed>
+     <NumSegments 4>
+     <DashSegment  12.0 pt>
+     <DashSegment  6.0 pt>
+     <DashSegment  2.0 pt>
+     <DashSegment  6.0 pt>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  5.478 "  5.521 ">
+     <Point  5.834 "  5.521 ">
+  >
+<Font
+  <FFamily `Helvetica'>
+<FSize 11>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 5.923000 5.571926>
+<Angle 0>
+<TLAlignment Left>
+<String `T22 after remesh/remap'>
+>  # end of textline
+<Font
+  <FFamily `Helvetica'>
+<FSize 11>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 5.923000 5.759926>
+<Angle 0>
+<TLAlignment Left>
+<String `T11 converged new mesh'>
+>  # end of textline
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  5.478 "  5.709 ">
+     <Point  5.834 "  5.709 ">
+  >
+<Font
+  <FFamily `Helvetica'>
+<FSize 11>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 5.923000 5.947926>
+<Angle 0>
+<TLAlignment Left>
+<String `T12 converged new mesh'>
+>  # end of textline
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  5.478 "  5.897 ">
+     <Point  5.834 "  5.897 ">
+  >
+<Font
+  <FFamily `Helvetica'>
+<FSize 11>
+ <FBold No>
+<FAngle `Regular'>
+> # end of font
+<TextLine
+<GroupID 1>
+<TLOrigin 5.923000 6.135926>
+<Angle 0>
+<TLAlignment Left>
+<String `T22 converged new mesh'>
+>  # end of textline
+  <PolyLine
+     <GroupID 1>
+     <Fill 0>
+     <Fill 15>
+     <Separation 0>
+     <PenWidth  0.5 pt>
+     <DashedPattern
+     <DashedStyle Solid>
+     > # end of DashedPattern
+     <HeadCap Round>
+     <TailCap Round>
+     <NumPoints 2>
+     <Point  5.478 "  6.085 ">
+     <Point  5.834 "  6.085 ">
+  >
+<Group <ID 1>>

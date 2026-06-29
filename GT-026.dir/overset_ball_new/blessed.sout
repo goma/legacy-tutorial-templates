@@ -1,0 +1,112 @@
+4.6.0
+EXODUS:      ball.exoII ->       out.exoII
+ASCII:       contin.dat ->                
+Warning: Time step error prefers 1 flt 8 ints
+Best guess:   d=1, v=1, T=0, y=0, P=0, S=0, V=0, sd=0
+          : Solver                                   = umf
+          : Preconditioner                           = dom_decomp
+          : Matrix subdomain solver                  = ilut
+          : Matrix Scaling                           = row_sum
+Defaulting: Matrix residual norm type                = r0
+          : Matrix output type                       = 10
+Defaulting: Matrix factorization reuse               = recalc
+          : Matrix graph fillin                      = 3
+Defaulting: Matrix factorization overlap             = none
+Defaulting: Matrix overlap type                      = standard
+Defaulting: Matrix auxiliary vector                  = resid
+Defaulting: Matrix drop tolerance                    = 0
+Defaulting: Matrix polynomial order                  = 3
+Defaulting: Matrix reorder                           = none
+          : Matrix factorization save                = 1
+          : Matrix ILUT fill factor                  = 8
+Defaulting: Matrix RILU relax factor                 = 1
+Defaulting: Matrix BILU Threshold                    = 0
+          : Matrix Relative Threshold                = 1.0
+          : Matrix Absolute Threshold                = 1.e-05
+          : Size of Krylov subspace                  = 600
+          : Orthogonalization                        = classical
+          : Maximum Linear Solve Iterations          = 600
+Defaulting to constant Newton relaxation. Use 6 flts for dynamic relaxation.
+
+Number of augmenting conditions = 1
+  1. OVERLAP: SSID=  1 solid_eb=  2 fluid_eb=  1 lm_eb=  2
+
+Number of boundary conditions = 9
+   1. V @ NS 40
+   2. V @ NS 20
+   3. U @ NS 20
+   4. V @ NS 30
+   5. U @ NS 30
+   6. BAAIJENS_SOLID_FLUID @ SS 1
+   7. BAAIJENS_FLUID_SOLID @ LS 1
+   8. LAGRANGE_NO_SLIP @ SS 1
+   9. PLANE @ SS 2
+
+Number of rotation conditions = 0
+
+Number of materials           = 2
+
+Number of equation lines         = 4 (fluid)
+
+
+================================================================================
+
+	Material Property Printout for Material 0: fluid
+	Default Database = Goma Material Property Default
+
+Media Type = 0
+FlowingViscosity Model = 0
+
+
+
+
+================================================================================
+
+
+Number of equation lines         = 2 (solid)
+
+
+================================================================================
+
+	Material Property Printout for Material 1: solid
+	Default Database = Goma Material Property Default
+
+Media Type = 0
+FlowingViscosity Model = 0
+
+
+
+
+================================================================================
+
+MDE                           = 12
+MAX_PROB_VAR                  = 10
+MAX_CONC                      = 4
+MAX_VARIABLE_TYPES            = 146
+HAVE_CONFIG_H                 = no
+PARALLEL             Num_Proc = 1
+HAVE_MPI_H                    = yes
+USE_CHEMKIN                   = no
+HAVE_FRONT                    = yes
+HAVE_UMFPACK                  = yes
+HAVE_SPARSE                   = yes
+HAVE_BLAS                     = yes
+HAVE_LAPACK                   = yes
+HAVE_Y12M                     = yes
+HAVE_ARPACK                   = yes
+HAVE_PARPACK                  = no
+HAVE_AZTEC                    = yes
+TRILINOS                      = yes
+COUPLED_FILL                  = no
+USE_CGM                       = no
+DEBUG                         = no
+Pressure Stabilization        = no
+Stabilization Scaling         = 0.000100
+Linear Stability              = no
+
+
+
+	 USING SLAVE LEVEL SET INTERFACE
+
+-done
+

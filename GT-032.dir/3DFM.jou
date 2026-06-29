@@ -1,0 +1,29 @@
+## /usr/local/bin/../cubit/cubit_LINUX.8.1_exe
+## Cubit Version 8.1
+## Cubit Build 47
+## Revised 02/25/2004 10:06:57 MST
+## Running 04/08/2005 11:49:10 AM
+## Command Options:
+## -warning = On
+## -information = On
+brick x 4 y 1 z 4 
+brick x 1 y 1 z 1 
+body 2 move 0 1.0 0 
+section body all with zplane 
+brick x 0.1 y 0.1 z 1 
+body 3 rotate 45 about z 
+webcut body 3 with plane yplane 
+body 3 4 rotate 45 about z 
+body 3 move {-0.5 - 0.05} {0.5 + 0.05} 0 
+body 4 rotate 90 about z 
+body 4 move {0.55} { 0.55} 0 
+body 3 4 move 0 0 0.5 
+webcut body 3 4 with sheet extended from surface 7 
+delete body 3 4 
+brick x 1 y 0.1 z 0.1 
+webcut body 7 with plane vertex 56 vertex 53 vertex 52 
+body 7 move 0 0.55 0.55 
+sweep surface 39 axis -0.5 0.5 0.5 0. 1. 0. angle 90 
+sweep surface 47 axis 0.5 0.5 0.5 0. 1. 0. angle -90 
+delete body 8 
+export acis "3DFM.sat" overwrite 

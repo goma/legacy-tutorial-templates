@@ -1,0 +1,61 @@
+# Begining of 'aprepro.def'
+
+# Using MKSA units
+
+# -------------------- PHYSICAL PROPERTIES --------------------
+#
+# density          = {density = 1000.0}        [=] kg / m^3
+# viscosity        = {viscosity = 0.010}       [=] Pa s
+# surface_tension  = {surface_tension = 0.072} [=] N / m
+# field            = {field = 20*1.0e5}        [=] V/m (Note: x*1.0e5 V/m == x kV/cm)
+# perm_free        = {perm_free = 8.854e-12}   [=] C^2 / N m^2
+# gravity          = {gravity = 9.806}         [=] m/s^2
+#
+
+# -------------------- GEOMETRIC PROPERTIES --------------------
+#
+# left edge        = {left_edge = -10.0}       [=] m
+# right edge       = {right_edge = 10.0}       [=] m
+# top edge         = {top_edge = 5.0}          [=] m
+# bottom edge      = {bottom_edge = -5.0}      [=] m
+# fluid-solid int. = {fsi_surf = 0.5}          [=] m
+
+# -------------------- Inputs --------------------
+# voltage          = {voltage = 1.0}     [=] V
+# electrode separation = {ele_sep = 9.0}   [=] m
+
+# -------------------- INSULATOR PROPERTIES --------------------
+#
+# The gas (ambient) phase is always an insulator.  If the liquid
+# is an insulator, then define Insulator to be TRUE and enter the
+# propper kappa or permittivity.
+#
+# If the liquid is a conductor conductor, these values will have
+# no effect.  However, the liq.mat file uses "perm" so leave this
+# defined. It won't effect the solution in that case.
+
+# This variable toggles the propper boundary conditions and
+# equations in the Goma input file.
+# Insulator = {Insulator = FALSE}
+
+# kappa_liq = {kappa_liq = 1.0}                [=] 1
+# kappa_gas = {kappa_gas = 1.0}                [=] 1
+# kappa_noz = {kappa_noz = 5.0}                [=] 1
+
+# perm_liq  = {perm_liq = kappa_liq*perm_free} [=] C^2 / N m^2
+# perm_gas  = {perm_gas = kappa_gas*perm_free} [=] C^2 / N m^2
+# perm_noz  = {perm_noz = kappa_noz*perm_free} [=] C^2 / N m^2
+
+
+# -------------------- Misc --------------------
+#
+# Capillary time scale -- Used for setting the initial time step size
+# tcap = {tcap = (density*ele_sep/surface_tension)^0.5} [=] s
+
+# Element length scales
+# liq_elem_size = {liq_elem_size = R_ni / 5}           [=] m
+# noz_elem_size = {noz_elem_size = liq_elem_size}      [=] m
+# gas_elem_size = {gas_elem_size = liq_elem_size}      [=] m
+# fs_elem_size  = {fs_elem_size  = liq_elem_size / 2}  [=] m
+
+# End of 'aprepro.def'

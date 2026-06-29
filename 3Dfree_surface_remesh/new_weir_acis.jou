@@ -1,0 +1,33 @@
+## /usr/local/eng_sci/cubit/version4/cubit-4.0_exe, Cubit Version 4.0.1-00200, Run on 12/19/2000 at 09:26:56 AM
+## Command Options:
+## -warning = On
+## -information = On
+cylinder z 10 radius 2 
+section body 1 with xplane 
+rotate body 1 about y angle -90 
+create vertex -5 0 0 
+create vertex 5 0 0 
+create vertex 0 1 1 
+create vertex 0 -1 1 
+webcut body all with plane vertex 7 8 9 
+webcut body all with plane vertex 7 8 10 
+body all move 5 2 -2 
+sweep surface 14 25 19 axis 10 -0.1 0 0 0 1 angle -90 
+sweep surface 14 25 19 vector 0 -1 0 distance 49.9 
+create surface from surface 15 
+sweep surface 44 vector 0 0 -1 distance 23 
+create surface from surface 11 
+sweep surface 51 vector 0 0 -1 distance 23 
+create surface from surface 27 
+sweep surface 58 vector 0 0 -1 distance 23 
+create surface from surface 32 
+sweep surface 65 vector 0 0 -1 distance 23 
+create surface from surface 43 
+sweep surface 72 vector 0 0 -1 distance 23 
+create surface from surface 35 
+sweep surface 79 vector 0 0 -1 distance 23 
+webcut body 1 2 3 4 5 with plane xplane offset 4 
+webcut body 1 2 3 with plane xplane offset 10 
+webcut body 1 2 3 with plane yplane offset -0.1 
+webcut body 1 2 3 8 9 with plane yplane offset -10 
+export acis "new_weir_acis.sat"

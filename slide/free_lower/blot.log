@@ -1,0 +1,11 @@
+$$$ BlotII2 out.exoII.alphad12 x11 ""
+DETOUR
+QA OFF
+OUTLINE OFF
+LEGEND OFF
+ZOOM -0.690500 -0.570339 -0.265126 -92.5871E-3
+step 4
+PLOT
+vect vx vy
+plot
+EXIT

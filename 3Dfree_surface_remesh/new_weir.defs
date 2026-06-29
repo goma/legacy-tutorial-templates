@@ -1,0 +1,14 @@
+$ viscosity = {mu=1000.} P
+$ density   = {rho= 1.0} gm/cm3
+$ Breadth of Inlet slot = { Linlet = 2.0 } cm 
+$ Length scale    = { Ls = Linlet/4.0 } cm
+$ Velocity scale  = { Us = 0.2*(800*rho*980*Ls*Ls/mu) } cm/s
+$ surface tension = {sig = mu*Us/500.0 } dyn/cm
+
+$ geometry scale = {scale=1.0}
+
+$ scaled length  = { Ls = Ls/scale}
+
+$ Re = { Re = rho*Ls*Us/mu }
+$ Ca = { Ca = 1.0  }
+$ St = { St = mu*Us/(rho*980*Ls*Ls)}

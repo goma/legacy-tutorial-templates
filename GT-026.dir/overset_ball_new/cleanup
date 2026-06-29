@@ -1,0 +1,43 @@
+#!/bin/sh
+#
+#  Cleanup:
+#
+#   This script will delete unneeded files in this directory
+#
+###################################################################
+#
+delete_file()
+#
+#  This routine will delete a file
+#
+{
+dferrorStatus=0
+for aaa in $*
+do
+  if [ -f $aaa ]
+  then
+    /bin/rm -f $aaa
+  fi
+done
+return $dferrorStatus
+}
+#
+###################################################################
+#
+ignore_list=`cat .cvsignore`
+for item in $ignore_list
+do
+  delete_file $item
+done
+#
+# Potentially, whack other likely files
+#
+item=`ls -1 | sed -n /\^PI/p` 
+delete_file $item 
+#
+delete_file core
+delete_file goma.exe
+#
+####################################################################
+#
+

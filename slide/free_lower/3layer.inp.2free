@@ -1,0 +1,248 @@
+{include(geometry3)}
+
+------------------------------------------------------------
+                 FEM File Specifications
+------------------------------------------------------------
+FEM file                         = slide.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results       = yes
+------------------------------------------------------------
+                 General Specifications
+------------------------------------------------------------
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0
+Initial Guess                    = read
+------------------------------------------------------------
+                 Time Integration Specifications
+------------------------------------------------------------
+Time integration                 = steady
+delta_t                          = 5.0e-7
+Maximum number of time steps     = 1000
+Maximum time                     = 10.0e+0
+Minimum time step                = 1.e-9
+Time step parameter              = 0.
+Time step error                  = 0.002  1  0  0  1  0
+Printing Frequency               = 5
+-------------------------------------------------------------
+Continuation Specifications
+-------------------------------------------------------------
+Continuation = none
+Continuation Type = BC
+Boundary condition ID = 3
+Boundary condition data float tag = 3
+Material id = 2
+Material property tag = 2300
+Material property tag subindex = 0
+Initial parameter value = {-x25_new}
+Final parameter value = {-x25_new*3}
+delta_s = {-x25_new/10}
+Maximum number of path steps = 30 
+$Maximum path value = {}
+Minimum path step = {-x25_new/3}
+Maximum path step = {-10.*x25_new}
+$$Path step parameter = 0.1 1 1 1 1 1 1
+Continuation Printing Frequency = 1
+------------------------------------------------------------
+                 Solver Specifications
+------------------------------------------------------------
+Solution Algorithm               = lu
+UMF IDIM                         = 16000000
+UMF XDIM                         = 16000000
+Number of Newton Iterations      = 8
+Newton correction factor         = 1
+Normalized Residual Tolerance    = 1.0e-12
+Residual Ratio Tolerance         = 1.0e-03
+------------------------------------------------------------
+	Boundary Condition Specifications                 
+------------------------------------------------------------
+Number of BC			 = -1
+
+-------------------------------------------------------------
+             Related SS bc's on position
+-------------------------------------------------------------
+$ SET c's to zero for 2D problem 
+$   {c1=0} {c2=0} {c3=0} {c4=0} {c5=0} {c6=0} {c7=0} {c8=0}
+$
+$ Calculate coefficients for general equation a*x + b*y +c*z +d = 0
+$   {a1=-(y2_new-y1_new)/(x2_new-x1_new)}
+$   {d1=(-y1_new-a1*x1_new)}
+$   {b1=1.}
+$
+$   {a2= -tan(alpha_new)}
+$   {d2= 0.}
+$   {b2= 1.}
+$
+$  This is a vertical line
+$   {a3 = 1.}
+$   {d3 = -x16_new}
+$   {b3 =0.}
+$
+$  This is a vertical line
+$   {a4 = 1.}
+$   {d4 = -x25_new}
+$   {b4 = 0.}
+$
+$  This is a horizontal line
+$   {b5 = 1.}
+$   {d5= -y35_new}
+$   {a5 = 0.}
+$
+
+$ Inlet, Slide, Corner, Web, Outlet Planes
+BC				 = PLANE SS 1  {a1} {b1} {c1} {d1}
+BC				 = PLANE SS 5  {a2} {b2} {c2} {d2}
+BC				 = PLANE SS 24 {a3} {b3} {c3} {d3}
+BC				 = PLANE SS 35 {a4} {b4} {c4} {d4}
+$$BC				 = PLANE SS 91 {a4} {b4} {c4} {d4}
+BC				 = PLANE SS 50 {a5} {b5} {c5} {d5}
+
+$ Slide
+BC	= U NS 5 0.
+BC	= V NS 5 0.
+
+$ Drag Zone
+BC	= U NS 24 0.
+BC	= V NS 24 0.
+
+$ Inlet: Plug Flow
+$$BC      = VELO_NORMAL SS 1 {-websp*(ft1+ft2+ft3)/h1}
+$$BC      = VELO_TANGENT SS 1 0  0. 0. 0.
+BC	= GD_PARAB  SS 1 R_MOMENTUM1 0 MESH_POSITION2 0 0. {-denom*h1} {denom/cos(alpha_new)/2.}
+BC	= GD_LINEAR SS 1 R_MOMENTUM1 0 VELOCITY1 0 0. -1.
+BC	= GD_PARAB  SS 1 R_MOMENTUM2 0 MESH_POSITION2 0 0. {-denom*h1*sin(alpha_new)/cos(alpha_new)} {denom*sin(alpha_new)/cos(alpha_new)/cos(alpha_new)/2.}
+BC	= GD_LINEAR SS 1 R_MOMENTUM2 0 VELOCITY2 0 0. -1.
+$
+$ Must pin inflow interfaces to set flowrate of each layer
+$
+BC      = DX NS 102 {x2_new - x2} 1.0
+BC      = DY NS 102 {y2_new - y2} 1.0
+BC      = DX NS 103 {x3_new - x3} 1.0
+BC      = DY NS 103 {y3_new - y3} 1.0
+BC      = DX NS 104 {x4_new - x4} 1.0
+BC      = DY NS 104 {y4_new - y4} 1.0
+$ Web
+BC	= U NS 35 0.
+BC	= V NS 35 {websp_new}
+ 
+$ Slip Zone on Web
+$$BC	= U NS  91  0.
+$$BC	= V NS  91  {websp_new}
+
+$ Fluid Interfaces
+$$BC      = VELO_NORMAL SS 6 0. 1
+$$BC        = KINEMATIC SS 6 0.
+$$BC      = CAPILLARY SS 6  {2} 0.  0. 0.
+$$BC      = VELO_NORMAL SS 7 0. 1
+BC        = KINEMATIC SS 7 0.
+BC      = CAPILLARY SS 7 {2} 0.  0. 0.
+
+$ Top Free Surface
+$$BC      = VELO_NORMAL SS 8 0.
+BC      = KINEMATIC SS 8 0.
+BC      = CAPILLARY SS 8  {st3} 0.  0. 0.
+BC      = SURFTANG NS 138  0. 1. 0. {st3}
+
+ $ Lower Meniscus (static separation line)
+BC	= U NS 116 0.
+BC	= V NS 116 0.
+BC      = DX NS 116 0.
+BC      = DY NS 116 0.
+$ Lower Meniscus
+BC      = DX NS 25 0.
+BC      = DY NS 25 0.
+BC      = U NS 25 0.
+BC      = V NS 25 0.
+$$BC      = VELO_NORMAL SS 25 0.
+$$BC      = KINEMATIC SS 25 0.
+$$BC        = CA NS 116 {scar1}  1. 0. 0.
+$$BC      = CAPILLARY SS 25  {st1} 0.  0. 0.
+
+$ DCL
+BC	= U NS 125 0.
+BC	= V NS 125 0.
+$$BC        = CA NS 125 {dcar1}  -1. 0. 0.
+
+$ Outlet
+BC      = VELO_TANGENT SS 50 0  0. 0. 0.
+$$BC      = VELO_NORMAL SS 50  {websp}
+
+END OF BC
+
+
+----
+Problem Description
+---
+
+Number of Materials = 3
+
+MAT = layer{l1}     {l1}
+
+	Coordinate System = CARTESIAN
+ 	Element Mapping  = isoparametric
+	Mesh Motion = ARBITRARY
+ 	Number of bulk species = 0
+
+	Number of EQ = 5
+	EQ = mesh1	SP  D1  SP        0.   0.   1.   1.   0.   0.
+	EQ = mesh2	SP  D2  SP        0.   0.   1.   1.   0.   0.
+	EQ = momentum1  Q2  U1  Q2        0.   1.   1.   1.   1.   0.
+	EQ = momentum2  Q2  U2  Q2        0.   1.   1.   1.   1.   0.
+	EQ = continuity	P1  P   P1    1.                      0.
+
+                                     div  ms  adv  bnd  dif  src  por
+
+MAT = layer{l2}     {l2}
+
+	Coordinate System = CARTESIAN
+ 	Element Mapping  = isoparametric
+	Mesh Motion = ARBITRARY
+ 	Number of bulk species = 0
+
+	Number of EQ = 5
+	EQ = mesh1	SP  D1  SP        0.   0.   1.   1.   0.   0.
+	EQ = mesh2	SP  D2  SP        0.   0.   1.   1.   0.   0.
+	EQ = momentum1  Q2  U1  Q2        0.   1.   1.   1.   1.   0.
+	EQ = momentum2  Q2  U2  Q2        0.   1.   1.   1.   1.   0.
+	EQ = continuity	P1  P   P1    1.                      0.
+
+                                     div  ms  adv  bnd  dif  src  por
+
+MAT = layer{l3}     {l3}
+
+	Coordinate System = CARTESIAN
+ 	Element Mapping  = isoparametric
+	Mesh Motion = ARBITRARY
+ 	Number of bulk species = 0
+
+	Number of EQ = 5
+	EQ = mesh1	SP  D1  SP        0.   0.   1.   1.   0.   0.
+	EQ = mesh2	SP  D2  SP        0.   0.   1.   1.   0.   0.
+	EQ = momentum1  Q2  U1  Q2        0.   1.   1.   1.   1.   0.
+	EQ = momentum2  Q2  U2  Q2        0.   1.   1.   1.   1.   0.
+	EQ = continuity	P1  P   P1    1.                      0.
+
+                                     div  ms  adv  bnd  dif  src  por
+
+Post Processing Specifications
+
+Stream Function = no
+Streamwise normal stress = no
+Pressure contours = yes
+Second Invarient of Strain = no
+Mesh Dilatation = no
+Navier Stokes Residuals = yes
+Moving Mesh Residuals = yes
+Mass Diffusion Vectors = no
+Mass Fluxlines = no
+Energy Conduction Vectors = no
+Energy Fluxlines = no
+Time Derivatives = no
+Mesh Stress Tensor = no
+Mesh Strain Tensor = no
+Lagrangian Convection = no
+
+
+

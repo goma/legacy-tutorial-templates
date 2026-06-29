@@ -1,0 +1,210 @@
+FEM File Specifications
+-- ---- --------------
+#FEM file                        = swell3D.exoII
+FEM file                        = contin.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results       = yes
+Anneal Mesh on Output            = yes
+
+General Specifications
+------- --------------
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0
+#Initial Guess                    = zero
+Initial Guess                    = read_exoII
+
+Time Integration Specifications
+---- ----------- --------------
+Time integration                 = steady
+delta_t                          = 5.0e-6
+Maximum number of time steps     = 200
+Maximum time                     = 1
+Minimum time step                = 1e-9
+Maximum time step                = .008
+Time step parameter		 = 0.5
+Time step error                  = 1e-1 0 1 1 0 0 0 0
+Printing Frequency		 = 10
+Initial Time 			 = 0.0
+
+Solver Specifications
+------ --------------
+Solution Algorithm	        = gmres	
+Preconditioner                  = dom_decomp
+Matrix subdomain solver          = ilut
+Matrix Scaling                   = row_sum
+Matrix reorder                   = rcm
+#Matrix drop tolerance            = 1.e-9
+#Matrix Scaling                   = sym_diag
+Matrix residual norm type        = r0
+#Matrix output type               = 10
+Matrix factorization overlap     = none
+#Matrix factorization reuse       = calc
+Matrix drop tolerance            = 0
+Matrix polynomial order          = 3
+Size of Krylov subspace          = 300
+Orthogonalization                = modified
+Maximum Linear Solve Iterations  = 300
+Number of Newton Iterations      = 10 
+Newton correction factor         = 1  
+Normalized Residual Tolerance    = 1e-9
+Residual Ratio Tolerance         = 1e-9
+Pressure Stabilization           = yes
+Pressure Stabilization Scaling   = 0.01
+
+
+Boundary Condition Specifications
+-------- --------- --------------
+Number of BC			 = -1
+
+#inlet boundary
+BC = W NS 10 1.0
+
+#BC = FLOWRATE SS 10 1.0 
+BC = U NS 10 0.0
+BC = V NS 10 0.0
+
+#symmetry surfaces
+BC = U NS 20 0.0
+BC = V NS 30 0.0
+
+No slip surfaces
+BC = U NS 40 0.
+BC = V NS 40 0.
+BC = W NS 40 0.
+
+BC = U NS 50 0.
+BC = V NS 50 0.
+BC = W NS 50 0.
+
+#inlet and outlet PSPG boundary conditions
+BC = PSPG SS 60
+BC = PSPG SS 10
+
+
+#free surface
+BC = KINEMATIC SS 55 0.0
+BC = CAPILLARY SS 55 1.0 0.0 0.0 0.0
+
+#inlet plane
+BC = PLANEZ SS 10 0 0 1 0
+
+# x symmetry
+BC = PLANE SS 20 1 0 0 0 
+
+# y symmetry
+BC = PLANE SS 30 0 1 0 0
+
+# y no slip
+BC = PLANEY SS 40 0 1 0 -1
+
+# x no slip
+BC = PLANEX SS 50 1 0 0 -1
+
+# outlet
+BC = PLANEZ SS 60 0 0 1 -6
+
+# exit plane
+BC = PLANEZ SS 70 0 0 1 -3
+
+
+
+END OF BC
+
+Rotation Specifications =
+
+#
+#insert the ROT cards here
+#
+
+
+
+
+
+END OF ROT
+
+
+
+END OF ROT
+
+Problem Description
+------- -----------
+Number of Materials		= 1
+MAT = newt 1
+	Coordinate System	= CARTESIAN
+	Element Mapping		= isoparametric
+	Mesh Motion		= ARBITRARY
+	Number of bulk species	= 0
+	Number of EQ		= 7
+
+	EQ = momentum1   Q1 U1 Q1   1 1 1 1 1 0 
+	EQ = momentum2   Q1 U2 Q1   1 1 1 1 1 0 
+	EQ = momentum3   Q1 U3 Q1   1 1 1 1 1 0 
+	EQ = continuity  Q1 P  Q1   1         0 
+	EQ = mesh1       Q1 D1 Q1   0 0 0 1 0 0 
+	EQ = mesh2       Q1 D2 Q1   0 0 0 1 0 0 
+	EQ = mesh3       Q1 D3 Q1   0 0 0 1 0 0 
+				  - - - - - - -
+                                  d m a b d s p
+				  i a d n i r o
+				  v s v d f c r
+				    s     f   o
+			                      u
+Post Processing Specifications
+---- ---------- -------------- 
+Stream Function			= no
+Streamwise normal stress	= no
+Pressure contours		= no
+Second Invarient of Strain	= no
+Mesh Dilatation			= no
+Navier Stokes Residuals		= no
+Moving Mesh Residuals		= no
+Mass Diffusion Vectors		= no
+Mass Fluxlines			= no
+Energy Conduction Vectors	= no
+Energy Fluxlines		= no
+Time Derivatives		= no
+Mesh Stress Tensor		= no
+
+
+Post Processing Fluxes =
+	FLUX = VOLUME_FLUX 60 1 0 area.dat
+	FLUX = VOLUME_FLUX 10 1 0 area.dat
+END OF FLUX
+
+
+ROT = MESH SURFACE 20
+ROT = MESH SURFACE 30
+ROT = MESH SURFACE 55
+
+ROT = MESH EDGE 10 30
+ROT = MESH EDGE 10 20
+
+ROT = MESH EDGE 20 40 
+ROT = MESH EDGE 30 50 
+ROT = MESH EDGE 20 30
+
+ROT = MESH EDGE 60 55 
+ROT = MESH EDGE 60 20
+ROT = MESH EDGE 60 30 
+
+ROT = MESH EDGE 55 20
+ROT = MESH EDGE 55 30
+
+
+ROT = MESH VERTEX 10 30 20
+ROT = MESH VERTEX 10 30 50
+ROT = MESH VERTEX 10 20 40
+
+
+ROT = MESH VERTEX 70 30 20
+ROT = MESH VERTEX 70 30 50 
+ROT = MESH VERTEX 70 20 40
+ROT = MESH VERTEX 70 50 40
+
+
+ROT = MESH VERTEX 20 30 60
+ROT = MESH VERTEX 20 55 60
+ROT = MESH VERTEX 30 55 60

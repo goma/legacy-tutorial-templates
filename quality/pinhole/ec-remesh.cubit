@@ -1,0 +1,57 @@
+title 'Copper Sulfidation outside a pinhole'
+  
+nodeset associativity on
+merge tolerance 1e-6
+transform mesh input scale 1e4
+import free mesh "ec.out.exoII" last 
+
+sideset 1 curve 1
+sideset 2 curve 8
+sideset 3 curve 7 6
+sideset 4 curve 9 11   
+sideset 5 curve 12
+
+nodeset 1 curve 1
+nodeset 2 curve 8
+nodeset 3 curve 7 6
+nodeset 4 curve 9 11 
+nodeset 5 curve 12
+
+nodeset 100 vertex 10
+nodeset 200 vertex 7
+nodeset 300 vertex 5
+
+block 1 surface 1 2 
+block 1 element type quad9
+
+block 2 surface 3 4
+block 2 element type quad9
+
+surface 1 scheme map
+surface 1 size 0.2
+curve 1 int fact 0.5
+curve 1 scheme bias factor 0.95 start vertex 1
+curve 2 scheme bias factor 0.85 start vertex 2
+curve 3 int fact 0.5
+curve 3 scheme bias factor 0.95 start vertex 4
+curve 4 scheme bias factor 0.85 start vertex 1
+
+surface 2 scheme map
+surface 2 size 0.2
+curve 6 scheme bias factor 0.95 start vertex 5
+
+surface 3 scheme map
+surface 3 size 0.2
+curve 10 scheme bias factor 0.965 start vertex 6
+curve 11 scheme bias factor 0.965 start vertex 7
+curve 12 scheme bias factor 0.965 start vertex 5
+
+surface 4 scheme pave
+surface 4 size 0.2
+curve 8 scheme bias factor 0.965 start vertex 3
+
+mesh surface all 
+transform mesh output scale 1e-4
+
+export genesis "ec-new.exoII"
+

@@ -1,0 +1,182 @@
+{include(aprepro.def)}
+------------------------------------------------------------
+                 FEM File Specifications
+------------------------------------------------------------
+FEM file                         = ele_noq.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = none
+SOLN file                        = none
+Write intermediate results       = no
+
+------------------------------------------------------------
+                 General Specifications
+------------------------------------------------------------
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0
+Initial Guess                    = zero
+Anneal Mesh on Output            = no
+
+------------------------------------------------------------
+                 Time Integration Specifications
+------------------------------------------------------------
+Time integration                 = transient
+delta_t                          = {1.0e-4*tcap}
+Maximum number of time steps     = 50
+Initial Time                     = 0.0
+Maximum time                     = {99999*tcap}
+Minimum time step                = {1.0e-5*tcap}
+Maximum time step                = {1.0e-1*tcap}
+Time step parameter              = 0.0
+Time step error                  = 0.002  1  1  0  0  0  0  1
+Printing Frequency               = 1
+
+------------------------------------------------------------
+                 Solver Specifications
+------------------------------------------------------------
+# Aztec Solver
+#Solution Algorithm               = gmres
+Solution Algorithm               = umf
+Matrix reorder                   = rcm
+Preconditioner                   = dom_decomp
+Matrix subdomain solver          = ilu
+Matrix graph fillin              = 0
+Matrix Scaling                   = row_sum
+Matrix output type               = 0
+Polynomial                       = 1
+Size of Krylov subspace          = 100
+Orthogonalization                = modified
+Maximum Linear Solve Iterations  = 200
+
+# Generic Solver parameters
+Number of Newton Iterations	 = 10
+Newton correction factor	 = 1
+Normalized Residual Tolerance	 = 1e-9
+Residual Ratio Tolerance         = 1e-9
+Pressure Stabilization           = yes
+Pressure Stabilization Scaling   = 1.0
+
+
+------------------------------------------------------------
+Number of BC = -1
+
+# node- and side-set descriptions (from ele.jou):
+#nodeset 10 far bottom field - solid insulator
+#nodeset 20 far right field - all phases
+#nodeset 25 far right field - liquid phase only
+#nodeset 28 far right field - gas phase only
+#nodeset 30 far top field - gas phase
+#nodeset 40 far left field - all phases
+#nodeset 45 far left field - liquid phase only
+#nodeset 48 far left field - gas phase only
+#nodeset 50 interface between solid insulator phases
+#nodeset 60 solid-liquid interface
+#nodeset 70 liquid-gas interface
+#nodeset 80 source (left) electrode surface
+#nodeset 90 sink (right) electrode surface
+
+# These are single-point nodesets only:
+#nodeset 99 left end of free liquid surface
+#nodeset 100 right end of free liquid surface
+
+# Voltage BCs
+BC = VOLT NS 80 {voltage}
+BC = VOLT NS 90 0.
+
+# Mesh BCs
+BC = DY NS 99  0.
+BC = DY NS 100 0.
+BC = PLANE SS 25 -1.0 0.0 0.0 {right_edge}
+BC = PLANE SS 45 -1.0 0.0 0.0 {left_edge}
+BC = PLANE SS 28 -1.0 0.0 0.0 {right_edge}
+BC = PLANE SS 30 0.0 -1.0 0.0 {top_edge}
+BC = PLANE SS 48 -1.0 0.0 0.0 {left_edge}
+BC = KINEMATIC SS 70 0. 3
+
+# Momentum BCs
+#BC = P NS 11 {nozzle_p}
+BC = V NS 60 0.
+BC = U NS 60 0.
+BC = U NS 25 0.
+BC = U NS 45 0.
+BC = CAPILLARY SS 70 {surface_tension} 0. 0. 3
+BC = ELEC_TRACTION SS 70 3 1.0
+
+# Surface charge BCs
+#BC = SHELL_SURFACE_CHARGE SS 70 3
+#BC = SURFACE_ELECTRIC_FIELD SS 70 3 5
+
+------------------------------------------------------------
+END OF BC
+------------------------------------------------------------
+
+------------------------------------------------------------
+Problem Description
+------------------------------------------------------------
+
+Number of Materials = 4
+
+# Bottom solid insulator
+MAT = solid1 1
+
+	Coordinate System      = CARTESIAN
+	Element Mapping	       = isoparametric
+	Mesh Motion	       = ARBITRARY
+	Number of bulk species = 0
+
+	Number of EQ = 1
+	EQ = voltage    Q1  V 	Q1	  1.   1.   1.   1.   1.   0.
+                                    div   ms  adv  bnd  dif  src  por
+
+# Top solid insulator
+MAT = solid2 2
+
+	Coordinate System      = CARTESIAN
+	Element Mapping	       = isoparametric
+	Mesh Motion	       = ARBITRARY
+	Number of bulk species = 0
+
+	Number of EQ = 1
+	EQ = voltage    Q1  V 	Q1	  1.   1.   1.   1.   1.   0.
+                                    div   ms  adv  bnd  dif  src  por
+
+# Leaky dielectric liquid
+MAT = liquid 3
+
+	Coordinate System      = CARTESIAN
+	Element Mapping	       = isoparametric
+	Mesh Motion	       = ARBITRARY
+	Number of bulk species = 0
+
+	Number of EQ = 6
+	EQ = voltage    Q1  V 	Q1	  1.   1.   1.   1.   1.   0.
+	EQ = mesh1	Q1  D1  Q1        0.   0.   1.   1.   0.
+	EQ = mesh2	Q1  D2	Q1	  0.   0.   1.   1.   0.
+	EQ = momentum1  Q1  U1	Q1	  1.   1.   1.   1.   1.   0.
+	EQ = momentum2  Q1  U2	Q1	  1.   1.   1.   1.   1.   0.
+	EQ = continuity	Q1  P 	Q1   1.                       0.
+                                    div   ms  adv  bnd  dif  src  por
+
+# Gas above the liquid
+MAT = gas 4
+
+	Coordinate System      = CARTESIAN
+	Element Mapping	       = isoparametric
+	Mesh Motion	       = ARBITRARY
+	Number of bulk species = 0
+
+	Number of EQ = 3
+	EQ = voltage    Q1  V   Q1        0.   0.   0.   1.   0.
+	EQ = mesh1	Q1  D1  Q1        0.   0.   1.   1.   0.
+	EQ = mesh2	Q1  D2	Q1	  0.   0.   1.   1.   0.
+                                    div   ms  adv  bnd  dif  src  por
+
+# Gas-liquid interface (shell block)
+
+------------------------------------------------------------
+Post Processing Specifications
+------------------------------------------------------------
+
+Electric Field           = yes
+Electric Field Magnitude = yes
+#Stream Function          = yes

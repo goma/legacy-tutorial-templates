@@ -1,0 +1,24 @@
+Pretty much everything is here.
+The xmgr files are data labeled from your notes.   
+I would take one of these exoII files and kind of
+plot some profiles of stress and evp stuff.     
+The two fram files JUST need some units to their
+coordinates and stress converted into MPa to compare
+with Mengchengs data.     
+
+One more run is cued up in out2.exoII which is the
+fast dry case with a Yield stress of 0.2
+
+BIG NEW ISSUE WHEN YOU TAKE THIS UP AGAIN.  IN USER_BC.C
+THERE ARE THE ROUTINES FOR TIME VARYING Y_INF, SO THAT
+THE CHAMBER HUMIDITY IS NOT INSTANTANEOUSLY CHANGED. tHIS,
+TOGETHER WITH A 2 MICRON FILM OUGHT TO BE RUN FOR 
+VALIDATION.   I NEVER GOT THIS TO WORK RIGHT.   TRY AGAIN.
+
+
+the MICRO_RAMP results are all for drying from 0.6 to 0.4
+for a 2 micron film and various drying rates.    from 12000
+time units to 4 units.  This can be compared with the experimental
+system of M. C. LU. 
+
+

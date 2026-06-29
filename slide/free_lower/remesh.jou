@@ -1,0 +1,63 @@
+## /usr/local/bin/cubit_Sep1698, Cubit Version 2.0.3-16, Run on 09/16/98 at 03:24:51 PM
+## Command Options:
+## -warning = On
+## -information = On
+nodeset associativity on 
+set associativity complete on 
+import free mesh "out.exoII" last 
+label surface on 
+display 
+surface 1 scheme  map
+surface 1 size 0.015 
+mesh surface 1 
+surface 2 scheme map
+surface 2 size 0.015
+mesh surface  2
+surface 3 scheme map
+surface 3 size 0.015 
+mesh surface 3 
+surface 4 scheme  map
+surface 4 size 0.01 
+mesh surface 4 
+surface 5 scheme map
+surface 5 size 0.01
+mesh surface  5
+surface 6 scheme map
+surface 6 size 0.01 
+mesh surface 6 
+surface 7 scheme  pave
+surface 7 size 0.006
+mesh surface 7 
+surface 8 scheme map
+surface 8 size 0.01
+mesh surface  8
+surface 9 scheme map
+surface 9 size 0.01 
+mesh surface 9 
+curve 42 Interval 6
+curve 43 Interval 6
+curve 40 45 49 Interval 12
+curve  33 37  46 50 Interval 2
+curve 41 27 Interval 6
+surface 10 scheme  map
+$$surface 10 size 0.002 
+mesh surface 10 
+surface 11 scheme  map
+$$surface 11 size 0.01 
+mesh surface 11 
+surface 12 scheme map
+$$surface 12 size 0.01
+mesh surface  12
+surface 13 scheme map
+surface 13 size 0.01 
+mesh surface 13 
+surface 14 scheme  map
+surface 14 size 0.01 
+mesh surface 14 
+surface 15 scheme map
+surface 15 size 0.01
+mesh surface  15
+
+
+export genesis "rem.gen" 
+

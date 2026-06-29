@@ -1,0 +1,6 @@
+#
+ls
+goma -a -i roll_input -r 0.05 -n 20
+cp soln.dat contin.dat
+goma -a -i roll_input 
+cp soln.dat contin.dat

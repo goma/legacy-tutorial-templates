@@ -1,0 +1,7 @@
+#!/bin/csh
+goma -a -i roll_input -r 0.1 -n 40
+cp soln.dat contin.dat
+goma -a -i roll_input -r 0.5 -n 20
+cp soln.dat contin.dat
+goma -a -i roll_input -r 1 -n 20
+cp soln.dat contin.dat

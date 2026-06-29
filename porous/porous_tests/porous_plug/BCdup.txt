@@ -1,0 +1,55 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 1 (proc node 1) (0, 0)
+ R_MOMENTUM1     gets   U               (12) from NS 4
+ R_MOMENTUM2     gets   V               (13) from NS 4
+ R_MESH1         gets   DX              (0) from NS 1
+ R_MESH2         gets   DY              (1) from NS 1
+
+At global node 169 (proc node 169) (0.001, 0)
+ R_MOMENTUM1     gets   U               (10) from NS 2
+ R_MOMENTUM2     gets   V               (11) from NS 2
+ R_MESH1         gets   DX              (0) from NS 1
+ R_MESH2         gets   DY              (1) from NS 1
+
+At global node 209 (proc node 209) (0, 0.001)
+ R_MOMENTUM1     gets   U               (12) from NS 4
+ R_MOMENTUM2     gets   V               (13) from NS 4
+ R_MESH1         gets   DX              (6) from NS 4
+ R_MESH2         gets   DY              (7) from NS 4
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (16) from SS 5
+
+At global node 233 (proc node 233) (0.001, 0.001)
+ R_MOMENTUM1     gets   U               (10) from NS 2
+ R_MOMENTUM2     gets   V               (11) from NS 2
+ R_MESH1         gets   DX              (2) from NS 2
+ R_MESH2         gets   DY              (3) from NS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (16) from SS 5
+
+At global node 365 (proc node 365) (0, 0.0011)
+ R_MOMENTUM1     gets   U               (12) from NS 4
+ R_MOMENTUM2     gets   V               (13) from NS 4
+ R_MESH1         gets   DX              (6) from NS 4
+ R_MESH2         gets   DY              (7) from NS 4
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (17) from SS 6
+
+At global node 389 (proc node 389) (0.001, 0.0011)
+ R_MOMENTUM1     gets   U               (10) from NS 2
+ R_MOMENTUM2     gets   V               (11) from NS 2
+ R_MESH1         gets   DX              (2) from NS 2
+ R_MESH2         gets   DY              (3) from NS 2
+ R_POR_LIQ_PRES  gets   POROUS_PRESSURE (17) from SS 6
+
+At global node 573 (proc node 573) (0, 0.0021)
+ R_MOMENTUM1     gets   U               (12) from NS 4
+ R_MOMENTUM2     gets   V               (14) from NS 3
+ R_MESH1         gets   DX              (4) from NS 3
+ R_MESH2         gets   DY              (5) from NS 3
+
+At global node 585 (proc node 585) (0.001, 0.0021)
+ R_MOMENTUM1     gets   U               (10) from NS 2
+ R_MOMENTUM2     gets   V               (14) from NS 3
+ R_MESH1         gets   DX              (2) from NS 2
+ R_MESH2         gets   DY              (3) from NS 2
+

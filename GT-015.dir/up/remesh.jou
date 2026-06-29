@@ -1,0 +1,60 @@
+## /usr/local/bin/cubit_Sep1698, Cubit Version 2.0.3-16, Run on 09/16/98 at 03:24:51 PM
+## Command Options:
+## -warning = On
+## -information = On
+nodeset associativity on
+set associativity complete on
+merge tolerance 1e-6
+import free mesh "remesh-in.exoII" last
+label surface on
+# display
+
+# Region 1 lines
+#
+# curve 1 interval 12
+# curve 11 interval 16
+# curve 11 scheme dualbias {1/0.9}
+# curve 3 interval 16
+# curve 9 interval 6
+# curve 5 interval 22
+# curve 2 interval 6
+# curve 7 interval 20
+# curve 7 scheme dualbias {1/0.9}
+# curve 8 interval 14
+# curve 8 scheme bias 0.9
+# curve 10 interval 14
+# curve 10 scheme bias {1/0.9}
+# curve 13 14 interval 6
+# curve 15 interval 1
+# curve 12 interval 1
+
+# curve 6 4 interval 14
+# curve 14 scheme bias 0.9
+# curve 16 scheme bias {1/0.9}
+# curve 5 interval 4
+
+# Region 4 lines
+#
+curve 5 18 interval 4
+curve 19 17 interval 10
+curve 19 scheme bias {1/0.8}
+curve 17 scheme bias {0.8}
+
+smooth tolerance 0.001
+surface 1 scheme pave
+set paver grid cell 100.0
+curve in surface 1 scheme soft
+surface 1 interval size 0.0035
+
+# paver smooth method smooth scheme
+# surface 1 smooth scheme winslow free
+# surface 1 smooth scheme optimize area free
+# surface 1 smooth scheme laplacian global
+# surface 1 smooth scheme laplacian free
+# set interval weight 9.99
+
+# surf 1 sizing function type curvature
+
+mesh surface all
+
+export genesis "remap.g"

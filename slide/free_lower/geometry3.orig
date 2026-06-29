@@ -1,0 +1,374 @@
+$ Thermo-Physical Properties  (all units cgs)
+$ degrees-to-radians                    {DTR = PI/180.}
+$
+$ viscosity 				{visc1 = 0.1}
+$					{visc2 = 0.1}
+$					{visc3 = 0.1}
+$ density 				{dens1 = 1.0}
+$					{dens2 = 1.0}
+$					{dens3 = 1.0}
+$ surface tension			{st1   = 70.0}
+$					{st2   = 70.0}
+$                                       {st3   = 30.0}
+$ gravity 				{grav  = 980.}
+$
+$ static contact angle                  {SCA1 = 30.}    {scar1 = SCA1*DTR}
+$ dynamic contact angle                 {DCA1 = 50.}   {dcar1 = DCA1*DTR}
+$
+$ dynamic contact angle (ref.)		               {dcar0 = 140*DTR}
+$
+$ OPERATING CONDITIONS
+$   Aside: Actually the way this is set up is that the final thicknesses
+$          of the layers are not the same.  This is computed wrong.  The
+$          assumption here is that the film thicknesses at the slide are
+$         the same which because of the inclined plane flow will make the
+$         flowrates different. Kind of like the single layer case. 
+$ final thickness layer 1                {ft1   = 0.003}
+$ final thickness layer 2                {ft2   = 0.003}
+$ final thickness layer 3                {ft3   = 0.003}
+$ webspeed				 {websp = 100.}  {websp_new = 100.}
+$ flowrate layer 1                       {q1    = websp*ft1}
+$ flowrate layer 2                       {q2    = websp*ft2}
+$ flowrate layer 3                       {q3    = websp*ft3}
+$ slide angle with horizontal		 {alpha = PI/10.}
+$ angle of gravity vector 	         {beta  = 0.}
+$
+$   CALCULATION OF FILM THICKNESSES 
+$    (NB! DENSITIES AND VISC OF BOTH LAYERS ARE THE SAME FOR NOW!)
+$
+$   {cosab = cos(PI/2-alpha+beta)}
+$   {denom = dens1*grav*abs(cosab)/visc1}
+$   {q = (q1+q2+q3)/denom}
+$   {tsl1 = (3*q)**(1./3.)/3}
+$   {tsl2 = tsl1}
+$   {tsl3 = tsl1}
+$
+$ Thin out initial guess a little more
+$
+$ film thickness factor  (h2/h1)         {b1 = 0.4}
+$ film thickness factor  (h3/h1)         {b2 = 0.30}
+$ web film thickness 			 {Hoo = (ft1+ft2+ft3)}
+$ slide film thickness 			 {h1 = tsl1+tsl2+tsl3}
+$ slide thickness in transition          {h2 = b1*h1}
+$ slide thickness in transition          {h3 = b2*h1}
+$ slide length 				 {S = 7.0*h1}
+$ slide transition factor 1              {a1 = 0.06}
+$ slide transition factor 2              {a2 = 0.2*0.8}
+$ bead length                      {Lb = 1.48721*Hoo*Hoo*dens1*websp/visc1}
+$ web length from top of slide 		 {W = 1.0*h1}
+$ coating nip (die face and web) 	 {G = 0.4*h1}
+$ drag zone length factor                {dzf = 1.0}
+$ drag zone length on die face           {Ld = dzf*G}
+$ die face angle from vertical (ccw+)    {gamma = 0.}
+
+$Parameters for Geometry of Lower Meniscus (layer 1)
+$tangents of contact angles 	         {tanSCA = tan(PI/2-scar1)}
+$                                        {tanDCA = tan(dcar1-PI/2)}
+$tangent ratio                           {TR = (tanSCA+tanDCA)/tanSCA}
+$ epsilon for the problem                {eps = ft1}
+
+$Parameters for Bead Region
+$shape factor for upper bead layer 1     {shape1 = 0.30}
+$shape factor for upper bead layer 2     {shape2 = 0.30}
+$shape factor for upper bead layer 3     {shape3 = 0.30}
+$90% mean velocity of web                {mv90 = 0.90}
+$80% mean velocity of web                {mv80 = 0.80}
+$50% mean velocity of web                {mv50 = 0.50}
+$tangent(60 degrees)                     {tan60=tan(60*DTR)}
+$tangent(45 degrees)                     {tan45=tan(55*DTR)}
+$
+$  MESH PARAMETERS
+$
+$Layer and Material Numbers
+$                          Layer 1       {l1 = 1}
+$                          Layer 2       {l2 = 2}
+$                          Layer 3       {l3 = 3}
+$                          Layer 4       {l4 = 4}
+$
+${no_elem_along_slide1 = 10}
+${no_elem_along_slide2 = 5}
+${no_elem_along_slide3 = 10}
+${no_elem_layer1 = 3}
+${no_elem_layer2 = 3}
+${no_elem_layer3 = 3}
+${no_elem_layer4 = 3}
+${no_elem_across_film = no_elem_layer1 + no_elem_layer2 + no_elem_layer3}
+${no_elem_across_gap = 9}
+${no_elem_across_bead = no_elem_across_gap + 5 }
+${no_elem_lb = 5}
+${no_elem_along_web = 15}
+${no_elem_on_drag = 2}
+${no_elem_on_slip = 3}
+${no_elem_lbx = no_elem_lb - no_elem_on_slip}
+
+
+$Top of Slide
+Point	1   {x1=0.}	{y1=0.}
+Point	2   {x2=x1-tsl1*sin(alpha)}  {y2=y1+tsl1*cos(alpha)}
+Point	3   {x3=x2-tsl2*sin(alpha)}  {y3=y2+tsl2*cos(alpha)}
+Point	4   {x4=x3-tsl3*sin(alpha)}  {y4=y3+tsl3*cos(alpha)}  
+Point	5   
+$Point   6   {x6 = x1-(1.0-a2)*S*cos(alpha)}  {y6=y1-(1.0-a2)*S*sin(alpha)}
+$Point   7   {x7 = x2-(1.0-a2)*S*cos(alpha)}  {y7=y2-(1.0-a2)*S*sin(alpha)}
+$Point	8   {x8 = x3-(1.0-a2)*S*cos(alpha)}  {y8=y3-(1.0-a2)*S*sin(alpha)}
+$Point   9   {x9 = x4-(1.0-a2)*S*cos(alpha)}  {y9=y4-(1.0-a2)*S*sin(alpha)}
+$Point   10  
+Point   6   {x6 = x1-(1.0-a2)*S*cos(alpha)}  {y6=y1-(1.0-a2)*S*sin(alpha)}
+Point   7  {x7= x6-(tsl1*.50)*sin(alpha)}  {y7=y6+(tsl1*.50)*cos(alpha)}
+Point   8  {x8= x7-(tsl2*.50)*sin(alpha)}  {y8=y7+(tsl2*.50)*cos(alpha)}
+Point   9  {x9= x8-(tsl3*.500)*sin(alpha)}  {y9=y8+(tsl3*.470)*cos(alpha)}
+Point   11  {x11= x1-(1.0-a1)*S*cos(alpha)}     {y11=y1-(1.0-a1)*S*sin(alpha)}
+Point   12  {x12= x11-(tsl1*h2/h1)*sin(alpha)}  {y12=y11+(tsl1*h2/h1)*cos(alpha)}
+Point   13  {x13= x12-(tsl2*h2/h1)*sin(alpha)}  {y13=y12+(tsl2*h2/h1)*cos(alpha)}
+Point   14  {x14= x13-(tsl3*h3/h1)*sin(alpha)}  {y14=y13+(tsl3*h3/h1)*cos(alpha)}
+Point   15
+
+$Die Lip
+Point   16  {x16=x1-S*cos(alpha)+Ld*sin(gamma)}  {y16=y1-S*sin(alpha)-Ld*cos(gamma)}
+
+$End of Slide
+Point   17  {x17=x1-S*cos(alpha)}   {y17=y1-S*sin(alpha)}
+
+
+$Center of Circular Arc defining Lower Meniscus
+#           {x25=x17-G}  {y25=y17+(tanSCA+tanDCA)*G/2.}
+#           {XYSQ = x25*x25 + y25*y25 - x17*x17 - y17*y17}
+Point   18 {x18=(x17*TR+y17*TR*tanSCA+XYSQ/G)/(TR+2.)}
+#           {y18=2*(XYSQ/(2.*G)+x18)/(tanDCA+tanSCA)}
+
+$Dynamic Contact Line
+Point   25  {x25}    {y25}
+Point   26  {x26=x25+ft1/shape1}           {y26=y25+tan45*ft1/shape1}
+Point   27  {x27=x25+(ft1+ft2)/shape2}     {y27=y25+tan45*(ft1+ft2)/shape2}
+Point   28  {x28=x25+(ft1+ft2+ft3)/shape3} {y28=y25+tan45*(ft1+ft2+ft3)/shape3}
+Point   29
+
+$"Third" Points on Arcs defining liquid interfaces
+$$Point   19  {x19=(x12+x17+x26)/3.}  {y19=y17+(tsl1*h2/h1)}
+$$Point   20  {x20=(x13+x17+x27)/3.}  {y20=y19+(tsl2*h2/h1)}
+$$Point   21  {x21=(x14+x17+x28)/3.}  {y21=y20+(tsl3*h3/h1)}
+Point   19  {x19=(x12+x26)/2.}  {y19=y17+(tsl1*.45)}
+Point   20  {x20=(x13+x27)/2.}  {y20=y19+(tsl2*.45)}
+Point   21  {x21=(x14+x28)/2.}  {y21=y20+(tsl3*.5)}
+Point   22
+
+$One Lb above DCL (mean fluid velocity 90% of web)
+Point   30  {x30=x25}                    {y30=y25+Lb}
+Point   31  {x31=x25+ft1/mv80}           {y31=y25+Lb}
+Point   32  {x32=x25+(ft1+ft2)/mv80}     {y32=y25+Lb}
+Point   33  {x33=x25+(ft1+ft2+ft3)/mv80} {y33=y25+Lb}
+Point   34
+
+$Outflow Plane/Final Film Thickness
+$$Point   35  {x35=x25}              {y35=y25+3*Lb}
+$$Point   36  {x36=x25+ft1}          {y36=y25+3*Lb}
+$$Point   37  {x37=x25+ft1+ft2}      {y37=y25+3*Lb}
+$$Point   38  {x38=x25+ft1+ft2+ft3}  {y38=y25+3*Lb}
+$$Point   39
+Point   35  {x35=x25}              {y35=y1+2*Lb}
+Point   36  {x36=x25+ft1}          {y36=y1+2*Lb}
+Point   37  {x37=x25+ft1+ft2}      {y37=y1+2*Lb}
+Point   38  {x38=x25+ft1+ft2+ft3}  {y38=y1+2*Lb}
+Point   39
+
+$Set logical 'slip' based on number of elements on slip line (Line 91).
+##{slip = ( no_elem_on_slip > 0. ) ? 1 : 0 }
+
+$Set logical 'drag' based on value of variable 'dzf' set by user.
+##{drag = ( dzf > 0. ) ? 1 : 0 }
+
+$Set logical 'close27_32' based on proximity of P27 to P32; =1 if < Hoo.
+${d27_32 = dist(x27,y27, x32,y32)}
+${close27_32 = ( d27_32 < Hoo ) ? 1 : 0 }
+
+
+$
+Line	1	STR	1	2	0	{no_elem_layer1}         1.0
+Line	2	STR	2	3	0	{no_elem_layer2}         1.0
+Line	3	STR	3	4	0	{no_elem_layer3}         1.0
+$Line	4	STR	4	5       0	{no_elem_layer4}         1.0
+
+Line	5	STR	1	6	0	{no_elem_along_slide3}   1.0
+Line	6	STR	2	7	0	{no_elem_along_slide3}   1.0
+Line	7	STR	3	8	0	{no_elem_along_slide3}   1.0
+Line	8	STR	4	9	0	{no_elem_along_slide3}   1.0
+$Line	9	STR	5      10	0	{no_elem_along_slide3}   1.0
+
+Line    10      STR     6       7       0       {no_elem_layer1}         1.0
+Line	11	STR	7	8	0	{no_elem_layer2}         1.0
+Line	12	STR	8	9	0	{no_elem_layer3}         1.0
+$Line	13	STR	9      10	0	{no_elem_layer4}         1.0
+
+Line	14	STR	6      11	0	{no_elem_along_slide2}   0.7
+Line	15	STR	7      12	0	{no_elem_along_slide2}   0.7
+Line	16	STR	8      13	0	{no_elem_along_slide2}   0.7
+Line	17	STR	9      14	0	{no_elem_along_slide2}   0.7
+$Line	18	STR    10      15	0	{no_elem_along_slide2}   0.7
+
+Line    19      STR    11      12       0       {no_elem_layer1}         1.0
+Line	20	STR    12      13	0	{no_elem_layer2}         1.0
+Line	21	STR    13      14	0	{no_elem_layer3}         1.0
+$Line	22	STR    14      15	0	{no_elem_layer4}         1.0
+
+Line	23	STR    11      17	0	{no_elem_along_slide1}   1.0
+
+##{Ifdef(drag)}
+
+  Line	24	STR	16     17	0	{no_elem_on_drag}        1.0
+  Line	25	CIRC	25     16      18       {no_elem_across_gap}     1.0
+##{Else}
+
+  Line	25	CIRC	25     17      18       {no_elem_across_gap}     1.0
+##{Endif}
+
+Line	30	STR	25     26       0       {no_elem_layer1}         1.0
+
+##{Ifdef(slip)}
+
+#   {x91 = x25}  {y91 = y25 + (y30 - y25)*(no_elem_on_slip/no_elem_lb)}
+   Point   91   {x91}  {y91}
+   Line    91      STR     25     91   0   {no_elem_on_slip}    1.0
+   Line    35      STR     91     30   0   {no_elem_lbx}        1.0
+##{Else}
+
+   Line    35      STR     25     30   0   {no_elem_lbx}        1.0
+##{Endif}
+
+Line	26	CIRM	26     12      19       {no_elem_across_bead}    1.0
+Line    36      STR     26     31       0       {no_elem_lb}             1.0
+
+
+Line	31	STR	26     27       0       {no_elem_layer2}         1.0
+Line	27	CIRM	27     13      20       {no_elem_across_bead}    1.0
+Line    37      STR     27     32       0       {no_elem_lb}             1.0
+
+Line	32	STR	27     28       0       {no_elem_layer3}         1.0
+Line	28	CIRM	28     14      21       {no_elem_across_bead}    1.0
+Line   38      STR     28     33       0       {no_elem_lb}             1.0
+
+$Line	33	STR	28     29       0       {no_elem_layer4}         1.0
+$Line	29	CIRM	29     15      22       {no_elem_across_bead}    1.0
+$Line   39      STR     29     34       0       {no_elem_lb}             1.0
+
+
+Line	40	STR	30	31	0	{no_elem_layer1}         1.0
+Line	41	STR	31	32	0	{no_elem_layer2}         1.0
+Line	42	STR	32	33	0	{no_elem_layer3}         1.0
+$Line	43	STR	33	34	0	{no_elem_layer4}         1.0
+
+Line	45	STR	30	35	0	{no_elem_along_web}      1.2
+Line	46	STR	31	36	0	{no_elem_along_web}      1.2
+Line	47	STR	32	37	0	{no_elem_along_web}      1.2
+Line	48	STR	33	38	0	{no_elem_along_web}      1.2
+$Line	49	STR	34	39	0	{no_elem_along_web}      1.2
+
+Line	50	STR	35	36	0	{no_elem_layer1}         1.0
+Line	51	STR	36	37	0	{no_elem_layer2}         1.0
+Line	52	STR	37	38	0	{no_elem_layer3}         1.0
+$Line	53	STR	38	39	0	{no_elem_layer4}         1.0
+
+
+##{Ifdef(drag)}
+
+  SIDE   111   23  24  25
+##{Else}
+
+  SIDE   111   23  25
+##{Endif}
+
+##{Ifdef(slip)}
+
+  SIDE   112   91  35
+##{Else}
+
+  SIDE   112   35
+##{Endif}
+
+
+REGION	  1     {l1}	-1   -6   -10  -5
+REGION    2     {l2}    -2   -7   -11  -6
+REGION    3     {l3}    -3   -8   -12  -7
+$REGION   4     {l4}	-4   -9   -13  -8
+REGION    5     {l1}	-10  -15  -19  -14
+REGION    6     {l2}	-11  -16  -20  -15
+REGION    7     {l3}	-12  -17  -21  -16
+$REGION   8     {l4}	-13  -18  -22  -17
+REGION    9     {l1}	-19  -26  -30  111
+REGION   10     {l2}	-20  -27  -31  -26
+REGION   11     {l3}	-21  -28  -32  -27
+$REGION  12     {l4}	-22  -29  -33  -28
+REGION   13     {l1}	-30  -36  -40  112
+REGION   14     {l2}	-31  -37  -41  -36
+REGION   15     {l3}	-32  -38  -42  -37
+$REGION  16     {l4}	-33  -39  -43  -38
+REGION   17     {l1}	-40  -46  -50  -45
+REGION   18     {l2}	-41  -47  -51  -46
+REGION   19     {l3}	-42  -48  -52  -47
+$REGION  20     {l4}	-43  -49  -53  -48
+
+SCHEME    0 M
+SCHEME    9 X
+SCHEME   10 X
+BODY 1 2 3 5 6 7 9 10 11 13 14 15 17 18 19
+
+$$ Boundary Flags (by region) $$
+$ Inlet Boundaries
+NODEBC     1     1
+NODEBC     2     2
+NODEBC     3     3
+POINBC     101   1
+POINBC     102   2
+POINBC     103   3
+POINBC     104   4
+ELEMBC     1     1  2  3
+$$ELEMBC     2     2
+$$ELEMBC     3     3
+
+$ Slide-Liquid Interface
+NODEBC     5     5   14  23
+ELEMBC     5     5   14  23
+
+$ Liquid1 - Liquid2 Interface
+NODEBC     6     6   15  26  36  46
+ELEMBC     6     6   15  26  36  46
+
+$ Liquid2 - Liquid3 Interface
+NODEBC     7     7   16  27  37  47
+ELEMBC     7     7   16  27  37  47
+
+$ Liquid3 Free Surface
+NODEBC     8     8   17  28  38  48
+ELEMBC     8     8   17  28  38  48
+
+$ Drag Zone
+NODEBC     24    24
+ELEMBC     24    24
+
+$Lower Meniscus
+NODEBC     25    25
+POINBC    116    16
+POINBC    117    17
+ELEMBC     25    25
+
+$DCL
+POINBC    125    25
+
+$ Web
+NODEBC     35    35  45
+ELEMBC     35    35  45
+
+$ Slip Region
+NODEBC     91    91
+ELEMBC     91    91
+
+$ Outlet Boundaries
+NODEBC     50    50
+NODEBC     51    51
+NODEBC     52    52
+ELEMBC     50    50  51  52
+POINBC    138    38
+
+
+NINE
+RENUM
+EXIT

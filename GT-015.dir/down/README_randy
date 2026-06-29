@@ -1,0 +1,17 @@
+Note, to actually start with more refined meshes Inoticed you have to
+get a course mesh solution first to the curved fillets, remap that to the
+fine mesh, and then continue.
+
+HOWEVER, with this high resolution you must relax 20 newt its at 0.05, and then full newton.  All this is in slot0remgeom.input.
+
+Continue with slot1geom.input etc (next 3 lines in runme)
+but first copy tmp.int to slot.exoII, since it is a new mesh now.
+
+
+OK, I also added an automatic stop if Def Grad is encounter.  At that point I remeshed and remapped blindly at each step and got down to ~7000 Pressure, (see third fail.exoII for exact value).  
+
+NOw, no matter what I did I could not reduce the pressure further.  I bumped it big, small, tried remeshing/remapping, and relaxed the hell out of it all for the same result.   Stagnated resids around 10-07 and updates around 10+3.
+
+UNTIL, I made the contact angle more wetting (viz. the DCL), to 90 degrees.
+BOOM, convergence.  So a wetting angle clearly allows for a lower and lower pressure and a meniscus receding into the nip. This result is in  third_fail_CA=1.57.exoII
+

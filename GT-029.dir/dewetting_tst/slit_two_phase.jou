@@ -1,0 +1,27 @@
+## /usr/local/bin/../cubit/cubit_LINUX.7.1_exe
+## Cubit Version 7.1
+## Cubit Build 2477
+## Revised 02/12/2003 14:06:12 MST
+## Running 03/07/2003 01:47:17 PM
+## Command Options:
+## -warning = On
+## -information = On
+brick x 0.5e-3 y 0.2e-3  z 1e-3 
+body 1 move 0 0.4e-3 0 
+body all move 0 0 -0.4e-3 
+imprint all 
+merge all 
+surface 1 size 0.02e-3 
+surface 1 scheme map 
+mesh surface 1
+nodeset 5 curve 3
+sideset 5 curve 3
+nodeset 10 curve 4
+sideset 10 curve 4
+nodeset 11 curve 2
+sideset 11 curve 2
+nodeset 6 curve 1
+sideset 6 curve 1
+block 1 surface 1 
+block all element type quad9 
+export genesis "slit_ls.exoII" 

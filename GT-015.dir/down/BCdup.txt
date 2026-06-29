@@ -1,0 +1,294 @@
+
+At node 6:
+ R_MOMENTUM1     gets   SURFTANG        from NS 1400
+			CAPILLARY       from SS 6
+
+ R_MOMENTUM2     gets   SURFTANG        from NS 1400
+			CAPILLARY       from SS 6
+
+ R_MESH1         gets   PLANE           from SS 8
+
+ R_MESH2         gets   KINEMATIC       from SS 6
+
+
+At node 16:
+ R_MOMENTUM1     gets   U               from NS 9
+
+ R_MOMENTUM2     gets   V               from NS 9
+			VELO_TANGENT    from SS 8
+
+ R_MESH1         gets   FIX             from NS 9
+			PLANE           from SS 8
+
+ R_MESH2         gets   FIX             from NS 9
+			PLANE           from SS 8
+
+
+At node 191:
+ R_MOMENTUM1     gets   U               from NS 9
+			VELO_SLIP       from SS 21
+
+ R_MOMENTUM2     gets   V               from NS 9
+			V               from NS 21
+			VELO_SLIP       from SS 21
+
+ R_MESH1         gets   FIX             from NS 9
+			FIX             from NS 21
+
+ R_MESH2         gets   FIX             from NS 9
+			FIX             from NS 21
+
+
+At node 195:
+ R_MOMENTUM1     gets   U               from NS 700
+			VELO_SLIP       from SS 21
+			CAPILLARY       from SS 23
+
+ R_MOMENTUM2     gets   V               from NS 21
+			V               from NS 700
+			VELO_SLIP       from SS 21
+			CAPILLARY       from SS 23
+
+ R_MESH1         gets   FIX             from NS 21
+			KINEMATIC       from SS 23
+
+ R_MESH2         gets   FIX             from NS 21
+			KINEMATIC       from SS 23
+
+
+At node 203:
+ R_MOMENTUM1     gets   U               from NS 1
+			U               from NS 100
+			CAPILLARY       from SS 23
+
+ R_MOMENTUM2     gets   V               from NS 1
+			V               from NS 100
+			CAPILLARY       from SS 23
+
+ R_MESH1         gets   FIX             from NS 1
+			KINEMATIC       from SS 23
+
+ R_MESH2         gets   FIX             from NS 1
+			KINEMATIC       from SS 23
+
+
+At node 222:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   V               from NS 1
+			VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 1
+			FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 1
+			FIX             from NS 3
+
+
+At node 235:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   V               from NS 1
+			VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 1
+			FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 1
+			FIX             from NS 3
+
+
+At node 236:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 237:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 238:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 239:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 240:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 241:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 242:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 271:
+ R_MOMENTUM1     gets   U               from NS 1
+			U               from NS 400
+			CAPILLARY       from SS 6
+
+ R_MOMENTUM2     gets   V               from NS 1
+			V               from NS 400
+			CAPILLARY       from SS 6
+
+ R_MESH1         gets   FIX             from NS 1
+			KINEMATIC       from SS 6
+
+ R_MESH2         gets   FIX             from NS 1
+			KINEMATIC       from SS 6
+
+
+At node 665:
+ R_MOMENTUM1     gets   VELO_SLIP       from SS 21
+
+ R_MOMENTUM2     gets   V               from NS 21
+			VELO_SLIP       from SS 21
+
+ R_MESH1         gets   FIX             from NS 21
+
+ R_MESH2         gets   FIX             from NS 21
+
+
+At node 705:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 706:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 707:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 708:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 709:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 710:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 711:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+
+At node 712:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   FIX             from NS 3
+
+ R_MESH2         gets   FIX             from NS 3
+
+

@@ -1,0 +1,220 @@
+ ---
+ FEM File Specifications
+ ---
+FEM file                         = fti_mesh_ref_mesh.exoII
+Output EXODUS II file            = out11_fti.exoII
+GUESS file                       = contin.exoII
+SOLN file                        = soln.dat
+Write intermediate results       = yes
+ ---
+General Specifications
+ ---
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0 
+Initial Guess                    = zero
+$Initial Guess                    = read_exoII
+Pad Sparse Matrix                = yes
+ --- 
+Time Integration Specifications
+ ---
+Time integration                 = steady
+$Time integration                 = transient
+delta_t                          = 1.e-06
+Maximum number of time steps     = 400
+Maximum time                     = 1.0
+Maximum time step                = 1.e-05
+Minimum time step                = 1.e-09
+Time step parameter		 = 0.
+Time step error                  = 100. 1 1 0 0 0 0 
+Printing Frequency		 = 1
+Initial Time                     = 0.3406e-03
+ ---
+Augmenting Conditions Specifications
+Number of augmenting conditions  = -1
+AC = BC 4 3
+AC = BC 5 3
+AC = BC 6 3
+AC = BC 7 3
+END OF AC
+ ---
+Solver Specifications
+ ---
+Solution Algorithm               = umf
+UMF XDIM                         = 7000000
+UMF IDIM                         = 7000000
+$Preconditioner                   = ilu
+$Size of Krylov subspace          = 64
+$Orthogonalization                = classical
+$Maximum Linear Solve Iterations  = 1000
+Number of Newton Iterations      = 19
+Newton correction factor         = 1
+Normalized Residual Tolerance    = 5.0e-07
+Residual Ratio Tolerance         = 1.0e-02
+
+Pressure Stabilization           = yes
+Pressure Stabilization Scaling   = 1.0
+
+ ---
+Boundary Condition Specifications
+ ---
+
+
+-------------------------------------------------------------
+             Related SS bc's on position
+-------------------------------------------------------------
+
+Number of BC			 = -1
+
+   BC = FORCE_RS        SS 1 1960 0. 0.
+   BC = SOLID_FLUID_RS  SS 16 2 1
+$  BC = SOLID_FLUID_RS  SS 21 2 1
+$  BC = SOLID_FLUID_RS  SS 22 2 1
+$  BC = SOLID_FLUID_RS  SS 23 2 1 
+$  BC = NO_SLIP_RS      SS 21 2 1
+$  BC = NO_SLIP_RS      SS 22 2 1
+$  BC = VELO_SLIP       SS 21 0.1 0. 1. 0.
+$  BC = VELO_SLIP       SS 22 0.1 0. -1. 0.
+$  BC = NO_SLIP      SS 23 2 1
+
+  BC = NO_SLIP_RS   SS 23 2 1
+
+  BC = VELO_NORMAL  SS 6 0.
+ 
+  BC = PLANEY SS 14 0 1 0 0.0
+  BC = PLANEY SS 15 0 1 0 0.0
+
+  BC = VELO_SLIP SS 6 0.5 0. 0. 0.
+$$  BC = VELO_TANGENT SS 6 0  0. 0. 0.
+
+  BC = VELO_NORMAL       SS 11  0.
+  BC = VELO_NORMAL       SS 12  0.
+$$  BC = VELO_TANGENT_SOLID SS 23 2 1
+
+$  BC = PLANE        SS 6 1. 0. 0. 0.
+  BC = GD_LINEAR    SS 6 R_MESH_NORMAL 0 MESH_POSITION1 0 0. -1.
+  BC = GD_TABLE     SS 6 R_MESH_NORMAL 0 MESH_POSITION2 0 1.0 LINEAR
+$    Y        X
+$   0.200    0.000
+$   0.254    0.000
+$   0.4318   0.000
+$   0.43309  0.00017
+$   0.43430  0.00067
+$   0.43534  0.00146
+$   0.63534  0.20146
+$   0.63534  0.0
+  0.15    0.0
+$  0.2285  0.0400
+$  0.2286  0.0030
+$  0.2288  0.0019
+$  0.2295  0.0009
+$  0.2305  0.0002
+  0.2316  0.0
+  0.4560  0.0
+  0.4568  0.0001
+  0.4575  0.0004
+  0.4581  0.0009
+  0.4699  0.0100
+  0.4704  0.0106
+  0.4707  0.0113
+  0.4708  0.0121
+  0.4709  0.0400
+END TABLE
+$  BC = KIN_DISPLACEMENT SS 21 2
+$  BC = KIN_DISPLACEMENT SS 22 2
+$  BC = KIN_DISPLACEMENT SS 23 2
+  BC = KIN_DISPLACEMENT SS 16 2
+  BC = KIN_DISPLACEMENT SS 3 2
+  BC = KIN_DISPLACEMENT SS 9 2
+
+$ BC = CAPILLARY    SS 4 1285. 0. 0.
+  BC = CAP_REPULSE  SS 4 1285. 0. 0.001 0. 1. 0.  {-.245}
+  BC = KINEMATIC    SS 4 0.
+  BC = CAPILLARY    SS 7 1285. 0. 0.
+  BC = KINEMATIC    SS 7 0.
+
+$  BC = CA            NS 2 {3.14159 - 2.1} 0.0 0.0 0.0
+$  BC = CA            NS 4 {3.14159 - 2.1} 0.0 0.0 0.0
+$  BC = CA            NS 2 {3.14159 - 1.9} 1.0 0.0 0.0
+$  BC = CA            NS 4 {3.14159 - 1.9} 1.0 0.0 0.0
+  BC = SURFTANG NS 2 -0.6428 0.766 0 1285.
+  BC = SURFTANG NS 4 -0.6428 -0.766 0 1285.
+
+$  BC = CA_OR_FIX    NS 1  {3.14159 - 2.1} 0.0 0.0 0.0 4.7283E-03 .43860831 0.
+$  BC = CA_OR_FIX    NS 3  {3.14159 - 2.1} -1.0 0.0 0.0 0.0 0.2532 0.0
+$  BC = CA    NS 1  {3.14159 - 2.1} 0.0 0.0 0.0
+$  BC = CA    NS 3  {3.14159 - 2.1} 0.0 0.0 0.0
+  BC = SURFTANG NS 1 0.6428 -0.766 0 1285.
+  BC = SURFTANG NS 3 0.6428 0.766 0 1285.
+$BC = FIX NS 1 MESH_DISPLACEMENT1 0
+$BC = FIX NS 1 MESH_DISPLACEMENT2 0
+$BC = FIX NS 3 MESH_DISPLACEMENT1 0
+$BC = FIX NS 3 MESH_DISPLACEMENT2 0
+$BC = FIX NS 2 MESH_DISPLACEMENT2 0
+$BC = FIX NS 4 MESH_DISPLACEMENT2 0
+$BC = U NS 1 0
+$BC = V NS 1 0
+$BC = U NS 3 0
+$BC = V NS 3 0
+$BC = U NS 2 0
+$BC = V NS 2 0
+$BC = U NS 4 0
+$BC = V NS 4 0
+$  BC = DY_RS        NS 2 0.0
+$  BC = DY_RS        NS 4 0.0
+$  BC = U            NS 5 0.0
+$  BC = V            NS 5 0.0
+  BC = DY_RS        NS 6 0.
+  BC = DY_RS        NS 7 0.
+$  BC = PLANE        SS 2 0 1 0 -0.1905
+$  BC = PLANE        SS 10 0 1 0 -0.5818
+$  BC = DY           NS 6 0.
+  BC = DY           NS 7 0.
+  BC = KIN_DISPLACEMENT SS 1 2
+
+  END OF BC
+
+----
+Problem Description
+---
+
+Number of Materials = 2
+
+MAT = cu    1
+
+  Coordinate System       = CYLINDRICAL
+  Element Mapping         = isoparametric
+  Mesh Motion             = ARBITRARY
+  Number of bulk species  = 0
+	Number of EQ	  = 5
+	EQ = mesh1      Q1      D1     Q1   1.   0.   1.   1.   0.   0.
+	EQ = mesh2      Q1      D2     Q1   1.   0.   1.   1.   0.   0.
+        EQ = momentum1  Q1      U1     Q1   1.   0.   1.   1.   0.   0.
+        EQ = momentum2  Q1      U2     Q1   1.   0.   1.   1.   0.   0.
+        EQ = continuity Q1      P      Q1   1.   0.
+        
+
+MAT = alumina_ceramic_TALE   2
+
+  Coordinate System       = CYLINDRICAL
+  Element Mapping         = isoparametric
+  Mesh Motion             = TOTAL_ALE
+  Number of bulk species  = 0
+        Number of EQ      = 4
+        EQ = mesh1      Q1      D1     Q1   1.   0.   1.   1.   0.   0.
+        EQ = mesh2      Q1      D2     Q1   1.   0.   1.   1.   0.    0.
+        EQ = mom_solid1 Q1      D1_RS  Q1   1.   0.   1.   1.   0.   0.
+        EQ = mom_solid2 Q1      D2_RS  Q1   1.   0.   1.   1.   0.    0.
+
+Post Processing Specifications
+ 
+Stream Function = no
+Streamwise normal stress = no
+Pressure contours = yes
+Second Invarient of Strain = no
+Mesh Dilatation = yes
+Navier Stokes Residuals = no
+Moving Mesh Residuals = no
+Mass Diffusion Vectors = no
+Mass Fluxlines = no
+Energy Conduction Vectors = no

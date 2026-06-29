@@ -1,0 +1,92 @@
+NOTE:
+You must get your fixed grid soultion with UMFF or the LU solver,
+and then you can switch over to UMF.  UMF cannot find a pivot
+for this problem on startup except with Full Factorization (UMFF).
+* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
+
+First attain a fixed grid solution with
+
+BC = VELO_NORMAL SS 23 0.
+BC = VELO_NORMAL SS 6 0.
+
+cards in lieu of
+
+BC = KINEMATIC   SS      23    0.
+BC = CAPILLARY   SS      23    {surface_tension}  {vacuum}  0.
+BC = CA          NS     700    1.000    0.0   -1.0    0.0
+BC = CA          NS     100    0.600    0.0    1.0    0.0
+BC = KINEMATIC   SS       6    0.
+BC = CAPILLARY   SS       6    {surface_tension}   0.0  0.
+BC = SURFTANG    NS    1400   -1. 0. 0. {surface_tension}
+
+cards.
+
+
+Also set {surface_tension = 0.04} in "geometry" file.
+
+i.e.,
+
+BC = CAPILLARY   SS      6       {surface_tension}   0.0  0.
+BC = SURFTANG    NS    1400      -1.0     0.0    0.0  {surface_tension} 
+
+cards.
+
+
+  goma -a -i slot_input -r 1.0
+
+then save the solution
+  cp soln.dat contin.dat
+
+
+Then release the downstream free surface by replacing
+BC = VELO_NORMAL SS 6 0.
+
+with
+
+BC = KINEMATIC   SS      6       0.
+BC = CAPILLARY   SS      6       {surface_tension}   0.0  0.
+BC = SURFTANG_SCALAR    NS    1400 {surface_tension}
+
+and change "Initial Guess" card to  "read"
+
+
+Run goma:
+
+goma -a -i slot_input
+cp soln.dat contin.dat
+
+
+Now release the upstream meniscus.  Notice the {vacuum = -400}
+to stabilize the meniscus. Here you need to relax a bit:
+
+  $$BC = VELO_NORMAL SS 23 0.
+  BC = KINEMATIC   SS      23       0.
+  BC = CAPILLARY   SS      23       {surface_tension}  {vacuum}  0.
+  BC = CA          NS     700       1.000    0.0   -1.0    0.0
+  BC = CA          NS     100       0.600    0.0    1.0    0.0
+
+
+goma -a -i slot_input -r 0.1 -n 10
+cp soln.dat contin.dat
+goma -a -i slot_input -r 0.2 -n 7
+cp soln.dat contin.dat
+goma -a -i slot_input
+
+
+
+
+Notice the quadratic convergence on the last continuation step.  Also
+noteworthy is that we read off the pressure on the upstream meniscus
+from the fixed grid case to be -1300 and added that as a backpressue
+on sset 23
+
+Also notice that you cannot take huge steps with the angle of attack
+alpha.   
+
+A little relaxation goes a long way.  When making geometrical changes
+keep them small or use relaxation, i.e., the good ol' -r switch.
+
+Use and enjoy your new slot coater
+
+prs (6/25/97)
+dal (7/27/99)

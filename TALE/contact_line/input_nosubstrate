@@ -1,0 +1,137 @@
+{include(Defs)}
+ ---
+ FEM Problem Specifications
+ ---
+FEM file                         = slot_nosubstrate.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results	 = no
+ ---
+General Specifications
+ ---
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0
+$Initial Guess                    = read_exoII_file out.exoII.base.nosubstrate.45
+Initial Guess                    = read
+Pad Sparse Matrix                = no
+Anneal Mesh on Output = yes
+ --- 
+Time Integration Specifications
+ ---
+
+Time integration                 = steady
+$$Time integration                 = transient
+delta_t                          = -5.e-03
+Maximum number of time steps     = 200
+Maximum time                     = 405.0e+0
+Minimum time step                = 1.0e-9
+Time step parameter		 = 0.
+Time step error                  = 0.001 0 1 0 1 0 0
+Printing Frequency		 = 2
+-------
+Continuation Specifications
+--------
+Continuation = none
+Continuation Type = BC
+Boundary condition ID = 19
+Boundary condition data float tag = 0
+Material id = 2
+Material property tag = 2300
+Material property tag subindex = 0
+Initial parameter value = {contact_angle}
+Final parameter value = {contact_angle*3}
+delta_s = {contact_angle/10}
+Maximum number of path steps = 30 
+$Maximum path value = {}
+Minimum path step = {contact_angle/3}
+Maximum path step = {10.*contact_angle}
+$$Path step parameter = 0.1 1 1 1 1 1 1
+Continuation Printing Frequency = 1
+-----
+Augmenting Conditions Specifications
+--------
+Number of augmenting conditions = -1
+##AC = VC 2 1 18 1 0 7.043e-07
+END OF AC
+ ---
+Solver Specifications
+ ---
+Solution Algorithm               = lu
+UMF IDIM                        = 1000000
+UMF XDIM                         = 1000000
+Number of Newton Iterations      = 7     
+Newton correction factor         = 1.0    
+Normalized Residual Tolerance    = 1.0e-9
+Residual Ratio Tolerance         = 1.0e-2
+ ---
+Boundary Condition Specifications
+ ---
+Number of BC			 =  -1             
+BC				 = PLANE SS  1   0.   1.   0    -0.0005  
+BC				 = PLANE SS  4   0.   1.   0.    0.00  
+BC				 = PLANE SS 41   1.   0.   0.    0.000125  
+BC				 = VELO_TANGENT SS 41  0 0. 0. 0.
+BC =    U        NS      1       0.0 
+BC =    V        NS      1       0.0  
+BC =    U        NS    200       0.0 
+BC =    V        NS    200       0.0  
+BC =    DX        NS    200       0.0 
+BC =    DY        NS    200       0.0  
+
+BC = VELO_TANGENT SS 4 0 {webspeed} 0. 0. 
+$$BC = VELO_SLIP SS 4 1.1 {webspeed} 0. 0. 237 60000.
+BC = VELO_NORMAL SS 4 0.
+
+$$BC = VELO_NORMAL  SS      2       0.
+BC = KINEMATIC   SS      2       0.
+BC = CAPILLARY   SS      2       {surface_tension}  {backpressure}  .0  0.
+BC = CA          NS    100       {contact_angle}    0.0   -1.0    0.0
+BC = U NS 100 0.
+BC = V NS 100 0.
+
+END OF BC
+
+----
+Problem Description
+---
+
+Number of Materials  =  1
+ 
+MAT = fluid    2
+
+	Coordinate System = CARTESIAN
+ 
+	Element Mapping                  = isoparametric
+
+	Mesh Motion = ARBITRARY
+ 
+	Number of bulk species = 0
+
+	Number of EQ			 = 5
+	EQ = momentum1  Q2	U1	Q2  1000. 1000.  1.   1.0     0.0   0.
+	EQ = momentum2  Q2	U2	Q2  1000. 1000.  1.   1.0 -1000.0   0.
+	EQ = continuity	P1	P 	P1	1.                           0.
+	EQ = mesh1	Q2	D1	Q2   0.     0.        0.   1.       0. 0.  
+	EQ = mesh2	Q2	D2	Q2   0.    0.        0.   1.       0. 0.  
+                                       div  ms  adv   bnd  dif     src   porous
+
+Post Processing Specifications
+ 
+Stream Function =  yes
+Streamwise normal stress = yes
+Pressure contours = yes
+Second Invarient of Strain = yes
+Mesh Dilatation = yes
+Navier Stokes Residuals = yes
+Moving Mesh Residuals = yes  
+Mesh Stress Tensor = yes
+Real Solid Stress Tensor = yes
+
+Post Processing Data = -1
+DATA = VELOCITY1 4 2 0 free_surface_nosubstrate.out
+DATA = VELOCITY1 41 2 0 free_surface_nosubstrate.out
+END OF DATA
+
+

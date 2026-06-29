@@ -1,0 +1,30 @@
+
+I screwed up and blew away the real readme file.
+
+The conclusion here is that it is hard to generate wiggles
+on the upstream web for all but the nastiest cases.  I got
+some for high speeds and high backpressure (see sp553.highbp) because
+I was trying to specifiy a contact angle on a high ca problem.  
+out.exoII.lame07.313.CA.5.nosl.nost shows tha tfree surface
+wiggles result from CA conditions without st, i.e., on high
+CA things.   We are not resolving the inner layer and so wiggles
+result.
+
+Compare and contrast.   All mechanishms seem to work and so I will
+conclude that we are OK.  Even got the rolling motion to work.
+
+se out.exoII.lame07.313.noCA.nosl.nost
+
+
+We also did two CA sweeps, one at a CA of 2.04 (seen in CAsweep.highCA)
+and one at 0.204 (seen in CAsweep.lowCA).
+
+See that at high CA, wiggles in the free surface with that inner-layer thing
+again.
+
+At low CA, smooth. Wiggles in the substrate though upon a wetting
+angle. Seems to be an artifact of a distorted grid.
+
+So upstream wiggles seem to be an artifact of distorted grids.
+
+

@@ -1,0 +1,7 @@
+$$$ BlotII2 out.exoII x11 ""
+DETOUR
+DETOUR
+PLOT
+CONTOUR DMX
+PLOT
+$$$ Nodal= DMX                              FMIN= -7.27960E-04 FMAX=  2.17151E-04

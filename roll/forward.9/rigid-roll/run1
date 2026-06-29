@@ -1,0 +1,13 @@
+#!/bin/csh
+goma -a -i roll_input -r 0.007 -n 40
+cp soln.dat contin.dat
+cp soln.dat contin.dat.1
+cp out.exoII out.exoII.1
+goma -a -i roll_input -r 0.02 -n 20
+cp soln.dat contin.dat
+cp soln.dat contin.dat.2
+cp out.exoII out.exoII.2
+goma -a -i roll_input -r 0.1 -n 20
+cp soln.dat contin.dat
+goma -a -i roll_input
+cp soln.dat contin.dat

@@ -1,0 +1,224 @@
+#!/bin/sh
+#
+# Define Debug status for this Script: '+x' -- off; '-x' -- on
+  set +x
+#
+#=================================================================
+# Define Problem Specific Information
+#=================================================================
+# #1
+#Problem Title == 3D Slot Coater Edge Bead - Parallel
+#====================================================
+
+# #2
+#Input File Name
+  prob_input_name="input"
+
+# Set standard error filenames (collectively contain goma screen dump)
+# #3
+# Define a file extension for this problem (contain w/in single quotes)
+  fext='3ds'
+
+# #4
+# File SERR contains iterations for the baseline/blessed solution
+  serrb="base1.serr"
+
+# File CURERR contains iterations for the current goma solution
+  curerr="serr.$fext"
+
+# File CUROUT contains standard output from current goma solution
+  curout="sout.$fext"
+
+# #5
+# File BASE_EXO is the exoII database for the baseline/blessed solution
+  base_exo="out.exoII.save"
+
+# #6
+# File EXO_OUT is the output file from the exodiff command
+  exo_out="ExoII_diff.txt"
+
+# #7
+#Output File Name
+# File CUR_EXO is the exoII database for the current goma solution
+  cur_exo="out.exoII"
+
+
+# Goma Command Line to run this problem:
+  CMD_LINE="-a -i $prob_input_name  -se $curerr  -so $curout"
+
+
+# #8
+# Number of Processors
+  NP=4
+
+# #9
+# Machine List
+  mach_list="machinelist"
+
+  P_CMD_LINE="-machinefile $mach_list -np $NP"
+
+
+# #10
+#Mesh File Source
+  src_mesh="contin.exoII"
+
+# #11
+#Input File for BRK utility
+  brk_in="brk_udp.in"
+
+# Extract from cur_exo
+#Basename of Output ExoII File
+  ncxf=`echo $cur_exo | wc -c` ; ncxfmx=`expr $ncxf - 7`
+  base_exoII=`echo $cur_exo | cut -c1-$ncxfmx`
+
+
+#=================================================================
+# End of Problem Specific Information
+#=================================================================
+
+#=================================================================
+#Begin Template Section; Process Goma Job and Results Evaluation
+#=================================================================
+
+#Define Scratch Files used by Script
+TEMP_FILE1='/tmp/temp1.$$'
+TEMP_FILE2='/tmp/temp2.$$'
+TEMP_FILE3='/tmp/temp3.$$'
+TEMP_FILE4='/tmp/temp4.$$'
+TEMP_FILE5='/tmp/temp5.$$'
+
+#Define local commands
+  RM="/bin/rm"
+  EXODIF="/home/hkmoffa/exodus_utils/exodiff"
+  MV="/bin/mv"
+  BRK='/usr/local/bin/brk'
+  MPIRUN='/usr/local/mpich-1.2.0/solaris/ch_p4/bin/mpirun.ch_p4'
+  FIX='/usr/local/bin/fix'
+
+
+# Define Goma Errors & Warnings to be used as search strings in error file
+  SEGF='Segmentation'
+  DEFG='Deformation'
+  BUS='Bus'
+  NAN='NaN'
+
+  list_of_errs="$SEGF $DEFG $BUS $NAN"
+
+#Define Goma Output Messages to be used as search strings in output file
+  DUN='done'
+
+  list_of_outs="$DUN"
+
+
+# Go to Problem Directory (Environmant Variable)
+ cd $PROBLEM_DIR
+
+echo " "     
+echo "Current Directory:" `pwd`  " Running problem $prob_input_name."
+echo " "     
+
+#Run brk
+  $BRK -n $NP $brk_in $src_mesh
+
+#Run 3D Edge Slot Parallel
+ $MPIRUN $P_CMD_LINE $GOMA_VERSION $CMD_LINE
+
+#Run fix
+ $FIX -n $NP $base_exoII
+
+ $RM *1of$NP*
+ $RM *2of$NP*
+ $RM *3of$NP*
+ $RM *4of$NP*
+
+#Check for Error Messages
+for err_str in $list_of_errs
+  do         
+    err_msg=$err_str
+    if [ $err_str = $SEGF ]
+      then   
+        err_msg="$SEGF Fault"
+      elif [ $err_str = $DEFG ]
+      then   
+        err_msg="$DEFG Gradient"
+      elif [ $err_str = $BUS ]
+      then   
+        err_msg="$BUS Error"
+    fi       
+    grep "$err_msg" $curerr
+    if [ $? -eq 0 ]
+    then     
+      echo " String "$err_msg" found; check problem results."
+    fi
+  done
+
+#Check for Output Messages
+for out_str in $list_of_outs
+  do
+    out_msg=$out_str
+    grep $out_msg $curout
+    if [ $? != 0 ]
+    then
+      echo " String "$out_msg" not found; job did not finish normally."
+    fi
+    echo "*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+*+ "
+  done
+
+#Check Goma Residuals & Compare to Baseline Case
+#Base Initial Residuals in TEMP_FILE2; Updates in TEMP_FILE4
+  grep ':[0-9][0-9]:' $serrb | grep '\[0\]' | head -1 > TEMP_FILE1
+  cut -d ' ' -f3-5 TEMP_FILE1 > TEMP_FILE2
+  cut -d ' ' -f6-8 TEMP_FILE1 > TEMP_FILE4
+
+#Current Initial Residuals in TEMP_FILE3; Updates in TEMP_FILE5
+  grep ':[0-9][0-9]:' $curerr | grep '\[0\]' | head -1 > TEMP_FILE1
+  cut -d ' ' -f3-5 TEMP_FILE1 > TEMP_FILE3
+  cut -d ' ' -f6-8 TEMP_FILE1 > TEMP_FILE5
+
+#Check Initial Residuals
+# 'diff -w' = ignore white space
+  diff -w  TEMP_FILE2 TEMP_FILE3 > TEMP_FILE1
+#  diffstat="$?";  echo $diffstat
+
+  if [ $? != 0 ]
+  then
+        echo "Base Initial Residuals:     " `cat TEMP_FILE2`
+        echo "Current Version Residuals:  " `cat TEMP_FILE3`
+  else
+        echo "Initial Residuals Identical"
+  fi
+
+#Check Initial Updates
+  diff -w  TEMP_FILE4 TEMP_FILE5 > TEMP_FILE1
+
+  if [ $? != 0 ]
+  then
+        echo "Base Initial Updates:     " `cat TEMP_FILE4`
+        echo "Current Version Updates:  " `cat TEMP_FILE5`
+  else
+        echo "Initial Updates Identical"
+  fi
+
+#Check ExodusII Database
+  $EXODIF $base_exo $cur_exo > $exo_out
+
+  num_fail=`grep "failed comparison test" $exo_out | wc -l`
+
+  if [ $num_fail -gt 0 ]
+  then
+     echo "ExodusII Files Different ($num_fail variables failed test); Check ExoII_diff.txt."
+
+  elif [ $num_fail -eq 0 ]
+  then
+     echo "ExodusII Files Identical"
+
+  else
+     echo "Check Script for Problem $PROBLEM_DIR"
+  fi
+
+# Clean Up Scratch Files
+  $RM TEMP_FILE*
+
+#=========================
+# End Template Section ***
+#=================================================================

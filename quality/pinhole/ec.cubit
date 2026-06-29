@@ -1,0 +1,85 @@
+title 'Geometry for CopperSulfidation on Momentary Relay Electrical Contact' 
+
+nodeset associativity on
+merge tolerance 1e-6
+
+create vertex   0.0000E+00     0.0000E+00             # vertex 1
+create vertex   0.0000E+00     5.5000E+00             # vertex 2
+create vertex   1.2500E+00     5.5000E+00             # vertex 3
+create vertex   1.2500E+00     0.0000E+00             # vertex 4
+create vertex   2.2500E+00     0.0000E+00             # vertex 5
+create vertex   2.2500E+00     4.5000E+00             # vertex 6
+create vertex   3.5000E+00     0.0000E+00             # vertex 7
+create vertex   3.5000E+00     4.0000E+00             # vertex 8
+create vertex   1.5000E+00     6.7000E+00             # vertex 9
+create vertex   1.2500E+00     6.7500E+00             # vertex 10
+
+create curve 1 2                                      # curve 1
+create curve 2 3                                      # curve 2
+create curve 3 4                                      # curve 3
+create curve 4 1                                      # curve 4
+create curve 4 5                                      # curve 5
+create curve 5 6                                      # curve 6
+create curve 3 6                                      # curve 7
+create curve 10 3                                     # curve 8
+create curve 8 10 9  circular                         # curve 9
+create curve 6 8                                      # curve 10
+create curve 8 7                                      # curve 11
+create curve 5 7                                      # curve 12
+
+create surface curve 4  3  2  1                       # surface 1   
+create surface curve 5  6  7  3                       # surface 2   
+create surface curve 12 11 10 6                       # surface 3 
+create surface curve 7  10 9  8                       # surface 4   
+ 
+merge all 
+
+sideset 1 curve 1
+sideset 2 curve 8
+sideset 3 curve 7 6
+sideset 4 curve 9 11   
+sideset 5 curve 12
+
+nodeset 1 curve 1
+nodeset 2 curve 8
+nodeset 3 curve 7 6
+nodeset 4 curve 9 11 
+nodeset 5 curve 12
+
+nodeset 100 vertex 10
+nodeset 200 vertex 7
+nodeset 300 vertex 5
+
+block 1 surface 1 2 
+block 1 element type quad9
+
+block 2 surface 3 4
+block 2 element type quad9
+
+surface 1 scheme map
+surface 1 size 0.2
+curve 1 int fact 0.5
+curve 1 scheme bias factor 0.95 start vertex 1
+curve 2 scheme bias factor 0.85 start vertex 2
+curve 3 int fact 0.5
+curve 3 scheme bias factor 0.95 start vertex 4
+curve 4 scheme bias factor 0.85 start vertex 1
+
+surface 2 scheme map
+surface 2 size 0.2
+curve 6 scheme bias factor 0.95 start vertex 5
+
+surface 3 scheme map
+surface 3 size 0.1
+curve 10 scheme bias factor 0.95 start vertex 6
+curve 11 scheme bias factor 0.95 start vertex 7
+curve 12 scheme bias factor 0.95 start vertex 5
+
+surface 4 scheme pave
+surface 4 size 0.1
+
+mesh surface all 
+
+transform mesh output scale 1e-4
+export genesis "ec.exoII"
+

@@ -1,0 +1,194 @@
+ {include("weir.defs")}
+
+FEM File Specifications
+-- ---- --------------
+FEM file                         = contin.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+#Write intermediate results       = yes
+Write intermediate results       = no
+Anneal Mesh on Output            = no
+
+General Specifications
+------- --------------
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0 
+#Initial Guess                    = zero
+Initial Guess                    = read_exoII
+#Initialize                       = PRESSURE 0 0.0
+
+Time Integration Specifications
+---- ----------- --------------
+
+Time integration                 = transient
+#delta_t                          = -0.01
+#delta_t                          = -0.025
+delta_t                          = 0.0001
+Maximum number of time steps     = 100000
+Maximum time                     = 250
+Minimum time step                = 1.e-7
+Maximum time step                = 0.05
+Time step parameter              = 0.0
+Time step error                  = -0.1e-1 0 1 1 0 0 0 0
+Printing Frequency               = 1
+Initial Time                     = 104.8
+Minimum Resolved Time Step       = 1.e-6
+
+
+Fill Subcycle                    = 1
+Fill Weight Function             = Explicit
+Courant Number Limit 	         = 0.1
+
+
+Level Set Interface Tracking     = on
+Level Set Length Scale           = 0.35
+Level Set Initialization Method  = Nodeset NS 1 EB 2
+#Level Set Initialization Method  = Exodus
+Level Set Renormalization Method = Huygens_Constrained
+Force Initial Level Set Renormalization = yes
+Level Set Renormalization Tolerance = 0.25
+Level Set Renormalization Frequency = 500
+Level Set Subgrid Integration Depth = 3
+
+Solver Specifications
+------ --------------
+Solution Algorithm               = umf
+Preconditioner                  = dom_decomp
+Matrix Scaling                   = row_sum
+Matrix subdomain solver          = ilut
+Matrix reorder                   = rcm
+Matrix ILUT fill factor          = 1.0
+Matrix drop tolerance            = 1.e-8
+Matrix residual norm type        = r0
+#Matrix output type               = 10
+Matrix factorization overlap     = none
+Matrix polynomial order          = 3
+Size of Krylov subspace          = 2000
+Orthogonalization                = modified
+Maximum Linear Solve Iterations  = 2000
+Number of Newton Iterations      = 10
+Newton correction factor         = 1
+Normalized Residual Tolerance    = 0.5e-4
+Residual Ratio Tolerance         = 0.5e-4
+Pressure Stabilization           = no
+Pressure Stabilization Scaling   = 0.01
+Boundary Condition Specifications
+
+Boundary Condition Specifications
+-------- --------- --------------
+Number of BC			 = -1
+
+BC = VELO_NORMAL SS 10 0.
+
+BC = VELO_SLIP_LS SS 30 {2.0*0.7} 1.0e-4 0.0 0.0 0.0 1.e-6
+BC = WETTING_SPEED_LINEAR SS 30 45.0 0.1 0.0 0.0005 0. 0. 0. 
+
+
+BC = FLOW_HYDROSTATIC SS 111 0.0 {-rho2*980.} 0.0 {-84.6*980.*rho2}
+
+BC = VELO_NORMAL SS 30 0.0
+
+BC = U NS 35 0.
+
+BC = V NS 35 {Us}
+
+
+BC = U NS 65 0.0
+
+
+BC = U NS 801 0.
+
+#BC = LS_ADC SS 30 20.0 0.35 30.0
+
+
+
+
+BC = LS_CAPILLARY LS 0
+
+END OF BC
+
+
+Rotation Specifications =
+END OF ROT
+
+
+Problem Description
+------- -----------
+Number of Materials		= 2
+MAT = newt 1
+	Coordinate System	= CARTESIAN
+	Element Mapping		= isoparametric
+	Mesh Motion		= ARBITRARY
+	Number of bulk species	= 0
+	Number of EQ		= 4
+
+
+	EQ = momentum1   Q2 U1 Q2   1 1 1 1 1 0 
+	EQ = momentum2   Q2 U2 Q2   1 1 1 1 1 0 
+	EQ = continuity  Q1_XV P  Q1_XV   1         0 
+        EQ = level_set   Q2 F  Q2   1 1     1
+	EQ = mesh1       Q1 D1 Q1   0 0 0 1 0 0 
+	EQ = mesh2       Q1 D2 Q1   0 0 0 1 0 0 
+        EQ = energy      Q2 T  Q2     0. 1 1 1 0.
+				  - - - - - - -
+                                  d m a b d s p
+				  i a d n i r o
+				  v s v d f c r
+				    s     f   o
+			                      u
+					      s
+
+
+MAT = newt 2
+	Coordinate System	= CARTESIAN
+	Element Mapping		= isoparametric
+	Mesh Motion		= ARBITRARY
+	Number of bulk species	= 0
+	Number of EQ		= 4
+
+
+	EQ = momentum1   Q2 U1 Q2   1 1 1 1 1 0 
+	EQ = momentum2   Q2 U2 Q2   1 1 1 1 1 0 
+	EQ = continuity  Q1_XV P  Q1_XV   1         0 
+        EQ = level_set   Q2 F  Q2   1 1     1
+	EQ = mesh1       Q1 D1 Q1   0 0 0 1 0 0 
+	EQ = mesh2       Q1 D2 Q1   0 0 0 1 0 0 
+        EQ = energy      Q2 T  Q2     0. 1 1 1 0.
+				  - - - - - - -
+                                  d m a b d s p
+				  i a d n i r o
+				  v s v d f c r
+				    s     f   o
+			                      u
+					      s
+
+
+Post Processing Specifications
+---- ---------- -------------- 
+Stream Function			= no
+Streamwise normal stress	= no
+Density                         = yes
+Pressure contours		= yes
+Second Invarient of Strain	= no
+Mesh Dilatation			= no
+Navier Stokes Residuals		= no
+Moving Mesh Residuals		= no
+Mass Diffusion Vectors		= no
+Mass Fluxlines			= no
+Energy Conduction Vectors	= no
+Energy Fluxlines		= no
+Time Derivatives		= no
+Mesh Stress Tensor		= no
+Fill contours                   = yes
+
+Post Processing Fluxes =
+	#FLUX = VOLUME_FLUX 80 1 0 volume.dat
+END OF FLUX
+
+Post Processing Volumetric Integration =
+	#VOLUME_INT = NEGATIVE_FILL 80 0 volume.dat
+END OF FLUX
+
+

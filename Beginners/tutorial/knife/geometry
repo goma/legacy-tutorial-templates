@@ -1,0 +1,100 @@
+$ Thermo-Physical Properties  (all units mks)
+$
+$ Base viscosity 			{visc = 0.01}
+$ density 				{densi = 1.e3}
+$ surface tension			{st   = 0.03}
+$ gravity 				{grav  = 9.8}
+$
+$
+$ GEOMETRY AND OPERATING CONDITIONS (MKS) 
+$ gap (leading edge to substrate)        {Gap = 0.0005}
+$ blade thickness                        {d = 0.002}
+$ final thickness guess for geometry     {Gap}
+$ bevel angle of blade tip		 {alpha = PI/3.2} {alpha_new = PI/4.2}
+$ angle of blade face with gravity 	 {beta = PI/10} {beta_new = PI/10}
+$ length of outflow plane                {S = 0.015}
+$ height of open boundary                {H = 0.006}
+$ distance from tip to inflow bndry	 {I = 0.005}
+$ substrate thickness (for penetration)  {h = 0.0004}
+$ webspeed				 {websp = 0.1}
+
+$
+$  MESH PARAMETERS
+$
+${no_elem_along_outflow = 7}
+${no_elem_under_blade = 7}
+${no_elem_across_layer = 4}
+${no_elem_across_inflow = 9}
+${no_elem_across_inflow_back_side = 6}
+${no_elem_across_pond = 6}
+${no_elem_across_substrate = 3}
+${no_elem_along_blade = 5}
+Point	10	{x10=-I}	{y10=-h}
+Point	11	{x11=-0}	{y11=-h}
+Point	12	{x12=d*cos(PI/2.-alpha-beta)}	{y12=-h}
+Point	13	{x13=S}	{y13=-h}
+Point	20	{x20=-I}	{y20=0}
+Point	21	{x21=-0}	{y21=0}
+Point	22	{x22=d*cos(PI/2.-alpha-beta)}	{y22=0}
+Point	23	{x23=S}	{y23=0}
+Point	30	{x30=-I}	{y30=Gap}
+Point	31	{x31=0}	{y31=Gap}
+Point	32	{x32=d*cos(PI/2. - alpha - beta)} {y32 = d*sin(PI/2.-alpha-beta)}
+$$$$ {x32_new=d*cos(PI/2. - alpha_new - beta_new)} {y32_new = d*sin(PI/2.-alpha_new-beta_new)}
+ Point   33	{x33=S}	{y33=Gap}
+Point   40      {x40 = -I}	{y40=H}
+Point   41	{x41=-(H-Gap)*tan(beta)} {y41=H}
+
+$ Kramers rule for the solution of two equations and two unknowns
+$ is needed for the input of the line segments to salsa.
+$
+Line	10	STR	10	11	0	{no_elem_across_inflow} 0.8
+Line	11	STR	11	12	0	{no_elem_under_blade} 1.
+Line	12	STR	12	13	0	{no_elem_along_outflow} 1.2
+
+Line	20	STR	20	21	0	{no_elem_across_inflow} 0.8
+Line	21	STR	21	22	0	{no_elem_under_blade} 1.
+Line	22	STR	22	23	0	{no_elem_along_outflow} 1.2
+Line	40	STR	40	41	0	{no_elem_across_inflow_back_side} 1.0
+Line	31	STR	31	32	0	{no_elem_under_blade} 1.
+Line	32	STR	32	33	0	{no_elem_along_outflow} 1.2
+Line	100	STR	10	20	0	{no_elem_across_substrate} 1.
+Line	110	STR	20	40	0	{no_elem_across_inflow_back_side} 1.
+Line	120	STR	41	31	0	{no_elem_along_blade} 0.8
+Line    200     STR     31      21      0       {no_elem_across_layer} 1.
+Line    210     STR     32      22      0       {no_elem_across_layer} 1
+Line    220     STR     33      23      0       {no_elem_across_layer} 1
+Line    240     STR     23      13      0       {no_elem_across_substrate} 1
+
+$$REGION  4 2 -100 -10 -11 -12 -240  -22 -21 -20
+REGION  1 1 -20 -200 -120 -40 -110
+REGION  2 1 -200 -21 -210 -31
+REGION  3 1 -210 -22 -220 -32
+
+BODY 1 2 3 
+
+SCHEME 1 X
+SCHEME 2 M
+SCHEME 3 M
+SCHEME 4 M
+
+POINBC 100 32
+POINBC 200 33
+
+NODEBC {substrate_ns=2} 20 21 22
+NODEBC {inflow_back_ns=3} 110
+NODEBC {inflow_top_ns=4} 40
+NODEBC {blade_face_ns=5} 120
+NODEBC {blade_tip_ns=6} 31
+NODEBC {outflow_plane_ns=8} 220
+
+ELEMBC {substrate_ss=2} 20 21 22
+ELEMBC {inflow_back_ss=3} 110
+ELEMBC {inflow_top_ss=4} 40
+ELEMBC {blade_face_ss=5} 120
+ELEMBC {blade_tip_ss=6} 31
+ELEMBC {free_surface_ss=7} 32
+ELEMBC {outflow_plane_ss=8} 220
+
+
+EXIT

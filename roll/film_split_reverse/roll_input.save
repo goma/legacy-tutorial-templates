@@ -1,0 +1,113 @@
+{include(roll.fas)}
+ ---
+ FEM File Specifications
+ ---
+FEM file                         = roll.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results	 = no
+ ---
+General Specifications
+ ---
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0 
+Initial Guess                    = read
+Pad Sparse Matrix                = no
+ --- 
+Time integration                 = steady
+ ---
+Solver Specifications
+ ---
+Solution Algorithm               = lu
+Number of Newton Iterations      = 10        
+Newton correction factor         = 1.0    
+Normalized Residual Tolerance    = 1.0e-12
+Residual Ratio Tolerance         = 1.0e-6
+
+
+ ---
+Boundary Condition Specifications
+ ---
+Number of BC			 = -1              
+BC = PLANE SS  5    1.                0.   0.  {-x5} 
+BC = PLANE SS  6   {-tand(-theta1)}   1.   0.  {-y11_new}  
+BC = PLANE SS  66   {-tand(theta1)}   1.   0.  {-y1}  
+
+$$ roll surfaces
+
+BC = GD_PARAB SS 2 R_MESH_NORMAL 0 MESH_POSITION2 0 {x1*x1 + y1*y1 - R_O_new*R_O_new} {-2.*y1} 1
+BC = GD_PARAB SS 2 R_MESH_NORMAL 0 MESH_POSITION1 0 {0.} {-2.*x1} 1
+
+BC = GD_PARAB SS 4 R_MESH_NORMAL 0 MESH_POSITION2 0 {x11*x11 + y11_new*y11_new - R_O_new*R_O_new} {-2.*y11_new} 1
+BC = GD_PARAB SS 4 R_MESH_NORMAL 0 MESH_POSITION1 0 {0.} {-2.*x11} 1
+
+
+$$ Linear Velocity at roll surfaces
+BC = VELO_TANGENT SS 2 0 {rollsp_b} 0. 0.
+BC = VELO_NORMAL  SS 2 0
+BC = VELO_TANGENT SS 4 0 {-rollsp_t} 0. 0.
+BC = VELO_NORMAL  SS 4 0
+
+$ Right now do nothing regarding flow
+$ at inflow and outflow bndrys
+ 
+$$ Inflow boundary  (specified pressure or velocity)
+BC = FLOW_PRESSURE SS 5 5184
+$$BC = U NS 5  {h_t*rollsp_b*2/(y15-y5)}
+$$BC = V NS 5 0.
+
+$$BC = VELO_NORMAL SS 100 0.
+BC = KINEMATIC SS 100 0.
+BC = CAPILLARY SS 100 0.01 0 0 0
+BC = SURFTANG_SCALAR NS 200 0.01
+BC = SURFTANG_SCALAR NS 210 0.01
+
+######
+END OF BC 
+######
+
+----
+Problem Description
+---
+ 
+Number of Materials  =  1
+ 
+
+MAT = liquid   1
+
+  Coordinate System = CARTESIAN
+  Element Mapping   = isoparametric
+  Mesh Motion = ARBITRARY
+  Number of bulk species = 0
+
+Number of EQ			 = 5
+EQ = mesh1	SP	D1	SP	         0.   0.     1.   1.    0.  0.
+EQ = mesh2	SP	D2	SP	         0.   0.     1.   1.    0.  0.
+EQ = momentum1  Q2	U1	Q2	     0.  1.  1.   1.0    0.0    0.
+EQ = momentum2  Q2	U2	Q2	     0.  1.  1.   1.0   0.0    0.
+EQ = continuity	P1	P 	P1	1.                          0.
+
+
+                                       div  ms  adv   bnd  dif    src   porous
+
+
+Post Processing Specifications
+ 
+Stream Function = yes 
+Streamwise normal stress = yes
+Pressure contours = yes
+Second Invarient of Strain = yes
+Mesh Dilatation = yes
+Navier Stokes Residuals = yes
+Moving Mesh Residuals = yes  
+Mass Diffusion Vectors = no
+Mass Fluxlines = no
+Energy Conduction Vectors = no
+Energy Fluxlines = no
+Time Derivatives = yes
+Mesh Stress Tensor = yes
+ 
+
+

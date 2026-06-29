@@ -1,0 +1,212 @@
+
+{include("microfill.def")}
+
+FEM File Specifications
+-- ---- --------------
+FEM file                         = 3DFM.exoII
+#FEM file                         = contin.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = none
+Write intermediate results       = no
+
+General Specifications
+------- --------------
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0
+#Initial Guess                    = zero
+Initial Guess                    = read_exoII
+
+Time Integration Specifications
+---- ----------- --------------
+#Time integration                 = steady
+Time integration                 = transient
+delta_t                          = 5.e-6
+Maximum number of time steps     = 10
+Maximum time                     = 200.
+Minimum time step                = 1e-9
+Maximum time step                = 200.e-6
+Time step parameter		 = 0.0
+Time step error                  = -1.0e-1 0 1 1 0 0 0 0
+Printing Frequency		 = 500
+Initial Time 			 = 0.0
+Fill Subcycle			 = 1
+Fill Weight Function             = Explicit
+Courant Number Limit             = 0.2
+
+
+Level Set Interface Tracking     = on
+Level Set Length Scale		 = {elem_size}
+Level Set Initialization Method  = Surfaces 1
+			           SURF = PLANE 1 0 0 -0.15
+                     SURF = ARC {cx} {cy} {r} {nx} {ny} {d+elem_size}
+
+
+
+
+#Level Set Initialization Method  = Exodus
+Level Set Renormalization Method = Huygens
+#Force Initial Level Set Renormalization = yes
+Level Set Renormalization Tolerance = 0.21
+Level Set Subgrid Integration Depth = 1
+
+Solver Specifications
+------ --------------
+#Solution Algorithm               = bicgstab
+#Preconditioner                  = dom_decomp
+#Matrix subdomain solver          = ilu
+##Matrix reorder                   = rcm
+#Matrix Scaling                   = row_sum
+#Matrix ILUT fill factor		 = 1.0
+##Matrix Relative Threshold	 = 1.0
+##Matrix Absolute Threshold	 = 1.e-5
+#Matrix drop tolerance            = 1.e-8
+##Matrix Scaling                   = sym_diag
+#Matrix residual norm type        = r0
+##Matrix output type               = 10
+##Matrix factorization overlap     = diag
+##Matrix factorization reuse       = calc
+#Size of Krylov subspace          = 500
+#Orthogonalization                = modified
+#Maximum Linear Solve Iterations  = 500
+#Number of Newton Iterations      = 8
+#Newton correction factor         = 1  
+#Normalized Residual Tolerance    = 1e-6
+#Residual Ratio Tolerance         = 1e-6
+#Pressure Stabilization           = pspp
+#Pressure Stabilization Scaling   = 0.1
+
+Solution Algorithm               = gmres
+##Solution Algorithm               = amesos
+##Amesos Solver Package            = superlu_parallel
+Preconditioner                  = dom_decomp
+Matrix subdomain solver          = ilut
+Matrix reorder                   = rcm
+Matrix Scaling                   = row_sum
+Matrix ILUT fill factor		 = 1.0
+##Matrix Relative Threshold	 = 1.0
+##Matrix Absolute Threshold	 = 1.e-5
+Matrix drop tolerance            = 1.e-8
+Matrix Scaling                   = sym_diag
+Matrix residual norm type        = r0
+#Matrix output type               = 10
+Matrix factorization overlap     = 1
+#Matrix factorization reuse       = calc
+Size of Krylov subspace          = 500
+Orthogonalization                = modified
+Maximum Linear Solve Iterations  = 500
+Number of Newton Iterations      = 8
+#Jacobian Reform Time Stride      = 2
+Newton correction factor         = 1  
+Normalized Residual Tolerance    = 1e-5
+Residual Ratio Tolerance         = 1e-5
+Pressure Stabilization           = yes
+Pressure Stabilization Scaling   = 6.0
+
+
+Boundary Condition Specifications
+-------- --------- --------------
+Number of BC = -1
+
+BC = W NS 10 0.0
+
+
+BC = U NS 20 {Uinlet}
+BC = V NS 20 0.0
+BC = W NS 20 0.0
+
+BC = W NS 50 0.0
+
+BC = V NS 80 0.0
+BC = W NS 80 0.0
+
+BC = V NS 301 0.0
+
+
+BC = W NS 30 0.0
+
+BC = LINEAR_WETTING_SIC SS 30 45.0 0.1 {2.0*elem_size} 1.e-8 0. 0. 0. 0.
+#BC = WETTING_SPEED_LINEAR SS 30 45 0.1 0. 0.1 0. 0. 0.
+#BC = VELO_SLIP_LS SS 30 {2.0*elem_size} 1.0 0. 0. 0. 1.e-6
+BC = V NS 30 0.0
+
+
+BC = LINEAR_WETTING_SIC SS 100 45.0 0.1 {2.0*elem_size} 1.e-8 0. 0. 0. 0.
+#BC = WETTING_SPEED_LINEAR SS 100 45 0.1 0. 0.1 0. 0. 0.
+#BC = VELO_SLIP_LS SS 100 {2.0*elem_size} 1.0 0. 0. 0. 1.e-6
+
+BC = VELO_NORMAL SS 201 0.0
+BC = VELO_NORMAL SS 202 0.0
+
+BC = U NS 101 0.0
+BC = W NS 102 0.0
+BC = V NS 103 0.0
+
+BC = LS_CAPILLARY LS 0
+
+END OF BC
+
+Rotation Specifications =
+
+ROT = MOM SURFACE 201 VELO_NORMAL 201 T1 0 T2 0 SEED 0 1 0
+ROT = MOM SURFACE 202 T1 0 T2 0 VELO_NORMAL 202 SEED 1 0 0
+
+
+
+END OF ROT
+
+
+
+
+Problem Description
+------- -----------
+Number of Materials		= 1
+
+MAT = newt 1 
+	Coordinate System	= CARTESIAN
+
+	Element Mapping		= isoparametric
+	Mesh Motion		= ARBITRARY
+	Number of bulk species	= 0
+	Number of EQ		= 5
+
+	EQ = momentum1   Q1 U1 Q1   1 1 1 1 1 0 
+	EQ = momentum2   Q1 U2 Q1   1 1 1 1 1 0 
+	EQ = momentum3   Q1 U3 Q1   1 1 1 1 1 0 
+	EQ = continuity  Q1 P  Q1  1      0 
+	EQ = level_set   Q1 F  Q1   1 1     1   
+
+				  - - - - - - -
+                                  d m a b d s p
+				  i a d n i r o
+				  v s v d f c r
+				    s     f   o
+			                      u
+					      s
+					      s
+
+Post Processing Specifications
+---- ---------- -------------- 
+Stream Function			= no
+Streamwise normal stress	= no
+Pressure contours		= yes
+Second Invarient of Strain	= no
+Mesh Dilatation			= no
+Navier Stokes Residuals		= no
+Moving Mesh Residuals		= no
+Mass Diffusion Vectors		= no
+Mass Fluxlines			= no
+Energy Conduction Vectors	= no
+Energy Fluxlines		= no
+Time Derivatives		= no
+Mesh Stress Tensor		= no
+Fill contours		  	= yes
+
+Post Processing Fluxes
+#FLUX = VOLUME_FLUX 1 1 0 volume.dat
+END OF FLUX
+
+Post Processing Volumetric Integration = 
+#VOLUME_INT = NEGATIVE_FILL 1 0 volume.dat
+END OF VOLUME_INT

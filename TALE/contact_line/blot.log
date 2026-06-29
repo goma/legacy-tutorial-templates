@@ -1,0 +1,9 @@
+$$$ BlotII2 out.exoII.sp133 cps ""
+DETOUR
+QA OFF
+LEGEND OFF
+OUTLINE OFF
+STEPS
+time 12
+PLOT
+EXIT

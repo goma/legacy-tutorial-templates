@@ -1,0 +1,6 @@
+map 1 to 1
+map 2 to 2
+def 2
+time 10
+search .1
+exit

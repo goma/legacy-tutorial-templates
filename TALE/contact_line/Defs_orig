@@ -1,0 +1,9 @@
+{surface_tension = 0.065}
+{backpressure = -4300.}
+{contact_angle = 1.000}
+{webspeed = 0.133}
+{visc = 1.0}
+{lame_mu = 1.4e10}
+{Ca = webspeed*visc/surface_tension}
+{Re = 1.0*webspeed*0.0005/visc}
+{El = lame_mu/visc/webspeed}

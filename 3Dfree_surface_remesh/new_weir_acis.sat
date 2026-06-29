@@ -1,0 +1,3416 @@
+600 0 29 0           
+17 Cubit 4.0.1-01022 16 ACIS 6.0 Solaris 24 Mon Jun  4 08:25:02 2001 
+-1 9.999999999999999547e-07 1.000000000000000036e-10 
+body $29 $30 $-1 $31 #
+body $32 $33 $-1 $34 #
+body $35 $36 $-1 $37 #
+body $38 $39 $-1 $40 #
+body $41 $42 $-1 $43 #
+body $44 $45 $-1 $46 #
+body $47 $48 $-1 $49 #
+body $50 $51 $-1 $52 #
+body $53 $54 $-1 $55 #
+body $56 $57 $-1 $58 #
+body $59 $60 $-1 $61 #
+body $62 $63 $-1 $64 #
+body $65 $66 $-1 $67 #
+body $68 $69 $-1 $70 #
+body $71 $72 $-1 $73 #
+body $74 $75 $-1 $76 #
+body $77 $78 $-1 $79 #
+body $80 $81 $-1 $82 #
+body $83 $84 $-1 $85 #
+body $86 $87 $-1 $88 #
+body $89 $90 $-1 $91 #
+body $92 $93 $-1 $94 #
+body $95 $96 $-1 $97 #
+body $98 $99 $-1 $100 #
+body $101 $102 $-1 $103 #
+vertex $104 $-1 $105 #
+vertex $106 $-1 $107 #
+vertex $108 $-1 $109 #
+vertex $110 $-1 $111 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $0 #
+lump $112 $-1 $113 $0 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1 #
+lump $114 $-1 $115 $1 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2 #
+lump $116 $-1 $117 $2 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $3 #
+lump $118 $-1 $119 $3 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $4 #
+lump $120 $-1 $121 $4 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $5 #
+lump $122 $-1 $123 $5 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $6 #
+lump $124 $-1 $125 $6 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $7 #
+lump $126 $-1 $127 $7 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $8 #
+lump $128 $-1 $129 $8 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $9 #
+lump $130 $-1 $131 $9 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $10 #
+lump $132 $-1 $133 $10 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $11 #
+lump $134 $-1 $135 $11 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $12 #
+lump $136 $-1 $137 $12 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $13 #
+lump $138 $-1 $139 $13 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $14 #
+lump $140 $-1 $141 $14 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $15 #
+lump $142 $-1 $143 $15 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $16 #
+lump $144 $-1 $145 $16 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $17 #
+lump $146 $-1 $147 $17 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $18 #
+lump $148 $-1 $149 $18 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $19 #
+lump $150 $-1 $151 $19 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $20 #
+lump $152 $-1 $153 $20 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $21 #
+lump $154 $-1 $155 $21 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $22 #
+lump $156 $-1 $157 $22 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $23 #
+lump $158 $-1 $159 $23 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $24 #
+lump $160 $-1 $161 $24 #
+transform $-1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+cubit_owner-snl-attrib $-1 $-1 $-1 $25 #
+point $-1 -5 0 0 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $26 #
+point $-1 5 0 0 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $27 #
+point $-1 0 1 1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $28 #
+point $-1 0 -1 1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $30 #
+shell $162 $-1 $-1 $163 $-1 $30 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $33 #
+shell $164 $-1 $-1 $165 $-1 $33 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $36 #
+shell $166 $-1 $-1 $167 $-1 $36 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $39 #
+shell $168 $-1 $-1 $169 $-1 $39 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $42 #
+shell $170 $-1 $-1 $171 $-1 $42 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $45 #
+shell $172 $-1 $-1 $173 $-1 $45 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $48 #
+shell $174 $-1 $-1 $175 $-1 $48 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $51 #
+shell $176 $-1 $-1 $177 $-1 $51 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $54 #
+shell $178 $-1 $-1 $179 $-1 $54 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $57 #
+shell $180 $-1 $-1 $181 $-1 $57 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $60 #
+shell $182 $-1 $-1 $183 $-1 $60 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $63 #
+shell $184 $-1 $-1 $185 $-1 $63 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $66 #
+shell $186 $-1 $-1 $187 $-1 $66 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $69 #
+shell $188 $-1 $-1 $189 $-1 $69 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $72 #
+shell $190 $-1 $-1 $191 $-1 $72 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $75 #
+shell $192 $-1 $-1 $193 $-1 $75 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $78 #
+shell $194 $-1 $-1 $195 $-1 $78 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $81 #
+shell $196 $-1 $-1 $197 $-1 $81 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $84 #
+shell $198 $-1 $-1 $199 $-1 $84 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $87 #
+shell $200 $-1 $-1 $201 $-1 $87 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $90 #
+shell $202 $-1 $-1 $203 $-1 $90 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $93 #
+shell $204 $-1 $-1 $205 $-1 $93 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $96 #
+shell $206 $-1 $-1 $207 $-1 $96 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $99 #
+shell $208 $-1 $-1 $209 $-1 $99 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $102 #
+shell $210 $-1 $-1 $211 $-1 $102 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $113 #
+face $212 $213 $214 $113 $-1 $215 forward single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $115 #
+face $216 $217 $218 $115 $-1 $219 forward single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $117 #
+face $220 $221 $222 $117 $-1 $223 forward single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $119 #
+face $224 $225 $226 $119 $-1 $227 forward single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $121 #
+face $228 $229 $230 $121 $-1 $231 forward single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $123 #
+face $232 $233 $234 $123 $-1 $235 forward single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $125 #
+face $236 $237 $238 $125 $-1 $239 forward single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $127 #
+face $240 $241 $242 $127 $-1 $243 forward single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $129 #
+face $244 $245 $246 $129 $-1 $247 forward single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $131 #
+face $248 $249 $250 $131 $-1 $251 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $133 #
+face $252 $253 $254 $133 $-1 $255 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $135 #
+face $256 $257 $258 $135 $-1 $259 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $137 #
+face $260 $261 $262 $137 $-1 $263 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $139 #
+face $264 $265 $266 $139 $-1 $267 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $141 #
+face $268 $269 $270 $141 $-1 $271 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $143 #
+face $272 $273 $274 $143 $-1 $275 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $145 #
+face $276 $277 $278 $145 $-1 $279 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $147 #
+face $280 $281 $282 $147 $-1 $283 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $149 #
+face $284 $285 $286 $149 $-1 $287 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $151 #
+face $288 $289 $290 $151 $-1 $291 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $153 #
+face $292 $293 $294 $153 $-1 $295 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $155 #
+face $296 $297 $298 $155 $-1 $299 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $157 #
+face $300 $301 $302 $157 $-1 $303 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $159 #
+face $304 $305 $306 $159 $-1 $307 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $161 #
+face $308 $309 $310 $161 $-1 $311 reversed single #
+cubit_owner-snl-attrib $-1 $-1 $-1 $163 #
+face $312 $313 $314 $113 $-1 $315 forward single #
+loop $316 $-1 $317 $163 #
+plane-surface $-1 -1 -10 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $165 #
+face $318 $319 $320 $115 $-1 $321 forward single #
+loop $322 $-1 $323 $165 #
+plane-surface $-1 -1 -10 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $167 #
+face $324 $325 $326 $117 $-1 $327 forward single #
+loop $328 $-1 $329 $167 #
+plane-surface $-1 -1 -10 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $169 #
+face $330 $331 $332 $119 $-1 $333 forward single #
+loop $334 $-1 $335 $169 #
+plane-surface $-1 4 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $171 #
+face $336 $337 $338 $121 $-1 $339 forward single #
+loop $340 $-1 $341 $171 #
+plane-surface $-1 4 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $173 #
+face $342 $343 $344 $123 $-1 $345 forward single #
+loop $346 $-1 $347 $173 #
+cone-surface $-1 10 -0.1000000000000000056 -2.000000000000000444 0 0 -1 0 4.099999999999999645 0 1 I I 0 1 4.099999999999999645 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $175 #
+face $348 $349 $350 $125 $-1 $351 forward single #
+loop $352 $-1 $353 $175 #
+cone-surface $-1 10 -0.1000000000000000056 -2.000000000000000444 0 0 -1 0 2.099999999999999645 0 1 I I 0 1 2.099999999999999645 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $177 #
+face $354 $355 $356 $127 $-1 $357 forward single #
+loop $358 $-1 $359 $177 #
+plane-surface $-1 -1 -10 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $179 #
+face $360 $361 $362 $129 $-1 $363 forward single #
+loop $364 $-1 $365 $179 #
+plane-surface $-1 -1 -10 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $181 #
+face $366 $367 $368 $131 $-1 $369 forward single #
+loop $370 $-1 $371 $181 #
+plane-surface $-1 4 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $183 #
+face $372 $373 $374 $133 $-1 $375 forward single #
+loop $376 $-1 $377 $183 #
+plane-surface $-1 4 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $185 #
+face $378 $379 $380 $135 $-1 $381 forward single #
+loop $382 $-1 $383 $185 #
+plane-surface $-1 4 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $187 #
+face $384 $385 $386 $137 $-1 $387 forward single #
+loop $388 $-1 $389 $187 #
+plane-surface $-1 4 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $189 #
+face $390 $391 $392 $139 $-1 $393 reversed single #
+loop $394 $-1 $395 $189 #
+plane-surface $-1 4 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $191 #
+face $396 $397 $398 $141 $-1 $399 forward single #
+loop $400 $-1 $401 $191 #
+plane-surface $-1 10 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $193 #
+face $402 $403 $404 $143 $-1 $405 forward single #
+loop $406 $-1 $407 $193 #
+plane-surface $-1 10 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $195 #
+face $408 $409 $410 $145 $-1 $411 forward single #
+loop $412 $-1 $413 $195 #
+plane-surface $-1 10 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $197 #
+face $414 $415 $416 $147 $-1 $417 forward single #
+loop $418 $-1 $419 $197 #
+plane-surface $-1 -1 -0.1000000000000000056 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $199 #
+face $420 $421 $422 $149 $-1 $423 forward single #
+loop $424 $-1 $425 $199 #
+plane-surface $-1 -1 -0.1000000000000000056 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $201 #
+face $426 $427 $428 $151 $-1 $429 forward single #
+loop $430 $-1 $431 $201 #
+plane-surface $-1 -1 -0.1000000000000000056 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $203 #
+face $432 $433 $434 $153 $-1 $435 forward single #
+loop $436 $-1 $437 $203 #
+plane-surface $-1 -1 -10 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $205 #
+face $438 $439 $440 $155 $-1 $441 forward single #
+loop $442 $-1 $443 $205 #
+plane-surface $-1 -1 -10 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $207 #
+face $444 $445 $446 $157 $-1 $447 forward single #
+loop $448 $-1 $449 $207 #
+plane-surface $-1 -1 -10 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $209 #
+face $450 $451 $452 $159 $-1 $453 forward single #
+loop $454 $-1 $455 $209 #
+plane-surface $-1 -1 -10 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $211 #
+face $456 $457 $458 $161 $-1 $459 forward single #
+loop $460 $-1 $461 $211 #
+plane-surface $-1 -1 -10 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $213 #
+face $462 $463 $464 $113 $-1 $465 forward single #
+loop $466 $-1 $467 $213 #
+plane-surface $-1 10.68578643762690561 -0.09999999999999982514 -0.5857864376269050766 0.7071067811865475727 0 0.7071067811865475727 0.7071067811865475727 0 -0.7071067811865475727 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $214 #
+coedge $468 $469 $470 $471 $472 reversed $214 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $217 #
+face $473 $474 $475 $115 $-1 $476 forward single #
+loop $477 $-1 $478 $217 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 -0.7071067811865475727 0 0.7071067811865475727 0.7071067811865475727 -0 0.7071067811865475727 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $218 #
+coedge $479 $480 $481 $482 $483 reversed $218 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $221 #
+face $484 $485 $486 $117 $-1 $487 forward single #
+loop $488 $-1 $489 $221 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 -0.7071067811865475727 -0 -0.7071067811865475727 -0.7071067811865475727 0 0.7071067811865475727 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $222 #
+coedge $490 $491 $492 $493 $494 reversed $222 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $225 #
+face $495 $496 $497 $119 $-1 $498 reversed single #
+loop $499 $-1 $500 $225 #
+plane-surface $-1 10 4 -2.000000000000000444 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $226 #
+coedge $501 $502 $503 $504 $505 reversed $226 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $229 #
+face $506 $507 $508 $121 $-1 $509 forward single #
+loop $510 $-1 $511 $229 #
+plane-surface $-1 0 0 -1.999999999999999778 0 -1 0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $230 #
+coedge $512 $513 $514 $515 $516 reversed $230 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $233 #
+face $517 $518 $519 $123 $-1 $520 forward single #
+loop $521 $-1 $522 $233 #
+plane-surface $-1 10 4 -2.000000000000000444 -1 0 0 0 -0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $234 #
+coedge $523 $524 $525 $526 $527 forward $234 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $237 #
+face $528 $529 $530 $125 $-1 $531 forward single #
+loop $532 $-1 $533 $237 #
+plane-surface $-1 10 1.999999999999999556 -2.000000000000000444 -1 0 0 0 -0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $238 #
+coedge $534 $535 $536 $537 $538 forward $238 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $241 #
+face $539 $540 $541 $127 $-1 $542 reversed single #
+loop $543 $-1 $544 $241 #
+plane-surface $-1 12.09999999999999964 -50 -2.000000000000000444 1 0 0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $242 #
+coedge $545 $546 $547 $548 $549 reversed $242 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $245 #
+face $550 $551 $552 $129 $-1 $553 reversed single #
+loop $554 $-1 $555 $245 #
+plane-surface $-1 14.09999999999999964 -50 -2.000000000000000444 1 0 0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $246 #
+coedge $556 $557 $558 $559 $560 reversed $246 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $249 #
+face $561 $562 $563 $131 $-1 $564 forward single #
+loop $565 $-1 $566 $249 #
+cone-surface $-1 5 2 -2 -1 0 6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I 0 1 2 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $250 #
+coedge $567 $568 $569 $570 $571 forward $250 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $253 #
+face $572 $573 $574 $133 $-1 $575 reversed single #
+loop $576 $-1 $577 $253 #
+plane-surface $-1 5 1 -2 -6.123233995736766036e-17 0 -1 -1 0 6.123233995736766036e-17 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $254 #
+coedge $578 $579 $580 $581 $582 forward $254 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $257 #
+face $583 $584 $585 $135 $-1 $586 reversed single #
+loop $587 $-1 $588 $257 #
+plane-surface $-1 0 2 -2 0 0.7071067811865475727 -0.7071067811865475727 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $258 #
+coedge $589 $590 $591 $592 $593 forward $258 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $261 #
+face $594 $595 $596 $137 $-1 $597 forward single #
+loop $598 $-1 $599 $261 #
+plane-surface $-1 5 1 -25 -6.123233995736766036e-17 0 -1 -1 0 6.123233995736766036e-17 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $262 #
+coedge $600 $601 $602 $603 $604 forward $262 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $265 #
+face $605 $606 $607 $139 $-1 $608 forward single #
+loop $609 $-1 $610 $265 #
+plane-surface $-1 5 1 -2 -6.123233995736766036e-17 0 -1 -1 0 6.123233995736766036e-17 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $266 #
+coedge $611 $612 $613 $614 $615 forward $266 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $269 #
+face $616 $617 $618 $141 $-1 $619 forward single #
+loop $620 $-1 $621 $269 #
+plane-surface $-1 4 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $270 #
+coedge $622 $623 $624 $625 $626 forward $270 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $273 #
+face $627 $628 $629 $143 $-1 $630 forward single #
+loop $631 $-1 $632 $273 #
+plane-surface $-1 4 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $274 #
+coedge $633 $634 $635 $636 $637 forward $274 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $277 #
+face $638 $639 $640 $145 $-1 $641 forward single #
+loop $642 $-1 $643 $277 #
+plane-surface $-1 4 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $278 #
+coedge $644 $645 $646 $647 $648 forward $278 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $281 #
+face $649 $650 $651 $147 $-1 $652 forward single #
+loop $653 $-1 $654 $281 #
+plane-surface $-1 10 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $282 #
+coedge $655 $656 $657 $658 $659 reversed $282 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $285 #
+face $660 $661 $662 $149 $-1 $663 forward single #
+loop $664 $-1 $665 $285 #
+plane-surface $-1 10 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $286 #
+coedge $666 $667 $668 $669 $670 reversed $286 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $289 #
+face $671 $672 $673 $151 $-1 $674 forward single #
+loop $675 $-1 $676 $289 #
+plane-surface $-1 10 -1 0 -1 0 -0 -0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $290 #
+coedge $677 $678 $679 $680 $681 reversed $290 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $293 #
+face $682 $683 $684 $153 $-1 $685 forward single #
+loop $686 $-1 $687 $293 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $294 #
+coedge $688 $689 $690 $691 $692 forward $294 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $297 #
+face $693 $694 $695 $155 $-1 $696 forward single #
+loop $697 $-1 $698 $297 #
+cone-surface $-1 12.09999999999999787 -0.09999999999999964473 -2.000000000000000444 0 -1 0 7.461390037208549677e-33 0 2 1 I I 0 1 2 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $298 #
+coedge $699 $700 $701 $702 $703 forward $298 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $301 #
+face $704 $705 $706 $157 $-1 $707 forward single #
+loop $708 $-1 $709 $301 #
+cone-surface $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 -1 0 7.737896683369195163e-33 0 2 1 I I 0 1 2 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $302 #
+coedge $710 $711 $712 $713 $714 forward $302 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $305 #
+face $715 $716 $717 $159 $-1 $718 forward single #
+loop $719 $-1 $720 $305 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999964473 -25 0 0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $306 #
+coedge $721 $722 $723 $724 $725 forward $306 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $309 #
+face $726 $727 $728 $161 $-1 $729 forward single #
+loop $730 $-1 $731 $309 #
+plane-surface $-1 14.09999999999999964 -0.09999999999999953371 -25 0 0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $310 #
+coedge $732 $733 $734 $735 $736 forward $310 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $313 #
+face $737 $738 $739 $113 $-1 $740 forward single #
+loop $741 $-1 $471 $313 #
+cone-surface $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 -1 0 7.283737893465489068e-33 0 2 1 I I 0 1 2 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $314 #
+coedge $742 $743 $744 $469 $745 forward $314 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $317 #
+coedge $746 $470 $317 $467 $745 reversed $214 $-1 #
+coedge $747 $317 $469 $748 $749 reversed $214 $-1 #
+coedge $750 $751 $752 $317 $472 forward $464 $-1 #
+edge $753 $754 0.7853981633974478349 $755 1.57079632679489678 $471 $756 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $319 #
+face $757 $758 $759 $115 $-1 $760 forward single #
+loop $761 $-1 $482 $319 #
+plane-surface $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 0 0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $320 #
+coedge $762 $763 $764 $480 $765 forward $320 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $323 #
+coedge $766 $481 $323 $478 $765 reversed $218 $-1 #
+coedge $767 $323 $480 $768 $769 reversed $218 $-1 #
+coedge $770 $771 $772 $323 $483 forward $475 $-1 #
+edge $773 $774 5.549999999999999822 $775 7.549999999999999822 $482 $776 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $325 #
+face $777 $778 $779 $117 $-1 $780 forward single #
+loop $781 $-1 $493 $325 #
+plane-surface $-1 13.51421356237309546 -0.09999999999999964473 -0.5857864376269050766 0.7071067811865475727 0 -0.7071067811865475727 -0.7071067811865475727 0 -0.7071067811865475727 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $326 #
+coedge $782 $783 $784 $491 $785 forward $326 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $329 #
+coedge $786 $492 $329 $489 $785 reversed $222 $-1 #
+coedge $787 $329 $491 $788 $789 reversed $222 $-1 #
+coedge $790 $791 $792 $329 $494 forward $486 $-1 #
+edge $793 $794 2.924442635585338568 $795 4.9244426355853399 $493 $796 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $331 #
+face $797 $798 $799 $119 $-1 $800 forward single #
+loop $801 $-1 $802 $331 #
+plane-surface $-1 5 1 -2 -6.123233995736766036e-17 0 -1 -1 0 6.123233995736766036e-17 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $332 #
+coedge $803 $804 $805 $806 $807 forward $332 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $335 #
+coedge $808 $806 $335 $802 $809 reversed $226 $-1 #
+coedge $810 $335 $806 $811 $812 reversed $226 $-1 #
+coedge $813 $814 $815 $335 $505 forward $816 $-1 #
+edge $817 $818 0.999999999999999889 $819 24 $504 $820 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $337 #
+face $821 $822 $823 $121 $-1 $824 forward single #
+loop $825 $-1 $826 $337 #
+plane-surface $-1 5 1 -25 -6.123233995736766036e-17 0 -1 -1 0 6.123233995736766036e-17 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $338 #
+coedge $827 $828 $829 $830 $831 forward $338 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $341 #
+coedge $832 $830 $341 $826 $833 reversed $230 $-1 #
+coedge $834 $341 $830 $835 $836 reversed $230 $-1 #
+coedge $837 $838 $839 $341 $516 forward $840 $-1 #
+edge $841 $842 -24 $843 -0.9999999999999995559 $515 $844 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $343 #
+face $845 $846 $847 $123 $-1 $848 forward single #
+loop $849 $-1 $850 $343 #
+cone-surface $-1 10 -0.1000000000000000056 -2.000000000000000444 0 0 -1 0 2.099999999999999645 0 1 I I 0 -1 2.099999999999999645 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $344 #
+coedge $851 $852 $853 $854 $855 forward $344 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $347 #
+coedge $856 $857 $347 $853 $858 reversed $234 $-1 #
+coedge $859 $347 $857 $860 $861 forward $234 $-1 #
+coedge $862 $863 $854 $347 $527 reversed $864 $-1 #
+edge $865 $866 -1.570796326794896558 $867 0 $347 $868 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $349 #
+face $869 $870 $871 $125 $-1 $872 forward single #
+loop $873 $-1 $874 $349 #
+cone-surface $-1 10 -0.1000000000000000056 -2.000000000000000444 0 0 -1 0 0.1000000000000000056 0 1 I I 0 -1 0.1000000000000000056 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $350 #
+coedge $875 $876 $877 $878 $879 forward $350 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $353 #
+coedge $880 $881 $353 $877 $882 reversed $238 $-1 #
+coedge $883 $353 $881 $884 $885 forward $238 $-1 #
+coedge $886 $887 $878 $353 $538 reversed $888 $-1 #
+edge $889 $890 -1.570796326794896558 $891 0 $353 $892 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $355 #
+face $893 $894 $895 $127 $-1 $896 forward single #
+loop $897 $-1 $898 $355 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $356 #
+coedge $899 $900 $901 $902 $903 forward $356 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $359 #
+coedge $904 $902 $359 $898 $905 reversed $242 $-1 #
+coedge $906 $359 $902 $907 $908 reversed $242 $-1 #
+coedge $909 $910 $911 $359 $549 forward $895 $-1 #
+edge $912 $913 1.000000000000000222 $914 24 $548 $915 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $361 #
+face $916 $917 $918 $129 $-1 $919 forward single #
+loop $920 $-1 $921 $361 #
+plane-surface $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 0 0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $362 #
+coedge $922 $923 $924 $925 $926 forward $362 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $365 #
+coedge $927 $925 $365 $921 $928 reversed $246 $-1 #
+coedge $929 $365 $925 $930 $931 reversed $246 $-1 #
+coedge $932 $933 $934 $365 $560 forward $918 $-1 #
+edge $935 $936 1.000000000000000222 $937 24 $559 $938 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $367 #
+face $939 $940 $941 $131 $-1 $942 forward single #
+loop $943 $-1 $570 $367 #
+plane-surface $-1 0 2 -2 0 0.7071067811865475727 0.7071067811865475727 1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $368 #
+coedge $944 $945 $946 $568 $947 reversed $368 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $371 #
+coedge $948 $569 $371 $566 $947 forward $250 $-1 #
+coedge $949 $371 $568 $950 $951 forward $250 $-1 #
+coedge $952 $953 $954 $371 $571 reversed $563 $-1 #
+edge $955 $956 -1.767766952966369098 $957 0.232233047033631429 $570 $958 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $373 #
+face $959 $960 $961 $133 $-1 $962 forward single #
+loop $963 $-1 $581 $373 #
+plane-surface $-1 0 2 -2 0 0.7071067811865475727 -0.7071067811865475727 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $374 #
+coedge $964 $965 $966 $579 $967 reversed $374 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $377 #
+coedge $968 $580 $377 $577 $967 forward $254 $-1 #
+coedge $969 $377 $579 $970 $971 forward $254 $-1 #
+coedge $972 $973 $974 $377 $582 reversed $574 $-1 #
+edge $975 $976 -2.353553390593273953 $977 -0.353553390593274286 $581 $978 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $379 #
+face $979 $980 $981 $135 $-1 $982 forward single #
+loop $983 $-1 $592 $379 #
+plane-surface $-1 0 2 -2 0 0.7071067811865475727 0.7071067811865475727 1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $380 #
+coedge $984 $985 $986 $590 $987 reversed $380 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $383 #
+coedge $988 $591 $383 $588 $987 forward $258 $-1 #
+coedge $989 $383 $590 $990 $991 forward $258 $-1 #
+coedge $992 $993 $994 $383 $593 reversed $585 $-1 #
+edge $995 $996 -0.232233047033631429 $997 1.767766952966369098 $592 $998 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $385 #
+face $999 $1000 $1001 $137 $-1 $1002 forward single #
+loop $1003 $-1 $603 $385 #
+plane-surface $-1 0 2.000000000000000444 -1.999999999999999778 -6.123233995736766036e-17 -1 -0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $386 #
+coedge $1004 $1005 $1006 $601 $1007 reversed $386 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $389 #
+coedge $1008 $1009 $389 $599 $1007 forward $262 $-1 #
+coedge $1010 $389 $1009 $1011 $1012 forward $262 $-1 #
+coedge $1013 $1014 $1015 $389 $604 reversed $596 $-1 #
+edge $1016 $1017 0.999999999999999889 $1018 24 $603 $1019 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $391 #
+face $1020 $1021 $1022 $139 $-1 $1023 forward single #
+loop $1024 $-1 $614 $391 #
+plane-surface $-1 10 1.999999999999999556 -2.000000000000000444 6.123233995736766036e-17 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $392 #
+coedge $1025 $1026 $1027 $612 $1028 reversed $392 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $395 #
+coedge $1029 $1030 $395 $610 $1028 forward $266 $-1 #
+coedge $1031 $395 $1030 $1032 $1033 forward $266 $-1 #
+coedge $1034 $1035 $1036 $395 $615 reversed $607 $-1 #
+edge $1037 $1038 -24 $1039 -0.9999999999999995559 $614 $1040 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $397 #
+face $1041 $1042 $1043 $141 $-1 $1044 forward single #
+loop $1045 $-1 $1046 $397 #
+plane-surface $-1 5 1 -2 -6.123233995736766036e-17 0 -1 -1 0 6.123233995736766036e-17 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $398 #
+coedge $1047 $1048 $1049 $1050 $1051 reversed $398 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $401 #
+coedge $1052 $624 $401 $1053 $1054 forward $270 $-1 #
+coedge $1055 $401 $623 $1056 $1057 forward $270 $-1 #
+coedge $1058 $1059 $1060 $401 $626 reversed $618 $-1 #
+edge $1061 $1062 -1.5 $1063 0.4999999999999996669 $625 $1064 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $403 #
+face $1065 $1066 $1067 $143 $-1 $1068 reversed single #
+loop $1069 $-1 $1070 $403 #
+cone-surface $-1 5 2 -2 -1 0 6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I 0 1 2 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $404 #
+coedge $1071 $1072 $1073 $1074 $1075 reversed $404 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $407 #
+coedge $1076 $635 $407 $1077 $1078 reversed $274 $-1 #
+coedge $1079 $407 $634 $1080 $1081 forward $274 $-1 #
+coedge $1082 $1083 $1084 $407 $637 reversed $629 $-1 #
+edge $1085 $1086 -1.570796326794896558 $1087 -0.785398163397448279 $636 $1088 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $409 #
+face $1089 $1090 $1091 $145 $-1 $1092 reversed single #
+loop $1093 $-1 $1094 $409 #
+cone-surface $-1 5 2 -2 -1 0 6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I 0 1 2 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $410 #
+coedge $1095 $1096 $1097 $1098 $1099 reversed $410 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $413 #
+coedge $1100 $646 $413 $1101 $1102 reversed $278 $-1 #
+coedge $1103 $413 $645 $1104 $1105 forward $278 $-1 #
+coedge $1106 $1107 $1108 $413 $648 reversed $640 $-1 #
+edge $1109 $1110 -0.785398163397448279 $1111 0.785398163397448279 $647 $1112 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $415 #
+face $1113 $1114 $1115 $147 $-1 $1116 forward single #
+loop $1117 $-1 $1118 $415 #
+plane-surface $-1 10 0.999999999999999778 -2.000000000000000444 -0 -0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $416 #
+coedge $1119 $1120 $1121 $1122 $1123 reversed $416 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $419 #
+coedge $1124 $657 $419 $1118 $1125 reversed $282 $-1 #
+coedge $1126 $419 $656 $1127 $1128 reversed $282 $-1 #
+coedge $1129 $1130 $1131 $419 $659 forward $1115 $-1 #
+edge $1132 $1133 -1.570796326794896558 $1134 -0.7853981633974478349 $658 $1135 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $421 #
+face $1136 $1137 $1138 $149 $-1 $1139 forward single #
+loop $1140 $-1 $1141 $421 #
+torus-surface $-1 10 -0.1000000000000000888 -2.000000000000000444 -0 -0 -1 2.100000000000000089 2 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $422 #
+coedge $1142 $1143 $1144 $1145 $1146 reversed $422 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $425 #
+coedge $1147 $668 $425 $1141 $1148 reversed $286 $-1 #
+coedge $1149 $425 $667 $1150 $1151 reversed $286 $-1 #
+coedge $1152 $1153 $1154 $425 $670 forward $1138 $-1 #
+edge $1155 $1156 -2.500000000000001776 $1157 -0.5000000000000017764 $669 $1158 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $427 #
+face $1159 $1160 $1161 $151 $-1 $1162 forward single #
+loop $1163 $-1 $1164 $427 #
+torus-surface $-1 10 -0.1000000000000000888 -2.000000000000000444 -0 -0 -1 2.100000000000000089 2 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $428 #
+coedge $1165 $1166 $1167 $1168 $1169 reversed $428 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $431 #
+coedge $1170 $679 $431 $1164 $1171 reversed $290 $-1 #
+coedge $1172 $431 $678 $1173 $1174 reversed $290 $-1 #
+coedge $1175 $1176 $1177 $431 $681 forward $1161 $-1 #
+edge $1178 $1179 -2.000000000000000888 $1180 -0 $680 $1181 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $433 #
+face $1182 $1183 $1184 $153 $-1 $1185 forward single #
+loop $1186 $-1 $691 $433 #
+cone-surface $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 -1 0 7.283737893465489068e-33 0 2 1 I I 0 1 2 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $434 #
+coedge $1187 $1188 $1189 $689 $1190 reversed $434 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $437 #
+coedge $1191 $690 $437 $687 $1190 forward $294 $-1 #
+coedge $1192 $437 $689 $1193 $1194 forward $294 $-1 #
+coedge $1195 $1196 $1197 $437 $692 reversed $684 $-1 #
+edge $1198 $1199 0.7853981633974478349 $1200 1.57079632679489678 $691 $1201 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $439 #
+face $1202 $1203 $1204 $155 $-1 $1205 forward single #
+loop $1206 $-1 $702 $439 #
+plane-surface $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 0 0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $440 #
+coedge $1207 $1208 $1209 $700 $1210 reversed $440 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $443 #
+coedge $1211 $701 $443 $698 $1210 forward $298 $-1 #
+coedge $1212 $443 $700 $1213 $1214 forward $298 $-1 #
+coedge $1215 $1216 $1217 $443 $703 reversed $695 $-1 #
+edge $1218 $1219 5.549999999999999822 $1220 7.549999999999999822 $702 $1221 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $445 #
+face $1222 $1223 $1224 $157 $-1 $1225 forward single #
+loop $1226 $-1 $713 $445 #
+plane-surface $-1 13.51421356237309546 -0.09999999999999964473 -0.5857864376269050766 0.7071067811865475727 0 -0.7071067811865475727 -0.7071067811865475727 0 -0.7071067811865475727 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $446 #
+coedge $1227 $1228 $1229 $711 $1230 reversed $446 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $449 #
+coedge $1231 $712 $449 $709 $1230 forward $302 $-1 #
+coedge $1232 $449 $711 $1233 $1234 forward $302 $-1 #
+coedge $1235 $1236 $1237 $449 $714 reversed $706 $-1 #
+edge $1238 $1239 2.924442635585338568 $1240 4.9244426355853399 $713 $1241 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $451 #
+face $1242 $1243 $1244 $159 $-1 $1245 forward single #
+loop $1246 $-1 $724 $451 #
+plane-surface $-1 10.09999999999999964 -0.09999999999999976963 -2.000000000000000444 -1 -0 -0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $452 #
+coedge $1247 $1248 $1249 $722 $1250 reversed $452 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $455 #
+coedge $1251 $1252 $455 $720 $1250 forward $306 $-1 #
+coedge $1253 $455 $1252 $1254 $1255 forward $306 $-1 #
+coedge $1256 $1257 $1258 $455 $725 reversed $717 $-1 #
+edge $1259 $1260 1.000000000000000222 $1261 24 $724 $1262 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $457 #
+face $1263 $1264 $1265 $161 $-1 $1266 forward single #
+loop $1267 $-1 $735 $457 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 -1 -0 -0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $458 #
+coedge $1268 $1269 $1270 $733 $1271 reversed $458 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $461 #
+coedge $1272 $1273 $461 $731 $1271 forward $310 $-1 #
+coedge $1274 $461 $1273 $1275 $1276 forward $310 $-1 #
+coedge $1277 $1278 $1279 $461 $736 reversed $728 $-1 #
+edge $1280 $1281 1.000000000000000222 $1282 24 $735 $1283 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $463 #
+face $1284 $-1 $1285 $113 $-1 $1286 forward single #
+loop $1287 $-1 $748 $463 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $464 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $467 #
+coedge $1288 $1289 $467 $752 $1290 forward $314 $-1 #
+coedge $1291 $467 $1289 $1292 $1293 reversed $314 $-1 #
+edge $1294 $1295 -6.338656197958433935 $754 -4.338656197958433935 $467 $1296 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $469 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $470 #
+coedge $1297 $1292 $1298 $470 $749 forward $739 $-1 #
+edge $1299 $755 4.549999999999999822 $1295 6.549999999999999822 $748 $1300 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $471 #
+coedge $1301 $1302 $471 $1298 $1303 forward $464 $-1 #
+coedge $1304 $471 $1302 $743 $1290 reversed $464 $-1 #
+ptlist-eye-attrib $-1 $1305 $-1 $472 #
+vertex $1306 $1290 $1307 #
+vertex $1308 $1303 $1309 #
+ellipse-curve $-1 12.09999999999999964 -10 -2.000000000000000444 -0 -1 -0 7.283737893465489068e-33 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $474 #
+face $1310 $-1 $1311 $115 $-1 $1312 forward single #
+loop $1313 $-1 $768 $474 #
+cone-surface $-1 12.09999999999999787 -0.09999999999999964473 -2.000000000000000444 0 -1 0 7.461390037208549677e-33 0 2 1 I I 0 1 2 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $475 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $478 #
+coedge $1314 $1315 $478 $772 $1316 forward $320 $-1 #
+coedge $1317 $478 $1315 $1318 $1319 reversed $320 $-1 #
+edge $1320 $1321 -5.9244426355853399 $774 -3.924442635585339012 $478 $1322 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $480 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $481 #
+coedge $1323 $1318 $1324 $481 $769 forward $759 $-1 #
+edge $1325 $775 -1.570796326794896558 $1321 -0.7853981633974490562 $768 $1326 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $482 #
+coedge $1327 $1328 $482 $1324 $1329 forward $475 $-1 #
+coedge $1330 $482 $1328 $763 $1316 reversed $475 $-1 #
+ptlist-eye-attrib $-1 $1331 $-1 $483 #
+vertex $1332 $1316 $1333 #
+vertex $1334 $1329 $1335 #
+straight-curve $-1 6.549999999999999822 -10 -2.000000000000000444 1 -0 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $485 #
+face $1336 $-1 $1337 $117 $-1 $1338 forward single #
+loop $1339 $-1 $788 $485 #
+cone-surface $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 -1 0 7.737896683369195163e-33 0 2 1 I I 0 1 2 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $486 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $489 #
+coedge $1340 $1341 $489 $792 $1342 forward $326 $-1 #
+coedge $1343 $489 $1341 $1344 $1345 reversed $326 $-1 #
+edge $1346 $1347 3.338656197958434824 $794 5.338656197958434824 $489 $1348 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $491 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $492 #
+coedge $1349 $1344 $1350 $492 $789 forward $779 $-1 #
+edge $1351 $795 -0.78539816339744839 $1347 0.7853981633974478349 $788 $1352 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $493 #
+coedge $1353 $1354 $493 $1350 $1355 forward $486 $-1 #
+coedge $1356 $493 $1354 $783 $1342 reversed $486 $-1 #
+ptlist-eye-attrib $-1 $1357 $-1 $494 #
+vertex $1358 $1342 $1359 #
+vertex $1360 $1355 $1361 #
+straight-curve $-1 10.0321067811865472 -10 -4.067893218813452449 0.7071067811865475727 -0 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $496 #
+face $1362 $1363 $816 $119 $-1 $1364 forward single #
+loop $1365 $-1 $1366 $496 #
+plane-surface $-1 10 1.999999999999999556 -2.000000000000000444 1 -0 0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $497 #
+coedge $1367 $1368 $1369 $502 $809 forward $497 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $500 #
+coedge $1370 $1371 $500 $1369 $1372 reversed $332 $-1 #
+coedge $1373 $500 $1371 $1374 $1375 forward $332 $-1 #
+coedge $1376 $503 $502 $500 $807 reversed $226 $-1 #
+edge $1377 $1378 -24 $1379 -0.999999999999999778 $500 $1380 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $502 #
+edge $1381 $1379 -4 $818 -2.000000000000000444 $802 $1382 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $503 #
+coedge $1383 $1374 $1384 $503 $812 forward $1385 $-1 #
+edge $1386 $819 2.000000000000000444 $1378 4 $811 $1387 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $504 #
+coedge $1388 $1389 $504 $1384 $1390 forward $816 $-1 #
+coedge $1391 $504 $1389 $1368 $1392 reversed $816 $-1 #
+loop $1393 $-1 $504 $798 #
+ptlist-eye-attrib $-1 $1394 $-1 $505 #
+vertex $1395 $1392 $1396 #
+vertex $1397 $1390 $1398 #
+straight-curve $-1 4 2 -0.999999999999999889 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $507 #
+face $1399 $1400 $840 $121 $-1 $1401 forward single #
+loop $1402 $-1 $1403 $507 #
+plane-surface $-1 10 0 -2.000000000000000444 1 -0 0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $508 #
+coedge $1404 $1405 $1406 $513 $833 forward $508 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $511 #
+coedge $1407 $1408 $511 $1406 $1409 forward $338 $-1 #
+coedge $1410 $511 $1408 $1411 $1412 reversed $338 $-1 #
+coedge $1413 $514 $513 $511 $831 reversed $230 $-1 #
+edge $1414 $1415 1 $1416 24 $511 $1417 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $513 #
+edge $1418 $1416 0 $842 2.000000000000000444 $826 $1419 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $514 #
+coedge $1420 $1411 $1421 $514 $836 forward $1422 $-1 #
+edge $1423 $843 -2.000000000000000444 $1415 0 $835 $1424 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $515 #
+coedge $1425 $1426 $515 $1421 $1427 forward $840 $-1 #
+coedge $1428 $515 $1426 $1405 $1429 forward $840 $-1 #
+loop $1430 $-1 $515 $822 #
+ptlist-eye-attrib $-1 $1431 $-1 $516 #
+vertex $1432 $516 $1433 #
+vertex $1434 $1427 $1435 #
+straight-curve $-1 4 2 -1.000000000000000222 -0 0 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $518 #
+face $1436 $1437 $864 $123 $-1 $1438 forward single #
+loop $1439 $-1 $1440 $518 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 6.092687330260005886e-17 -1 0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $519 #
+coedge $1441 $1442 $1443 $1444 $1445 forward $519 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $522 #
+coedge $1446 $1447 $522 $1443 $1448 reversed $344 $-1 #
+coedge $1449 $522 $1447 $524 $858 forward $344 $-1 #
+coedge $1450 $526 $1444 $522 $855 reversed $864 $-1 #
+edge $1451 $867 -2.5 $1452 -0.4999999999999995559 $522 $1453 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $524 #
+coedge $1454 $525 $524 $1455 $1456 forward $234 $-1 #
+edge $1457 $1458 0 $867 23 $853 $1459 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $525 #
+coedge $1460 $1461 $1440 $525 $861 reversed $847 $-1 #
+edge $1462 $1463 0 $866 23 $525 $1464 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $526 #
+coedge $1465 $1444 $526 $1440 $1466 reversed $864 $-1 #
+loop $1467 $-1 $526 $846 #
+ptlist-eye-attrib $-1 $1468 $-1 $527 #
+vertex $1469 $861 $1470 #
+vertex $1471 $858 $1472 #
+ellipse-curve $-1 10 -0.1000000000000000056 -25 0 0 1 0 4.099999999999999645 0 1 F -1.570796326794896558 F -0 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $529 #
+face $1473 $1474 $888 $125 $-1 $1475 forward single #
+loop $1476 $-1 $1477 $529 #
+plane-surface $-1 10.09999999999999964 -0.09999999999999976963 -2.000000000000000444 5.947623346206196809e-17 -1 0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $530 #
+coedge $1478 $1479 $1480 $1481 $1482 forward $530 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $533 #
+coedge $1483 $1484 $533 $1480 $1485 reversed $350 $-1 #
+coedge $1486 $533 $1484 $535 $882 forward $350 $-1 #
+coedge $1487 $537 $1481 $533 $879 reversed $888 $-1 #
+edge $1488 $891 -0.4999999999999995559 $1489 1.5 $533 $1490 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $535 #
+coedge $1491 $536 $535 $1492 $1493 forward $238 $-1 #
+edge $1494 $1495 0 $891 23 $877 $1496 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $536 #
+coedge $1497 $1498 $1477 $536 $885 reversed $871 $-1 #
+edge $1499 $1500 0 $890 23 $536 $1501 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $537 #
+coedge $1502 $1481 $537 $1477 $1503 reversed $888 $-1 #
+loop $1504 $-1 $537 $870 #
+ptlist-eye-attrib $-1 $1505 $-1 $538 #
+vertex $1506 $885 $1507 #
+vertex $1508 $882 $1509 #
+ellipse-curve $-1 10 -0.1000000000000000056 -25 0 0 1 0 2.099999999999999645 0 1 F -1.570796326794896558 F -0 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $540 #
+face $1510 $1511 $1512 $127 $-1 $1513 forward single #
+loop $1514 $-1 $548 $540 #
+plane-surface $-1 10.09999999999999964 -0.09999999999999976963 -2.000000000000000444 -1 -0 -0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $541 #
+coedge $1515 $1516 $1517 $546 $905 forward $541 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $544 #
+coedge $1518 $1519 $544 $1517 $1520 forward $356 $-1 #
+coedge $1521 $544 $1519 $1522 $1523 forward $356 $-1 #
+coedge $1524 $547 $546 $544 $903 reversed $242 $-1 #
+edge $1525 $1526 -24 $1527 -1.000000000000000222 $544 $1528 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $546 #
+edge $1529 $1527 -6.549999999999999822 $913 -4.549999999999999822 $898 $1530 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $547 #
+coedge $1531 $1522 $1532 $547 $908 forward $1533 $-1 #
+edge $1534 $914 4.549999999999999822 $1526 6.549999999999999822 $907 $1535 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $548 #
+coedge $1536 $1537 $548 $1532 $1538 forward $895 $-1 #
+coedge $1539 $548 $1537 $1516 $1540 reversed $895 $-1 #
+ptlist-eye-attrib $-1 $1541 $-1 $549 #
+vertex $1542 $1540 $1543 #
+vertex $1544 $1538 $1545 #
+straight-curve $-1 10.09999999999999964 -10 -1.000000000000000222 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $551 #
+face $1546 $1547 $1548 $129 $-1 $1549 forward single #
+loop $1550 $-1 $559 $551 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 -1 -0 -0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $552 #
+coedge $1551 $1552 $1553 $557 $928 forward $552 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $555 #
+coedge $1554 $1555 $555 $1553 $1556 forward $362 $-1 #
+coedge $1557 $555 $1555 $1558 $1559 forward $362 $-1 #
+coedge $1560 $558 $557 $555 $926 reversed $246 $-1 #
+edge $1561 $1562 -24 $1563 -1.000000000000000222 $555 $1564 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $557 #
+edge $1565 $1563 -7.549999999999999822 $936 -5.549999999999999822 $921 $1566 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $558 #
+coedge $1567 $1558 $1568 $558 $931 forward $1569 $-1 #
+edge $1570 $937 5.549999999999999822 $1562 7.549999999999999822 $930 $1571 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $559 #
+coedge $1572 $1573 $559 $1568 $1574 forward $918 $-1 #
+coedge $1575 $559 $1573 $1552 $1576 reversed $918 $-1 #
+ptlist-eye-attrib $-1 $1577 $-1 $560 #
+vertex $1578 $1576 $1579 #
+vertex $1580 $1574 $1581 #
+straight-curve $-1 12.09999999999999964 -10 -1.000000000000000222 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $562 #
+face $1582 $-1 $1583 $131 $-1 $1584 forward single #
+loop $1585 $-1 $1586 $562 #
+plane-surface $-1 0 2 -1.999999999999999778 -1 0 6.123233995736766036e-17 6.123233995736766036e-17 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $563 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $566 #
+coedge $1587 $1588 $566 $954 $1589 forward $368 $-1 #
+coedge $1590 $566 $1588 $1591 $1592 forward $368 $-1 #
+edge $1593 $957 0.785398163397448279 $1594 1.570796326794896558 $566 $1595 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $568 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $569 #
+coedge $1596 $1591 $1597 $569 $951 reversed $1583 $-1 #
+edge $1598 $1594 0 $956 2.000000000000000444 $950 $1599 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $570 #
+coedge $1600 $1601 $570 $1597 $1602 reversed $563 $-1 #
+coedge $1603 $570 $1601 $945 $1589 reversed $563 $-1 #
+ptlist-eye-attrib $-1 $1604 $-1 $571 #
+vertex $1605 $571 $1606 #
+vertex $1607 $1589 $1608 #
+straight-curve $-1 4 0.75 -0.75 -0 -0.7071067811865475727 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $573 #
+face $1609 $-1 $1610 $133 $-1 $1611 forward single #
+loop $1612 $-1 $1613 $573 #
+plane-surface $-1 0 2 -1.999999999999999778 -1 0 6.123233995736766036e-17 6.123233995736766036e-17 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $574 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $577 #
+coedge $1614 $1615 $577 $974 $1616 reversed $374 $-1 #
+coedge $1617 $577 $1615 $1618 $1619 reversed $374 $-1 #
+edge $1620 $977 2.000000000000000444 $1621 4 $577 $1622 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $579 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $580 #
+coedge $1623 $1618 $1624 $580 $971 reversed $1610 $-1 #
+edge $1625 $1621 -1.570796326794896558 $976 -0.785398163397448168 $970 $1626 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $581 #
+coedge $1627 $1628 $581 $1624 $1629 forward $574 $-1 #
+coedge $1630 $581 $1628 $965 $1616 forward $574 $-1 #
+ptlist-eye-attrib $-1 $1631 $-1 $582 #
+vertex $1632 $1629 $1633 #
+vertex $1634 $582 $1635 #
+straight-curve $-1 4 1.75 -2.25 0 -0.7071067811865475727 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $584 #
+face $1636 $-1 $1637 $135 $-1 $1638 forward single #
+loop $1639 $-1 $1640 $584 #
+plane-surface $-1 0 2 -1.999999999999999778 -1 0 6.123233995736766036e-17 6.123233995736766036e-17 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $585 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $588 #
+coedge $1641 $1642 $588 $994 $1643 reversed $380 $-1 #
+coedge $1644 $588 $1642 $1645 $1646 reversed $380 $-1 #
+edge $1647 $997 0.353553390593274286 $1648 2.353553390593273953 $588 $1649 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $590 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $591 #
+coedge $1650 $1645 $1651 $591 $991 reversed $1637 $-1 #
+edge $1652 $1648 -0.785398163397448168 $996 0.785398163397448279 $990 $1653 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $592 #
+coedge $1654 $1655 $592 $1651 $1656 forward $585 $-1 #
+coedge $1657 $592 $1655 $985 $1643 forward $585 $-1 #
+ptlist-eye-attrib $-1 $1658 $-1 $593 #
+vertex $1659 $1656 $1660 #
+vertex $1661 $593 $1662 #
+straight-curve $-1 4 0.75 -0.75 0 0.7071067811865475727 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $595 #
+face $1663 $1664 $1665 $137 $-1 $1666 forward single #
+loop $1667 $-1 $1668 $595 #
+plane-surface $-1 10 4 -2.000000000000000444 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $596 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $599 #
+coedge $1669 $1670 $599 $1015 $1671 reversed $386 $-1 #
+coedge $1672 $599 $1670 $1673 $1674 reversed $386 $-1 #
+edge $1675 $1018 2.000000000000000444 $1676 4 $599 $1677 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $601 #
+coedge $1678 $602 $601 $1668 $1679 forward $262 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $602 #
+coedge $1680 $1681 $1682 $602 $1012 reversed $1683 $-1 #
+edge $1684 $1685 -4 $1017 -2.000000000000000444 $1011 $1686 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $603 #
+coedge $1687 $1688 $603 $1682 $1689 reversed $596 $-1 #
+coedge $1690 $603 $1688 $1005 $1671 forward $596 $-1 #
+ptlist-eye-attrib $-1 $1691 $-1 $604 #
+vertex $1692 $604 $1693 #
+vertex $1694 $604 $1695 #
+straight-curve $-1 4 2 -0.999999999999999889 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $606 #
+face $1696 $1697 $1698 $139 $-1 $1699 forward single #
+loop $1700 $-1 $1701 $606 #
+plane-surface $-1 0 2.000000000000000444 -1.999999999999999778 -1 -0 -0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $607 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $610 #
+coedge $1702 $1703 $610 $1036 $1704 reversed $392 $-1 #
+coedge $1705 $610 $1703 $1706 $1707 forward $392 $-1 #
+edge $1708 $1039 -2.000000000000000444 $1709 0 $610 $1710 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $612 #
+coedge $1711 $613 $612 $1712 $1713 forward $266 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $613 #
+coedge $1714 $1715 $1716 $613 $1033 reversed $1717 $-1 #
+edge $1718 $1719 0 $1038 2.000000000000000444 $1032 $1720 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $614 #
+coedge $1721 $1722 $614 $1716 $1723 forward $607 $-1 #
+coedge $1724 $614 $1722 $1026 $1704 forward $607 $-1 #
+ptlist-eye-attrib $-1 $1725 $-1 $615 #
+vertex $1726 $1723 $1727 #
+vertex $1728 $615 $1729 #
+straight-curve $-1 4 2 -1.000000000000000222 -0 0 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $617 #
+face $1730 $-1 $1731 $141 $-1 $1732 forward single #
+loop $1733 $-1 $1050 $617 #
+plane-surface $-1 0 2 -2 0 0.7071067811865475727 0.7071067811865475727 1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $618 #
+coedge $1734 $1060 $1059 $1048 $1735 forward $618 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $621 #
+coedge $1736 $1049 $621 $1046 $1735 reversed $398 $-1 #
+coedge $1737 $621 $1048 $1738 $1739 reversed $398 $-1 #
+coedge $1740 $1741 $1742 $621 $1051 forward $1043 $-1 #
+edge $1743 $1744 -1.767766952966369098 $1745 0.232233047033631429 $1050 $1746 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $623 #
+coedge $1747 $1742 $1741 $623 $1054 reversed $1043 $-1 #
+edge $1748 $1063 3.437583758320029542e-16 $1749 2.000000000000000444 $1053 $1750 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $624 #
+coedge $1751 $1752 $1753 $624 $1057 reversed $1731 $-1 #
+edge $1754 $1749 0.785398163397448279 $1062 1.570796326794896558 $1056 $1755 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $625 #
+coedge $1756 $1046 $625 $1753 $1757 reversed $618 $-1 #
+coedge $1758 $625 $1046 $1742 $1759 forward $618 $-1 #
+ptlist-eye-attrib $-1 $1760 $-1 $626 #
+vertex $1761 $1757 $1762 #
+vertex $1763 $1759 $1764 #
+straight-curve $-1 10 1.5 -2.000000000000000444 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $628 #
+face $1765 $-1 $1766 $143 $-1 $1767 forward single #
+loop $1768 $-1 $1074 $628 #
+plane-surface $-1 0 2 -2 0 0.7071067811865475727 -0.7071067811865475727 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $629 #
+coedge $1769 $1084 $1083 $1072 $1770 forward $629 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $632 #
+coedge $1771 $1073 $632 $1070 $1770 reversed $404 $-1 #
+coedge $1772 $632 $1072 $1773 $1774 reversed $404 $-1 #
+coedge $1775 $1776 $1777 $632 $1075 forward $1067 $-1 #
+edge $1778 $1779 -2.353553390593273953 $1780 -0.353553390593274286 $1074 $1781 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $634 #
+coedge $1782 $1777 $1776 $634 $1078 forward $1067 $-1 #
+edge $1783 $1784 -1.272693617731296204e-16 $1087 2.000000000000000444 $1077 $1785 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $635 #
+coedge $1786 $1787 $1788 $635 $1081 reversed $1766 $-1 #
+edge $1789 $1784 0.4999999999999996669 $1086 2.5 $1080 $1790 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $636 #
+coedge $1791 $1070 $636 $1788 $1792 forward $629 $-1 #
+coedge $1793 $636 $1070 $1777 $1794 reversed $629 $-1 #
+ptlist-eye-attrib $-1 $1795 $-1 $637 #
+vertex $1796 $637 $1797 #
+vertex $1798 $1078 $1799 #
+ellipse-curve $-1 10 2 -2.000000000000000444 1 0 -6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $639 #
+face $1800 $-1 $1801 $145 $-1 $1802 forward single #
+loop $1803 $-1 $1098 $639 #
+plane-surface $-1 0 2 -2 0 0.7071067811865475727 0.7071067811865475727 1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $640 #
+coedge $1804 $1108 $1107 $1096 $1805 forward $640 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $643 #
+coedge $1806 $1097 $643 $1094 $1805 reversed $410 $-1 #
+coedge $1807 $643 $1096 $1808 $1809 reversed $410 $-1 #
+coedge $1810 $1811 $1812 $643 $1099 forward $1091 $-1 #
+edge $1813 $1814 -0.232233047033631429 $1815 1.767766952966369098 $1098 $1816 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $645 #
+coedge $1817 $1812 $1811 $645 $1102 forward $1091 $-1 #
+edge $1818 $1819 3.437583758320029542e-16 $1111 2.000000000000000444 $1101 $1820 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $646 #
+coedge $1821 $1822 $1823 $646 $1105 reversed $1801 $-1 #
+edge $1824 $1819 -1.272693617731296204e-16 $1110 2.000000000000000444 $1104 $1825 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $647 #
+coedge $1826 $1094 $647 $1823 $1827 forward $640 $-1 #
+coedge $1828 $647 $1094 $1812 $1829 reversed $640 $-1 #
+ptlist-eye-attrib $-1 $1830 $-1 $648 #
+vertex $1831 $648 $1832 #
+vertex $1833 $1829 $1834 #
+ellipse-curve $-1 10 2 -2.000000000000000444 1 0 -6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $650 #
+face $1835 $-1 $1836 $147 $-1 $1837 forward single #
+loop $1838 $-1 $658 $650 #
+torus-surface $-1 10 -0.1000000000000000888 -2.000000000000000444 -0 -0 -1 2.100000000000000089 2 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $651 #
+coedge $1839 $1840 $1841 $656 $1125 forward $651 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $654 #
+coedge $1842 $1121 $654 $1843 $1844 reversed $416 $-1 #
+coedge $1845 $654 $1120 $1846 $1847 reversed $416 $-1 #
+coedge $1848 $1841 $1840 $654 $1123 forward $651 $-1 #
+edge $1849 $1850 -1.5 $1851 0.4999999999999996669 $1122 $1852 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $656 #
+edge $1853 $1854 -0.5 $1133 1.5 $1118 $1855 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $657 #
+coedge $1856 $1857 $1858 $657 $1128 forward $1836 $-1 #
+edge $1859 $1134 -2.000000000000000888 $1854 -1.256073966947020133e-15 $1127 $1860 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $658 #
+coedge $1861 $1843 $658 $1858 $1862 reversed $1115 $-1 #
+coedge $1863 $658 $1843 $1840 $1864 forward $1115 $-1 #
+ptlist-eye-attrib $-1 $1865 $-1 $659 #
+vertex $1866 $1864 $1867 #
+vertex $1868 $1862 $1869 #
+ellipse-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 -5.947623346206196809e-17 1 6.123233995736766036e-17 7.283737893465489068e-33 -1.224646799147353207e-16 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $661 #
+face $1870 $-1 $1871 $149 $-1 $1872 forward single #
+loop $1873 $-1 $669 $661 #
+plane-surface $-1 10 3 -2.000000000000000444 -0 -0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $662 #
+coedge $1874 $1875 $1876 $667 $1148 forward $662 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $665 #
+coedge $1877 $1144 $665 $1878 $1879 reversed $422 $-1 #
+coedge $1880 $665 $1143 $1881 $1882 forward $422 $-1 #
+coedge $1883 $1876 $1875 $665 $1146 forward $662 $-1 #
+edge $1884 $1885 -1.570796326794896558 $1886 -0.785398163397448279 $1145 $1887 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $667 #
+edge $1888 $1889 0.7853981633974490562 $1156 1.570796326794896558 $1141 $1890 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $668 #
+coedge $1891 $1892 $1893 $668 $1151 forward $1871 $-1 #
+edge $1894 $1157 1.256073966947020133e-15 $1889 2.000000000000001776 $1150 $1895 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $669 #
+coedge $1896 $1878 $669 $1893 $1897 reversed $1138 $-1 #
+coedge $1898 $669 $1878 $1875 $1899 forward $1138 $-1 #
+ptlist-eye-attrib $-1 $1900 $-1 $670 #
+vertex $1901 $1899 $1902 #
+vertex $1903 $1897 $1904 #
+straight-curve $-1 11.59999999999999787 -0.09999999999999964473 -2.000000000000000444 -1 -6.092687330260005886e-17 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $672 #
+face $1905 $-1 $1906 $151 $-1 $1907 forward single #
+loop $1908 $-1 $680 $672 #
+cone-surface $-1 10 -0.1000000000000000056 -1.29289321881345276 -0 -0 -1 0 2.807106781186547106 0 1 I I -0.7071067811865475727 0.7071067811865475727 2.807106781186547106 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $673 #
+coedge $1909 $1910 $1911 $678 $1171 forward $673 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $676 #
+coedge $1912 $1167 $676 $1913 $1914 reversed $428 $-1 #
+coedge $1915 $676 $1166 $1916 $1917 forward $428 $-1 #
+coedge $1918 $1911 $1910 $676 $1169 forward $673 $-1 #
+edge $1919 $1920 -0.785398163397448279 $1921 0.785398163397448279 $1168 $1922 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $678 #
+edge $1923 $1924 -0.7853981633974478349 $1179 0.78539816339744839 $1164 $1925 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $679 #
+coedge $1926 $1927 $1928 $679 $1174 forward $1906 $-1 #
+edge $1929 $1180 1.256073966947020133e-15 $1924 2.000000000000000888 $1173 $1930 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $680 #
+coedge $1931 $1913 $680 $1928 $1932 reversed $1161 $-1 #
+coedge $1933 $680 $1913 $1910 $1934 forward $1161 $-1 #
+ptlist-eye-attrib $-1 $1935 $-1 $681 #
+vertex $1936 $1934 $1937 #
+vertex $1938 $1932 $1939 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 -0.7071067811865475727 -1.380542166881534628e-18 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $683 #
+face $1940 $-1 $1941 $153 $-1 $1942 forward single #
+loop $1943 $-1 $1944 $683 #
+plane-surface $-1 -1 -0.1000000000000000056 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $684 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $687 #
+coedge $1945 $1946 $687 $1197 $1947 reversed $434 $-1 #
+coedge $1948 $687 $1946 $1949 $1950 forward $434 $-1 #
+edge $1951 $1200 4.549999999999999822 $1952 6.549999999999999822 $687 $1953 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $689 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $690 #
+coedge $1954 $1949 $1955 $690 $1194 reversed $1941 $-1 #
+edge $1956 $1952 -6.338656197958433935 $1199 -4.338656197958433935 $1193 $1957 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $691 #
+coedge $1958 $1959 $691 $1955 $1960 reversed $684 $-1 #
+coedge $1961 $691 $1959 $1188 $1947 forward $684 $-1 #
+ptlist-eye-attrib $-1 $1962 $-1 $692 #
+vertex $1963 $692 $1964 #
+vertex $1965 $692 $1966 #
+ellipse-curve $-1 12.09999999999999964 -10 -2.000000000000000444 -0 -1 -0 7.283737893465489068e-33 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $694 #
+face $1967 $-1 $1968 $155 $-1 $1969 forward single #
+loop $1970 $-1 $1971 $694 #
+plane-surface $-1 -1 -0.1000000000000000056 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $695 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $698 #
+coedge $1972 $1973 $698 $1217 $1974 reversed $440 $-1 #
+coedge $1975 $698 $1973 $1976 $1977 forward $440 $-1 #
+edge $1978 $1220 -1.570796326794896558 $1979 -0.7853981633974490562 $698 $1980 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $700 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $701 #
+coedge $1981 $1976 $1982 $701 $1214 reversed $1968 $-1 #
+edge $1983 $1979 -5.9244426355853399 $1219 -3.924442635585339012 $1213 $1984 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $702 #
+coedge $1985 $1986 $702 $1982 $1987 reversed $695 $-1 #
+coedge $1988 $702 $1986 $1208 $1974 forward $695 $-1 #
+ptlist-eye-attrib $-1 $1989 $-1 $703 #
+vertex $1990 $703 $1991 #
+vertex $1992 $703 $1993 #
+straight-curve $-1 6.549999999999999822 -10 -2.000000000000000444 1 -0 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $705 #
+face $1994 $-1 $1995 $157 $-1 $1996 forward single #
+loop $1997 $-1 $1998 $705 #
+plane-surface $-1 -1 -0.1000000000000000056 0 0 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $706 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $709 #
+coedge $1999 $2000 $709 $1237 $2001 reversed $446 $-1 #
+coedge $2002 $709 $2000 $2003 $2004 forward $446 $-1 #
+edge $2005 $1240 -0.78539816339744839 $2006 0.7853981633974478349 $709 $2007 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $711 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $712 #
+coedge $2008 $2003 $2009 $712 $1234 reversed $1995 $-1 #
+edge $2010 $2006 3.338656197958434824 $1239 5.338656197958434824 $1233 $2011 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $713 #
+coedge $2012 $2013 $713 $2009 $2014 reversed $706 $-1 #
+coedge $2015 $713 $2013 $1228 $2001 forward $706 $-1 #
+ptlist-eye-attrib $-1 $2016 $-1 $714 #
+vertex $2017 $714 $2018 #
+vertex $2019 $714 $2020 #
+straight-curve $-1 10.0321067811865472 -10 -4.067893218813452449 0.7071067811865475727 -0 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $716 #
+face $2021 $2022 $2023 $159 $-1 $2024 forward single #
+loop $2025 $-1 $2026 $716 #
+plane-surface $-1 12.09999999999999964 -50 -2.000000000000000444 1 0 0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $717 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $720 #
+coedge $2027 $2028 $720 $1258 $2029 reversed $452 $-1 #
+coedge $2030 $720 $2028 $2031 $2032 reversed $452 $-1 #
+edge $2033 $1261 4.549999999999999822 $2034 6.549999999999999822 $720 $2035 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $722 #
+coedge $2036 $723 $722 $2026 $2037 forward $306 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $723 #
+coedge $2038 $2039 $2040 $723 $1255 reversed $2041 $-1 #
+edge $2042 $2043 -6.549999999999999822 $1260 -4.549999999999999822 $1254 $2044 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $724 #
+coedge $2045 $2046 $724 $2040 $2047 reversed $717 $-1 #
+coedge $2048 $724 $2046 $1248 $2029 forward $717 $-1 #
+ptlist-eye-attrib $-1 $2049 $-1 $725 #
+vertex $2050 $725 $2051 #
+vertex $2052 $725 $2053 #
+straight-curve $-1 10.09999999999999964 -10 -1.000000000000000222 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $727 #
+face $2054 $2055 $2056 $161 $-1 $2057 forward single #
+loop $2058 $-1 $2059 $727 #
+plane-surface $-1 14.09999999999999964 -50 -2.000000000000000444 1 0 0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $728 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $731 #
+coedge $2060 $2061 $731 $1279 $2062 reversed $458 $-1 #
+coedge $2063 $731 $2061 $2064 $2065 reversed $458 $-1 #
+edge $2066 $1282 5.549999999999999822 $2067 7.549999999999999822 $731 $2068 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $733 #
+coedge $2069 $734 $733 $2059 $2070 forward $310 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $734 #
+coedge $2071 $2072 $2073 $734 $1276 reversed $2074 $-1 #
+edge $2075 $2076 -7.549999999999999822 $1281 -5.549999999999999822 $1275 $2077 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $735 #
+coedge $2078 $2079 $735 $2073 $2080 reversed $728 $-1 #
+coedge $2081 $735 $2079 $1269 $2062 forward $728 $-1 #
+ptlist-eye-attrib $-1 $2082 $-1 $736 #
+vertex $2083 $736 $2084 #
+vertex $2085 $736 $2086 #
+straight-curve $-1 12.09999999999999964 -10 -1.000000000000000222 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $738 #
+loop $2087 $-1 $2088 $738 #
+plane-surface $-1 12.09999999999999964 -50 -2.000000000000000444 5.947623346206196809e-17 -1 -6.123233995736766036e-17 -3.641868946732744534e-33 6.123233995736766036e-17 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $739 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $743 #
+coedge $2089 $744 $743 $2090 $2091 forward $314 $-1 #
+edge $2092 $754 9.900000000000000355 $2093 49.89999999999999858 $743 $2094 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $744 #
+coedge $2095 $2096 $748 $744 $1293 forward $739 $-1 #
+edge $2097 $1295 9.900000000000000355 $2098 49.89999999999999858 $1292 $2099 forward 7 unknown #
+ptlist-eye-attrib $-1 $2100 $-1 $745 #
+vertex $2101 $1293 $2102 #
+straight-curve $-1 7.61789321881345316 -10 2.482106781186547817 -0.7071067811865475727 0 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $748 #
+coedge $2103 $748 $2096 $751 $1303 reversed $739 $-1 #
+ptlist-eye-attrib $-1 $2104 $-1 $749 #
+straight-curve $-1 5.549999999999999822 -10 -2.000000000000000444 1 -0 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $751 #
+coedge $2105 $752 $751 $2088 $2106 forward $464 $-1 #
+edge $2107 $755 9.900000000000000355 $2108 49.89999999999999858 $751 $2109 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $752 #
+cubit_owner-snl-attrib $-1 $-1 $753 $472 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $754 #
+point $-1 10.68578643762690561 -10 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $755 #
+point $-1 10.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $758 #
+loop $2110 $-1 $2111 $758 #
+plane-surface $-1 12.09999999999999787 -50 -2.000000000000000444 6.092687330260005886e-17 -1 -6.123233995736766036e-17 -3.730695018604274838e-33 6.123233995736766036e-17 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $759 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $763 #
+coedge $2112 $764 $763 $2113 $2114 forward $320 $-1 #
+edge $2115 $774 9.900000000000000355 $2116 49.89999999999999858 $763 $2117 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $764 #
+coedge $2118 $2119 $768 $764 $1319 forward $759 $-1 #
+edge $2120 $1321 9.900000000000000355 $2121 49.89999999999999858 $1318 $2122 forward 7 unknown #
+ptlist-eye-attrib $-1 $2123 $-1 $765 #
+vertex $2124 $1319 $2125 #
+straight-curve $-1 9.324999999999999289 -10 -4.775000000000000355 -0.7071067811865475727 0 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $768 #
+coedge $2126 $768 $2119 $771 $1329 reversed $759 $-1 #
+ptlist-eye-attrib $-1 $2127 $-1 $769 #
+ellipse-curve $-1 12.09999999999999787 -10 -2.000000000000000444 -0 -1 -0 7.461390037208549677e-33 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $771 #
+coedge $2128 $772 $771 $2111 $2129 forward $475 $-1 #
+edge $2130 $775 9.900000000000000355 $2131 49.89999999999999858 $771 $2132 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $772 #
+cubit_owner-snl-attrib $-1 $-1 $773 $483 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $774 #
+point $-1 12.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $775 #
+point $-1 14.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $778 #
+loop $2133 $-1 $2134 $778 #
+plane-surface $-1 12.09999999999999964 -50 -2.000000000000000444 6.318472141319946874e-17 -1 -6.123233995736766036e-17 -3.868948341684597582e-33 6.123233995736766036e-17 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $779 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $783 #
+coedge $2135 $784 $783 $2136 $2137 forward $326 $-1 #
+edge $2138 $794 9.900000000000000355 $2139 49.89999999999999858 $783 $2140 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $784 #
+coedge $2141 $2142 $788 $784 $1345 forward $779 $-1 #
+edge $2143 $1347 9.900000000000000355 $2144 49.89999999999999858 $1344 $2145 forward 7 unknown #
+ptlist-eye-attrib $-1 $2146 $-1 $785 #
+vertex $2147 $1345 $2148 #
+straight-curve $-1 8.324999999999999289 -10 1.774999999999999689 0.7071067811865475727 0 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $788 #
+coedge $2149 $788 $2142 $791 $1355 reversed $779 $-1 #
+ptlist-eye-attrib $-1 $2150 $-1 $789 #
+ellipse-curve $-1 12.09999999999999964 -10 -2.000000000000000444 -0 -1 -0 7.737896683369195163e-33 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $791 #
+coedge $2151 $792 $791 $2134 $2152 forward $486 $-1 #
+edge $2153 $795 9.900000000000000355 $2154 49.89999999999999858 $791 $2155 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $792 #
+cubit_owner-snl-attrib $-1 $-1 $793 $494 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $794 #
+point $-1 12.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $795 #
+point $-1 13.51421356237309546 -10 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $798 #
+face $2156 $-1 $1385 $119 $-1 $2157 forward single #
+plane-surface $-1 0 2.000000000000000444 -1.999999999999999778 -6.123233995736766036e-17 -1 -0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $799 #
+coedge $2158 $2159 $2160 $2161 $2162 forward $799 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $802 #
+coedge $2163 $2164 $802 $815 $1392 forward $497 $-1 #
+coedge $2165 $802 $2164 $804 $1372 forward $497 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $804 #
+coedge $2166 $805 $804 $2159 $2167 forward $332 $-1 #
+edge $2168 $2169 -5 $1379 1 $804 $2170 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $805 #
+coedge $2171 $2161 $811 $805 $1375 reversed $1385 $-1 #
+edge $2172 $2173 -5 $1378 1 $805 $2174 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $806 #
+ptlist-eye-attrib $-1 $2175 $-1 $807 #
+vertex $2176 $812 $2177 #
+vertex $2178 $809 $2179 #
+straight-curve $-1 4 4 -1.000000000000000222 -0 0 1 I I #
+ptlist-eye-attrib $-1 $2180 $-1 $809 #
+straight-curve $-1 4 0 -2 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $811 #
+coedge $2181 $811 $2161 $814 $1390 reversed $1385 $-1 #
+loop $2182 $-1 $811 $1363 #
+ptlist-eye-attrib $-1 $2183 $-1 $812 #
+straight-curve $-1 4 0 -25 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $814 #
+coedge $2184 $815 $814 $2160 $2185 reversed $816 $-1 #
+edge $2186 $819 1.5 $2187 7.5 $814 $2188 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $815 #
+edge $2189 $818 1.5 $2190 7.5 $815 $2191 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $816 #
+cubit_owner-snl-attrib $-1 $-1 $817 $505 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $818 #
+point $-1 4 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $819 #
+point $-1 4 2.000000000000000444 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $822 #
+face $2192 $-1 $1422 $121 $-1 $2193 reversed single #
+plane-surface $-1 10 1.999999999999999556 -2.000000000000000444 6.123233995736766036e-17 1 0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $823 #
+coedge $2194 $2195 $2196 $2197 $2198 forward $823 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $826 #
+coedge $2199 $2197 $826 $839 $1429 reversed $508 $-1 #
+coedge $2200 $826 $2197 $828 $1409 reversed $508 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $828 #
+coedge $2201 $829 $828 $2196 $2202 reversed $338 $-1 #
+edge $2203 $1416 -1 $2204 5 $828 $2205 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $829 #
+coedge $2206 $2207 $835 $829 $1412 forward $1422 $-1 #
+edge $2208 $1415 -1 $2209 5 $829 $2210 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $830 #
+ptlist-eye-attrib $-1 $2211 $-1 $831 #
+vertex $2212 $1412 $2213 #
+vertex $2214 $1409 $2215 #
+straight-curve $-1 4 0 -0.999999999999999889 0 0 -1 I I #
+ptlist-eye-attrib $-1 $2216 $-1 $833 #
+straight-curve $-1 4 0 -25 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $835 #
+coedge $2217 $835 $2207 $838 $1427 reversed $1422 $-1 #
+loop $2218 $-1 $835 $1400 #
+ptlist-eye-attrib $-1 $2219 $-1 $836 #
+straight-curve $-1 4 0 -2 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $838 #
+coedge $2220 $839 $838 $2195 $2221 forward $840 $-1 #
+edge $2222 $843 1.5 $2223 7.5 $838 $2224 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $839 #
+edge $2225 $2226 -7.5 $842 -1.5 $839 $2227 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $840 #
+cubit_owner-snl-attrib $-1 $-1 $841 $516 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $842 #
+point $-1 4 2.000000000000000444 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $843 #
+point $-1 4 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $846 #
+face $2228 $-1 $2229 $123 $-1 $2230 reversed single #
+plane-surface $-1 10 3 -25 -0 -0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $847 #
+coedge $2231 $860 $2232 $863 $1466 forward $847 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $850 #
+coedge $2233 $2234 $850 $2232 $2235 reversed $519 $-1 #
+coedge $2236 $850 $2234 $852 $1448 forward $519 $-1 #
+coedge $2237 $854 $863 $850 $1445 reversed $864 $-1 #
+edge $2238 $1452 0 $2239 1.570796326794896558 $850 $2240 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $852 #
+coedge $2241 $853 $852 $2242 $2243 forward $344 $-1 #
+edge $2244 $2245 0 $1452 23 $1443 $2246 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $853 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $854 #
+ptlist-eye-attrib $-1 $2247 $-1 $855 #
+vertex $2248 $1448 $2249 #
+straight-curve $-1 10 1.5 -25 -0 -1 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $857 #
+coedge $2250 $2242 $2251 $857 $1456 reversed $2229 $-1 #
+edge $2252 $1458 0 $1463 1.570796326794896558 $857 $2253 forward 7 unknown #
+ptlist-eye-attrib $-1 $2254 $-1 $858 #
+vertex $2255 $2243 $2256 #
+straight-curve $-1 10 4 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $860 #
+coedge $2257 $2232 $860 $2251 $2258 forward $847 $-1 #
+ptlist-eye-attrib $-1 $2259 $-1 $861 #
+vertex $2260 $2258 $2261 #
+straight-curve $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $863 #
+edge $2262 $2239 0.5000000000000017764 $866 2.500000000000001776 $1440 $2263 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $864 #
+cubit_owner-snl-attrib $-1 $-1 $865 $527 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $866 #
+point $-1 14.09999999999999964 -0.09999999999999953371 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $867 #
+point $-1 10 4 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $870 #
+face $2264 $-1 $2265 $125 $-1 $2266 reversed single #
+plane-surface $-1 10 0.999999999999999778 -25 -0 -0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $871 #
+coedge $2267 $884 $2268 $887 $1503 forward $871 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $874 #
+coedge $2269 $2270 $874 $2268 $2271 reversed $530 $-1 #
+coedge $2272 $874 $2270 $876 $1485 forward $530 $-1 #
+coedge $2273 $878 $887 $874 $1482 reversed $888 $-1 #
+edge $2274 $1489 0 $2275 1.570796326794894338 $874 $2276 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $876 #
+coedge $2277 $877 $876 $2278 $2279 forward $350 $-1 #
+edge $2280 $2281 0 $1489 23 $1480 $2282 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $877 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $878 #
+ptlist-eye-attrib $-1 $2283 $-1 $879 #
+vertex $2284 $1485 $2285 #
+straight-curve $-1 10 1.5 -25 -0 -1 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $881 #
+coedge $2286 $2278 $2287 $881 $1493 reversed $2265 $-1 #
+edge $2288 $1495 0 $1500 1.570796326794896558 $881 $2289 forward 7 unknown #
+ptlist-eye-attrib $-1 $2290 $-1 $882 #
+vertex $2291 $2279 $2292 #
+straight-curve $-1 10 1.999999999999999556 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $884 #
+coedge $2293 $2268 $884 $2287 $2294 forward $871 $-1 #
+ptlist-eye-attrib $-1 $2295 $-1 $885 #
+vertex $2296 $2294 $2297 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $887 #
+edge $2298 $2275 -1.5 $890 0.5 $1477 $2299 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $888 #
+cubit_owner-snl-attrib $-1 $-1 $889 $538 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $890 #
+point $-1 12.09999999999999964 -0.09999999999999964473 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $891 #
+point $-1 10 1.999999999999999556 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $894 #
+face $2300 $-1 $1533 $127 $-1 $2301 forward single #
+loop $2302 $-1 $2303 $894 #
+plane-surface $-1 10.09999999999999964 -50 -2.000000000000000444 5.947623346206196809e-17 -1 0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $895 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $898 #
+coedge $2304 $2305 $898 $911 $1540 forward $541 $-1 #
+coedge $2306 $898 $2305 $900 $1520 reversed $541 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $900 #
+coedge $2307 $901 $900 $2308 $2309 forward $356 $-1 #
+edge $2310 $1527 9.900000000000000355 $2311 49.89999999999999858 $900 $2312 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $901 #
+coedge $2313 $2314 $907 $901 $1523 reversed $1533 $-1 #
+edge $2315 $2316 -49.89999999999999858 $1526 -9.900000000000000355 $901 $2317 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $902 #
+ptlist-eye-attrib $-1 $2318 $-1 $903 #
+vertex $2319 $908 $2320 #
+vertex $2321 $1520 $2322 #
+straight-curve $-1 12.09999999999999964 -10 -1.000000000000000222 0 0 1 I I #
+ptlist-eye-attrib $-1 $2323 $-1 $905 #
+straight-curve $-1 5.549999999999999822 -10 -2.000000000000000444 -1 0 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $907 #
+coedge $2324 $907 $2314 $910 $1538 reversed $1533 $-1 #
+loop $2325 $-1 $907 $1511 #
+ptlist-eye-attrib $-1 $2326 $-1 $908 #
+straight-curve $-1 5.549999999999999822 -10 -25 1 -0 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $910 #
+coedge $2327 $911 $910 $2328 $2329 reversed $895 $-1 #
+edge $2330 $914 9.900000000000000355 $2331 49.89999999999999858 $910 $2332 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $911 #
+edge $2333 $913 9.900000000000000355 $2334 49.89999999999999858 $911 $2335 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $912 $549 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $913 #
+point $-1 10.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $914 #
+point $-1 10.09999999999999964 -10 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $917 #
+face $2336 $-1 $1569 $129 $-1 $2337 forward single #
+loop $2338 $-1 $2339 $917 #
+plane-surface $-1 12.09999999999999964 -50 -2.000000000000000444 6.092687330260005886e-17 -1 0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $918 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $921 #
+coedge $2340 $2341 $921 $934 $1576 forward $552 $-1 #
+coedge $2342 $921 $2341 $923 $1556 reversed $552 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $923 #
+coedge $2343 $924 $923 $2344 $2345 forward $362 $-1 #
+edge $2346 $1563 9.900000000000000355 $2347 49.89999999999999858 $923 $2348 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $924 #
+coedge $2349 $2350 $930 $924 $1559 reversed $1569 $-1 #
+edge $2351 $2352 -49.89999999999999858 $1562 -9.900000000000000355 $924 $2353 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $925 #
+ptlist-eye-attrib $-1 $2354 $-1 $926 #
+vertex $2355 $931 $2356 #
+vertex $2357 $1556 $2358 #
+straight-curve $-1 14.09999999999999964 -10 -1.000000000000000222 0 0 1 I I #
+ptlist-eye-attrib $-1 $2359 $-1 $928 #
+straight-curve $-1 6.549999999999999822 -10 -2.000000000000000444 -1 0 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $930 #
+coedge $2360 $930 $2350 $933 $1574 reversed $1569 $-1 #
+loop $2361 $-1 $930 $1547 #
+ptlist-eye-attrib $-1 $2362 $-1 $931 #
+straight-curve $-1 6.549999999999999822 -10 -25 1 -0 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $933 #
+coedge $2363 $934 $933 $2364 $2365 reversed $918 $-1 #
+edge $2366 $937 9.900000000000000355 $2367 49.89999999999999858 $933 $2368 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $934 #
+edge $2369 $936 9.900000000000000355 $2370 49.89999999999999858 $934 $2371 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $935 $560 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $936 #
+point $-1 12.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $937 #
+point $-1 12.09999999999999964 -10 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $940 #
+loop $2372 $-1 $950 $940 #
+plane-surface $-1 5 1 -2 -6.123233995736766036e-17 0 -1 -1 0 6.123233995736766036e-17 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $941 #
+coedge $2373 $2374 $2375 $1601 $2376 forward $941 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $945 #
+coedge $2377 $946 $945 $2375 $2378 reversed $368 $-1 #
+edge $2379 $957 1 $2380 5 $945 $2381 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $946 #
+coedge $2382 $2383 $950 $946 $1592 reversed $1583 $-1 #
+edge $2384 $2385 -5 $1594 -1 $946 $2386 forward 7 unknown #
+ptlist-eye-attrib $-1 $2387 $-1 $947 #
+vertex $2388 $951 $2389 #
+ellipse-curve $-1 4 2 -2 1 -0 0 1.224646799147353207e-16 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $950 #
+coedge $2390 $950 $2383 $953 $1602 forward $1583 $-1 #
+ptlist-eye-attrib $-1 $2391 $-1 $951 #
+straight-curve $-1 4 0 -2 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $953 #
+coedge $2392 $954 $953 $1586 $2376 reversed $563 $-1 #
+edge $2393 $2394 -2.5 $956 1.5 $1597 $2395 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $954 #
+cubit_owner-snl-attrib $-1 $-1 $955 $571 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $956 #
+point $-1 4 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $957 #
+point $-1 4 0.5857864376269048545 -0.5857864376269047435 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $960 #
+loop $2396 $-1 $970 $960 #
+cone-surface $-1 5 2 -2 -1 0 6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I 0 1 2 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $961 #
+coedge $2397 $2398 $2399 $1628 $2400 reversed $961 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $965 #
+coedge $2401 $966 $965 $2399 $2402 reversed $374 $-1 #
+edge $2403 $2404 -2.5 $977 1.5 $965 $2405 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $966 #
+coedge $2406 $2407 $970 $966 $1619 forward $1610 $-1 #
+edge $2408 $1621 1 $2409 5 $1618 $2410 forward 7 unknown #
+ptlist-eye-attrib $-1 $2411 $-1 $967 #
+vertex $2412 $1619 $2413 #
+straight-curve $-1 4 0 -2 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $970 #
+coedge $2414 $970 $2407 $973 $1629 reversed $1610 $-1 #
+ptlist-eye-attrib $-1 $2415 $-1 $971 #
+ellipse-curve $-1 4 2 -2 1 -0 0 1.224646799147353207e-16 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $973 #
+coedge $2416 $974 $973 $1613 $2400 forward $574 $-1 #
+edge $2417 $976 1 $2418 5 $1624 $2419 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $974 #
+cubit_owner-snl-attrib $-1 $-1 $975 $582 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $976 #
+point $-1 4 3.414213562373094923 -0.5857864376269047435 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $977 #
+point $-1 4 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $980 #
+loop $2420 $-1 $990 $980 #
+cone-surface $-1 5 2 -2 -1 0 6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I 0 1 2 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $981 #
+coedge $2421 $2422 $2423 $1655 $2424 reversed $981 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $985 #
+coedge $2425 $986 $985 $2423 $2426 reversed $380 $-1 #
+edge $2427 $2428 -2.5 $997 1.5 $985 $2429 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $986 #
+coedge $2430 $2431 $990 $986 $1646 forward $1637 $-1 #
+edge $2432 $1648 1 $2433 5 $1645 $2434 forward 7 unknown #
+ptlist-eye-attrib $-1 $2435 $-1 $987 #
+vertex $2436 $1646 $2437 #
+straight-curve $-1 4 1.75 -2.25 0 0.7071067811865475727 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $990 #
+coedge $2438 $990 $2431 $993 $1656 reversed $1637 $-1 #
+ptlist-eye-attrib $-1 $2439 $-1 $991 #
+ellipse-curve $-1 4 2 -2 1 -0 0 1.224646799147353207e-16 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $993 #
+coedge $2440 $994 $993 $1640 $2424 forward $585 $-1 #
+edge $2441 $996 1 $2442 5 $1651 $2443 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $994 #
+cubit_owner-snl-attrib $-1 $-1 $995 $593 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $996 #
+point $-1 4 0.5857864376269048545 -0.5857864376269047435 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $997 #
+point $-1 4 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1000 #
+face $2444 $-1 $1683 $137 $-1 $2445 reversed single #
+loop $2446 $-1 $2447 $1000 #
+plane-surface $-1 0 4 -1.999999999999999778 -1 -0 -0 0 0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1001 #
+coedge $2448 $1673 $2449 $1009 $1679 reversed $1001 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1005 #
+coedge $2450 $1006 $1005 $2447 $2451 reversed $386 $-1 #
+edge $2452 $2453 -2.5 $1018 1.5 $1015 $2454 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1006 #
+coedge $2455 $2456 $1668 $1006 $1674 forward $1001 $-1 #
+edge $2457 $1676 1 $2458 5 $1673 $2459 forward 7 unknown #
+ptlist-eye-attrib $-1 $2460 $-1 $1007 #
+vertex $2461 $1674 $2462 #
+straight-curve $-1 4 0 -25 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1009 #
+edge $2463 $1676 -24 $1685 -0.999999999999999778 $1668 $2464 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1011 #
+coedge $2465 $2466 $1011 $2449 $2467 forward $1683 $-1 #
+coedge $2468 $1011 $2466 $1014 $1689 forward $1683 $-1 #
+loop $2469 $-1 $1011 $1664 #
+ptlist-eye-attrib $-1 $2470 $-1 $1012 #
+vertex $2471 $2467 $2472 #
+straight-curve $-1 4 0 -2 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1014 #
+coedge $2473 $1015 $1014 $2474 $2475 forward $596 $-1 #
+edge $2476 $2477 -2.5 $1017 1.5 $1014 $2478 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1015 #
+cubit_owner-snl-attrib $-1 $-1 $1016 $604 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1017 #
+point $-1 4 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1018 #
+point $-1 4 2.000000000000000444 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1021 #
+face $2479 $-1 $1717 $139 $-1 $2480 forward single #
+loop $2481 $-1 $1712 $1021 #
+plane-surface $-1 0 0 -1.999999999999999778 0 -1 0 0 0 -1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1022 #
+coedge $2482 $2483 $2484 $2485 $2486 forward $1022 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1026 #
+coedge $2487 $1027 $1026 $2488 $2489 forward $392 $-1 #
+edge $2490 $2491 -2.5 $1039 1.5 $1036 $2492 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1027 #
+coedge $2493 $2494 $1712 $1027 $1707 reversed $1698 $-1 #
+edge $2495 $2496 -5 $1709 -1 $1706 $2497 forward 7 unknown #
+ptlist-eye-attrib $-1 $2498 $-1 $1028 #
+vertex $2499 $1028 $2500 #
+straight-curve $-1 4 0 -2 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1030 #
+coedge $2501 $1706 $2502 $1030 $1713 reversed $1698 $-1 #
+edge $2503 $1709 1 $1719 24 $1712 $2504 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1032 #
+coedge $2505 $2485 $1032 $2502 $2506 reversed $1717 $-1 #
+coedge $2507 $1032 $2485 $1035 $1723 reversed $1717 $-1 #
+loop $2508 $-1 $1032 $1697 #
+ptlist-eye-attrib $-1 $2509 $-1 $1033 #
+vertex $2510 $1033 $2511 #
+straight-curve $-1 4 0 -25 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1035 #
+coedge $2512 $1036 $1035 $2484 $2513 reversed $607 $-1 #
+edge $2514 $1038 -1.5 $2515 2.5 $1035 $2516 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1036 #
+cubit_owner-snl-attrib $-1 $-1 $1037 $615 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1038 #
+point $-1 4 2.000000000000000444 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1039 #
+point $-1 4 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1042 #
+loop $2517 $-1 $1738 $1042 #
+cone-surface $-1 5 2 -2 -1 0 6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I 0 1 2 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1043 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1046 #
+edge $2518 $2519 0 $1744 2.000000000000000444 $1046 $2520 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1048 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1049 #
+coedge $2521 $1753 $1752 $1049 $1739 forward $1731 $-1 #
+edge $2522 $1745 0.785398163397448279 $2519 1.570796326794896558 $1738 $2523 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1050 #
+coedge $2524 $1053 $1050 $1752 $2525 reversed $1043 $-1 #
+coedge $2526 $1050 $1053 $1060 $1759 reversed $1043 $-1 #
+ptlist-eye-attrib $-1 $2527 $-1 $1051 #
+vertex $2528 $1759 $2529 #
+vertex $2530 $1051 $2531 #
+straight-curve $-1 4 0.75 -0.75 -0 -0.7071067811865475727 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1053 #
+ptlist-eye-attrib $-1 $2532 $-1 $1054 #
+vertex $2533 $1057 $2534 #
+straight-curve $-1 10 2.000000000000000444 -2.000000000000000444 4.329780281177467045e-17 -0.7071067811865475727 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1056 #
+coedge $2535 $1738 $1056 $1741 $2525 forward $1731 $-1 #
+coedge $2536 $1056 $1738 $1059 $1757 forward $1731 $-1 #
+ptlist-eye-attrib $-1 $2537 $-1 $1057 #
+ellipse-curve $-1 10 2 -2.000000000000000444 1 0 -6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1059 #
+edge $2538 $2519 -1 $1062 5 $1753 $2539 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1060 #
+edge $2540 $1744 1.5 $1063 7.5 $1060 $2541 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $1061 $626 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1062 #
+point $-1 10 0 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1063 #
+point $-1 10 1.999999999999999556 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1066 #
+loop $2542 $-1 $1773 $1066 #
+plane-surface $-1 5 1 -2 -6.123233995736766036e-17 0 -1 -1 0 6.123233995736766036e-17 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1067 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1070 #
+edge $2543 $2544 -1.570796326794896558 $1779 -0.785398163397448168 $1070 $2545 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1072 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1073 #
+coedge $2546 $1788 $1787 $1073 $1774 forward $1766 $-1 #
+edge $2547 $1780 2.000000000000000444 $2544 4 $1773 $2548 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1074 #
+coedge $2549 $1077 $1074 $1787 $2550 forward $1067 $-1 #
+coedge $2551 $1074 $1077 $1084 $1794 forward $1067 $-1 #
+ptlist-eye-attrib $-1 $2552 $-1 $1075 #
+vertex $2553 $1075 $2554 #
+vertex $2555 $2550 $2556 #
+straight-curve $-1 4 1.75 -2.25 0 -0.7071067811865475727 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1077 #
+ptlist-eye-attrib $-1 $2557 $-1 $1078 #
+vertex $2558 $1081 $2559 #
+straight-curve $-1 10 1.999999999999999778 -2.000000000000000444 4.329780281177467045e-17 0.7071067811865475727 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1080 #
+coedge $2560 $1773 $1080 $1776 $2550 reversed $1766 $-1 #
+coedge $2561 $1080 $1773 $1083 $1792 reversed $1766 $-1 #
+ptlist-eye-attrib $-1 $2562 $-1 $1081 #
+straight-curve $-1 10 1.5 -2.000000000000000444 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1083 #
+edge $2563 $1086 -5 $2544 1 $1083 $2564 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1084 #
+edge $2565 $1087 -5 $1779 1 $1084 $2566 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $1085 $637 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1086 #
+point $-1 10 4 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1087 #
+point $-1 10 3.414213562373094923 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1090 #
+loop $2567 $-1 $1808 $1090 #
+plane-surface $-1 0 2 -2 0 0.7071067811865475727 -0.7071067811865475727 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1091 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1094 #
+edge $2568 $2569 -0.785398163397448168 $1814 0.785398163397448279 $1094 $2570 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1096 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1097 #
+coedge $2571 $1823 $1822 $1097 $1809 forward $1801 $-1 #
+edge $2572 $1815 0.353553390593274286 $2569 2.353553390593273953 $1808 $2573 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1098 #
+coedge $2574 $1101 $1098 $1822 $2575 forward $1091 $-1 #
+coedge $2576 $1098 $1101 $1108 $1829 forward $1091 $-1 #
+ptlist-eye-attrib $-1 $2577 $-1 $1099 #
+vertex $2578 $1099 $2579 #
+vertex $2580 $2575 $2581 #
+straight-curve $-1 4 0.75 -0.75 0 0.7071067811865475727 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1101 #
+ptlist-eye-attrib $-1 $2582 $-1 $1102 #
+vertex $2583 $2575 $2584 #
+straight-curve $-1 10 2.000000000000000444 -2.000000000000000444 4.329780281177467045e-17 -0.7071067811865475727 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1104 #
+coedge $2585 $1808 $1104 $1811 $2575 reversed $1801 $-1 #
+coedge $2586 $1104 $1808 $1107 $1827 reversed $1801 $-1 #
+ptlist-eye-attrib $-1 $2587 $-1 $1105 #
+straight-curve $-1 10 1.999999999999999778 -2.000000000000000444 4.329780281177467045e-17 0.7071067811865475727 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1107 #
+edge $2588 $1110 -5 $2569 1 $1107 $2589 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1108 #
+edge $2590 $1111 -5 $1814 1 $1108 $2591 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $1109 $648 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1110 #
+point $-1 10 3.414213562373094923 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1111 #
+point $-1 10 0.5857864376269050766 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1114 #
+loop $2592 $-1 $1127 $1114 #
+cone-surface $-1 10 -0.1000000000000000056 -1.29289321881345276 -0 -0 -1 0 1.392893218813452405 0 1 I I 0.7071067811865475727 0.7071067811865475727 1.392893218813452405 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1115 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1118 #
+coedge $2593 $1122 $1118 $1131 $1864 reversed $651 $-1 #
+coedge $2594 $1118 $1122 $1857 $2595 forward $651 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1120 #
+coedge $2596 $1131 $1130 $1120 $1844 forward $1115 $-1 #
+edge $2597 $2598 0.785398163397448279 $1850 1.570796326794896558 $1843 $2599 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1121 #
+coedge $2600 $1858 $1857 $1121 $1847 forward $1836 $-1 #
+edge $2601 $1851 3.437583758320029542e-16 $2598 2.000000000000000444 $1846 $2602 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1122 #
+ptlist-eye-attrib $-1 $2603 $-1 $1123 #
+vertex $2604 $1123 $2605 #
+vertex $2606 $1123 $2607 #
+straight-curve $-1 10 1.5 -2.000000000000000444 0 1 0 I I #
+ptlist-eye-attrib $-1 $2608 $-1 $1125 #
+vertex $2609 $2595 $2610 #
+straight-curve $-1 11.59999999999999964 -0.09999999999999964473 -2.000000000000000444 -1 -5.947623346206196809e-17 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1127 #
+coedge $2611 $1846 $1127 $1841 $2595 reversed $1836 $-1 #
+coedge $2612 $1127 $1846 $1130 $1862 forward $1836 $-1 #
+ptlist-eye-attrib $-1 $2613 $-1 $1128 #
+straight-curve $-1 12.10000000000000142 -0.09999999999999964473 -2.000000000000000444 0.7071067811865475727 8.535385081223294926e-17 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1130 #
+edge $2614 $2598 0 $1134 1.570796326794896336 $1858 $2615 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1131 #
+edge $2616 $1850 0 $1133 1.570796326794894338 $1131 $2617 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $1132 $659 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1133 #
+point $-1 10.09999999999999964 -0.09999999999999976963 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1134 #
+point $-1 10.68578643762690561 -0.09999999999999982514 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1137 #
+loop $2618 $-1 $1150 $1137 #
+cone-surface $-1 10 -0.1000000000000000056 -1.29289321881345276 -0 -0 -1 0 2.807106781186547106 0 1 I I 0.7071067811865475727 -0.7071067811865475727 2.807106781186547106 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1138 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1141 #
+coedge $2619 $1145 $1141 $1154 $1899 reversed $662 $-1 #
+coedge $2620 $1141 $1145 $1892 $2621 forward $662 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1143 #
+coedge $2622 $1154 $1153 $1143 $1879 forward $1138 $-1 #
+edge $2623 $2624 0.4999999999999996669 $1885 2.5 $1878 $2625 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1144 #
+coedge $2626 $1893 $1892 $1144 $1882 reversed $1871 $-1 #
+edge $2627 $2624 -1.272693617731296204e-16 $1886 2.000000000000000444 $1881 $2628 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1145 #
+ptlist-eye-attrib $-1 $2629 $-1 $1146 #
+vertex $2630 $1146 $2631 #
+vertex $2632 $1882 $2633 #
+ellipse-curve $-1 10 2 -2.000000000000000444 1 0 -6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I #
+ptlist-eye-attrib $-1 $2634 $-1 $1148 #
+vertex $2635 $2621 $2636 #
+ellipse-curve $-1 12.09999999999999787 -0.09999999999999964473 -2.000000000000000444 -6.092687330260005886e-17 1 6.123233995736766036e-17 7.461390037208549677e-33 -1.224646799147353207e-16 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1150 #
+coedge $2637 $1881 $1150 $1876 $2621 reversed $1871 $-1 #
+coedge $2638 $1150 $1881 $1153 $1897 forward $1871 $-1 #
+ptlist-eye-attrib $-1 $2639 $-1 $1151 #
+straight-curve $-1 12.09999999999999787 -0.09999999999999964473 -2.000000000000000444 0.7071067811865475727 -2.159975430125421666e-19 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1153 #
+edge $2640 $2624 0 $1157 1.570796326794896558 $1893 $2641 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1154 #
+edge $2642 $1885 0 $1156 1.570796326794896558 $1154 $2643 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $1155 $670 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1156 #
+point $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1157 #
+point $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1160 #
+loop $2644 $-1 $1173 $1160 #
+cone-surface $-1 10 -0.1000000000000000056 -1.29289321881345276 -0 -0 -1 0 1.392893218813452405 0 1 I I -0.7071067811865475727 -0.7071067811865475727 1.392893218813452405 forward I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1161 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1164 #
+coedge $2645 $1168 $1164 $1177 $1934 reversed $673 $-1 #
+coedge $2646 $1164 $1168 $1927 $2647 forward $673 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1166 #
+coedge $2648 $1177 $1176 $1166 $1914 forward $1161 $-1 #
+edge $2649 $2650 -1.272693617731296204e-16 $1920 2.000000000000000444 $1913 $2651 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1167 #
+coedge $2652 $1928 $1927 $1167 $1917 reversed $1906 $-1 #
+edge $2653 $2650 3.437583758320029542e-16 $1921 2.000000000000000444 $1916 $2654 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1168 #
+ptlist-eye-attrib $-1 $2655 $-1 $1169 #
+vertex $2656 $1169 $2657 #
+vertex $2658 $1169 $2659 #
+ellipse-curve $-1 10 2 -2.000000000000000444 1 0 -6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I #
+ptlist-eye-attrib $-1 $2660 $-1 $1171 #
+vertex $2661 $2647 $2662 #
+ellipse-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 -6.318472141319946874e-17 1 6.123233995736766036e-17 7.737896683369195163e-33 -1.224646799147353207e-16 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1173 #
+coedge $2663 $1916 $1173 $1911 $2647 reversed $1906 $-1 #
+coedge $2664 $1173 $1916 $1176 $1932 forward $1906 $-1 #
+ptlist-eye-attrib $-1 $2665 $-1 $1174 #
+straight-curve $-1 12.10000000000000142 -0.09999999999999964473 -2.000000000000000444 -0.7071067811865475727 -8.79761477904308817e-17 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1176 #
+edge $2666 $2650 0 $1180 1.570796326794896558 $1928 $2667 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1177 #
+edge $2668 $1920 0 $1179 1.570796326794896558 $1177 $2669 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $1178 $681 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1179 #
+point $-1 13.51421356237309546 -0.09999999999999964473 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1180 #
+point $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1183 #
+loop $2670 $-1 $1193 $1183 #
+plane-surface $-1 10.68578643762690561 -0.09999999999999982514 -0.5857864376269050766 0.7071067811865475727 0 0.7071067811865475727 0.7071067811865475727 0 -0.7071067811865475727 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1184 #
+coedge $2671 $2672 $2673 $1959 $2674 forward $1184 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1188 #
+coedge $2675 $1189 $1188 $2673 $2676 reversed $434 $-1 #
+edge $2677 $2678 0 $1200 9.900000000000000355 $1197 $2679 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1189 #
+coedge $2680 $2681 $1193 $1189 $1950 reversed $1941 $-1 #
+edge $2682 $2683 0 $1952 9.900000000000000355 $1189 $2684 forward 7 unknown #
+ptlist-eye-attrib $-1 $2685 $-1 $1190 #
+vertex $2686 $1194 $2687 #
+straight-curve $-1 5.549999999999999822 -10 -2.000000000000000444 1 -0 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1193 #
+coedge $2688 $1193 $2681 $1196 $1960 forward $1941 $-1 #
+ptlist-eye-attrib $-1 $2689 $-1 $1194 #
+straight-curve $-1 7.61789321881345316 -10 2.482106781186547817 -0.7071067811865475727 0 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1196 #
+coedge $2690 $1197 $1196 $1944 $2674 reversed $684 $-1 #
+edge $2691 $2692 0 $1199 9.900000000000000355 $1955 $2693 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1197 #
+cubit_owner-snl-attrib $-1 $-1 $1198 $692 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1199 #
+point $-1 10.68578643762690561 -10 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1200 #
+point $-1 10.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1203 #
+loop $2694 $-1 $1213 $1203 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 -0.7071067811865475727 0 0.7071067811865475727 0.7071067811865475727 -0 0.7071067811865475727 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1204 #
+coedge $2695 $2696 $2697 $1986 $2698 forward $1204 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1208 #
+coedge $2699 $1209 $1208 $2697 $2700 reversed $440 $-1 #
+edge $2701 $2702 0 $1220 9.900000000000000355 $1217 $2703 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1209 #
+coedge $2704 $2705 $1213 $1209 $1977 reversed $1968 $-1 #
+edge $2706 $2707 0 $1979 9.900000000000000355 $1209 $2708 forward 7 unknown #
+ptlist-eye-attrib $-1 $2709 $-1 $1210 #
+vertex $2710 $1214 $2711 #
+ellipse-curve $-1 12.09999999999999787 -10 -2.000000000000000444 -0 -1 -0 7.461390037208549677e-33 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1213 #
+coedge $2712 $1213 $2705 $1216 $1987 forward $1968 $-1 #
+ptlist-eye-attrib $-1 $2713 $-1 $1214 #
+straight-curve $-1 9.324999999999999289 -10 -4.775000000000000355 -0.7071067811865475727 0 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1216 #
+coedge $2714 $1217 $1216 $1971 $2698 reversed $695 $-1 #
+edge $2715 $2716 0 $1219 9.900000000000000355 $1982 $2717 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1217 #
+cubit_owner-snl-attrib $-1 $-1 $1218 $703 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1219 #
+point $-1 12.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1220 #
+point $-1 14.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1223 #
+loop $2718 $-1 $1233 $1223 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 -0.7071067811865475727 -0 -0.7071067811865475727 -0.7071067811865475727 0 0.7071067811865475727 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1224 #
+coedge $2719 $2720 $2721 $2013 $2722 forward $1224 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1228 #
+coedge $2723 $1229 $1228 $2721 $2724 reversed $446 $-1 #
+edge $2725 $2726 0 $1240 9.900000000000000355 $1237 $2727 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1229 #
+coedge $2728 $2729 $1233 $1229 $2004 reversed $1995 $-1 #
+edge $2730 $2731 0 $2006 9.900000000000000355 $1229 $2732 forward 7 unknown #
+ptlist-eye-attrib $-1 $2733 $-1 $1230 #
+vertex $2734 $1234 $2735 #
+ellipse-curve $-1 12.09999999999999964 -10 -2.000000000000000444 -0 -1 -0 7.737896683369195163e-33 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1233 #
+coedge $2736 $1233 $2729 $1236 $2014 forward $1995 $-1 #
+ptlist-eye-attrib $-1 $2737 $-1 $1234 #
+straight-curve $-1 8.324999999999999289 -10 1.774999999999999689 0.7071067811865475727 0 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1236 #
+coedge $2738 $1237 $1236 $1998 $2722 reversed $706 $-1 #
+edge $2739 $2740 0 $1239 9.900000000000000355 $2009 $2741 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1237 #
+cubit_owner-snl-attrib $-1 $-1 $1238 $714 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1239 #
+point $-1 12.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1240 #
+point $-1 13.51421356237309546 -10 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1243 #
+face $2742 $-1 $2041 $159 $-1 $2743 reversed single #
+loop $2744 $-1 $2745 $1243 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 -5.947623346206196809e-17 1 0 0 -0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1244 #
+coedge $2746 $2031 $2747 $1252 $2037 reversed $1244 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1248 #
+coedge $2748 $1249 $1248 $2745 $2749 reversed $452 $-1 #
+edge $2750 $2751 0 $1261 9.900000000000000355 $1258 $2752 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1249 #
+coedge $2753 $2754 $2026 $1249 $2032 forward $1244 $-1 #
+edge $2755 $2034 -9.900000000000000355 $2756 0 $2031 $2757 forward 7 unknown #
+ptlist-eye-attrib $-1 $2758 $-1 $1250 #
+vertex $2759 $2032 $2760 #
+straight-curve $-1 5.549999999999999822 -10 -25 1 -0 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1252 #
+edge $2761 $2034 -24 $2043 -1.000000000000000222 $2026 $2762 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1254 #
+coedge $2763 $2764 $1254 $2747 $2765 reversed $2041 $-1 #
+coedge $2766 $1254 $2764 $1257 $2047 forward $2041 $-1 #
+loop $2767 $-1 $1254 $2022 #
+ptlist-eye-attrib $-1 $2768 $-1 $1255 #
+vertex $2769 $1255 $2770 #
+straight-curve $-1 5.549999999999999822 -10 -2.000000000000000444 -1 0 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1257 #
+coedge $2771 $1258 $1257 $2772 $2773 forward $717 $-1 #
+edge $2774 $2775 0 $1260 9.900000000000000355 $1257 $2776 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1258 #
+cubit_owner-snl-attrib $-1 $-1 $1259 $725 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1260 #
+point $-1 10.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1261 #
+point $-1 10.09999999999999964 -10 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1264 #
+face $2777 $-1 $2074 $161 $-1 $2778 reversed single #
+loop $2779 $-1 $2780 $1264 #
+plane-surface $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 -6.092687330260005886e-17 1 0 0 -0 1 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1265 #
+coedge $2781 $2064 $2782 $1273 $2070 reversed $1265 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1269 #
+coedge $2783 $1270 $1269 $2780 $2784 reversed $458 $-1 #
+edge $2785 $2786 0 $1282 9.900000000000000355 $1279 $2787 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1270 #
+coedge $2788 $2789 $2059 $1270 $2065 forward $1265 $-1 #
+edge $2790 $2067 -9.900000000000000355 $2791 0 $2064 $2792 forward 7 unknown #
+ptlist-eye-attrib $-1 $2793 $-1 $1271 #
+vertex $2794 $2065 $2795 #
+straight-curve $-1 6.549999999999999822 -10 -25 1 -0 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1273 #
+edge $2796 $2067 -24 $2076 -1.000000000000000222 $2059 $2797 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1275 #
+coedge $2798 $2799 $1275 $2782 $2800 reversed $2074 $-1 #
+coedge $2801 $1275 $2799 $1278 $2080 forward $2074 $-1 #
+loop $2802 $-1 $1275 $2055 #
+ptlist-eye-attrib $-1 $2803 $-1 $1276 #
+vertex $2804 $1276 $2805 #
+straight-curve $-1 6.549999999999999822 -10 -2.000000000000000444 -1 0 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1278 #
+coedge $2806 $1279 $1278 $2807 $2808 forward $728 $-1 #
+edge $2809 $2810 0 $1281 9.900000000000000355 $1278 $2811 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1279 #
+cubit_owner-snl-attrib $-1 $-1 $1280 $736 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1281 #
+point $-1 12.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1282 #
+point $-1 12.09999999999999964 -10 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1285 #
+coedge $2812 $2813 $2090 $1302 $2106 reversed $1285 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1289 #
+coedge $2814 $2088 $2813 $1289 $2091 reversed $1285 $-1 #
+edge $2815 $2093 -2.000000000000000888 $2098 -1.256073966947020133e-15 $1289 $2816 forward 7 unknown #
+ptlist-eye-attrib $-1 $2817 $-1 $1290 #
+vertex $2818 $1290 $2819 #
+straight-curve $-1 10.68578643762690561 -0.09999999999999982514 -0.5857864376269050766 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1292 #
+coedge $2820 $1298 $1292 $2813 $2821 forward $739 $-1 #
+ptlist-eye-attrib $-1 $2822 $-1 $1293 #
+vertex $2823 $1293 $2824 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $1294 $745 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1295 #
+point $-1 12.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1298 #
+cubit_owner-snl-attrib $-1 $-1 $1299 $749 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1302 #
+edge $2825 $2108 -1.57079632679489678 $2093 -0.7853981633974478349 $1302 $2826 forward 7 unknown #
+ptlist-eye-attrib $-1 $2827 $-1 $1303 #
+vertex $2828 $1303 $2829 #
+straight-curve $-1 10.09999999999999964 -0.09999999999999976963 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1311 #
+coedge $2830 $2831 $2113 $1328 $2129 reversed $1311 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1315 #
+coedge $2832 $2111 $2831 $1315 $2114 reversed $1311 $-1 #
+edge $2833 $2116 1.256073966947020133e-15 $2121 2.000000000000001776 $1315 $2834 forward 7 unknown #
+ptlist-eye-attrib $-1 $2835 $-1 $1316 #
+vertex $2836 $1316 $2837 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1318 #
+coedge $2838 $1324 $1318 $2831 $2839 forward $759 $-1 #
+ptlist-eye-attrib $-1 $2840 $-1 $1319 #
+vertex $2841 $1319 $2842 #
+straight-curve $-1 13.51421356237309546 -0.09999999999999965861 -0.5857864376269050766 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $1320 $765 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1321 #
+point $-1 13.51421356237309546 -10 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1324 #
+cubit_owner-snl-attrib $-1 $-1 $1325 $769 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1328 #
+edge $2843 $2131 -2.500000000000001776 $2116 -0.5000000000000017764 $1328 $2844 forward 7 unknown #
+ptlist-eye-attrib $-1 $2845 $-1 $1329 #
+vertex $2846 $1329 $2847 #
+straight-curve $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1337 #
+coedge $2848 $2849 $2136 $1354 $2152 reversed $1337 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1341 #
+coedge $2850 $2134 $2849 $1341 $2137 reversed $1337 $-1 #
+edge $2851 $2139 1.256073966947020133e-15 $2144 2.000000000000000888 $1341 $2852 forward 7 unknown #
+ptlist-eye-attrib $-1 $2853 $-1 $1342 #
+vertex $2854 $1342 $2855 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1344 #
+coedge $2856 $1350 $1344 $2849 $2857 forward $779 $-1 #
+ptlist-eye-attrib $-1 $2858 $-1 $1345 #
+vertex $2859 $1345 $2860 #
+straight-curve $-1 10.68578643762690561 -0.09999999999999982514 -0.5857864376269050766 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $1346 $785 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1347 #
+point $-1 10.68578643762690561 -10 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1350 #
+cubit_owner-snl-attrib $-1 $-1 $1351 $789 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1354 #
+edge $2861 $2154 -2.000000000000000888 $2139 -0 $1354 $2862 forward 7 unknown #
+ptlist-eye-attrib $-1 $2863 $-1 $1355 #
+vertex $2864 $1355 $2865 #
+straight-curve $-1 13.51421356237309546 -0.09999999999999964473 -0.5857864376269050766 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1363 #
+plane-surface $-1 5 1 -25 -6.123233995736766036e-17 0 -1 -1 0 6.123233995736766036e-17 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1366 #
+coedge $2866 $2867 $1366 $1371 $2167 reversed $799 $-1 #
+coedge $2868 $1366 $2867 $1389 $2185 forward $799 $-1 #
+coedge $2869 $1384 $1374 $1366 $2162 reversed $1385 $-1 #
+edge $2870 $2187 0.4999999999999995559 $2173 2.5 $1366 $2871 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1368 #
+coedge $2872 $1369 $1368 $2867 $2873 forward $497 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1369 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1371 #
+edge $2874 $2169 0 $2173 23 $1371 $2875 forward 7 unknown #
+ptlist-eye-attrib $-1 $2876 $-1 $1372 #
+vertex $2877 $1372 $2878 #
+straight-curve $-1 5 4 -2 -1 0 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1374 #
+ptlist-eye-attrib $-1 $2879 $-1 $1375 #
+vertex $2880 $2167 $2881 #
+straight-curve $-1 5 4 -25 -1 0 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $1377 $807 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1378 #
+point $-1 4 4 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1379 #
+point $-1 4 4 -2 #
+cubit_owner-snl-attrib $-1 $-1 $1381 $809 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1384 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1385 #
+cubit_owner-snl-attrib $-1 $-1 $1386 $812 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1389 #
+edge $2882 $2190 0 $2187 23 $2160 $2883 forward 7 unknown #
+ptlist-eye-attrib $-1 $2884 $-1 $1390 #
+vertex $2885 $2185 $2886 #
+straight-curve $-1 2.5 2.000000000000000444 -25 1 -6.123233995736766036e-17 -6.123233995736766036e-17 I I #
+ptlist-eye-attrib $-1 $2887 $-1 $1392 #
+vertex $2888 $1392 $2889 #
+straight-curve $-1 2.5 2.000000000000000444 -1.999999999999999778 1 -6.123233995736766036e-17 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1400 #
+plane-surface $-1 5 1 -2 -6.123233995736766036e-17 0 -1 -1 0 6.123233995736766036e-17 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1403 #
+coedge $2890 $2891 $1403 $1426 $2221 reversed $823 $-1 #
+coedge $2892 $1403 $2891 $1408 $2202 forward $823 $-1 #
+coedge $2893 $1406 $1405 $1403 $2198 reversed $508 $-1 #
+edge $2894 $2204 -1.5 $2226 0.4999999999999995559 $1403 $2895 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1405 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1406 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1408 #
+edge $2896 $2209 0 $2204 23 $2196 $2897 forward 7 unknown #
+ptlist-eye-attrib $-1 $2898 $-1 $1409 #
+vertex $2899 $2202 $2900 #
+straight-curve $-1 5 0 -25 1 0 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1411 #
+coedge $2901 $1421 $1411 $2891 $2902 forward $1422 $-1 #
+ptlist-eye-attrib $-1 $2903 $-1 $1412 #
+vertex $2904 $2902 $2905 #
+straight-curve $-1 5 0 -2 1 0 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $1414 $831 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1415 #
+point $-1 4 0 -2 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1416 #
+point $-1 4 0 -25 #
+cubit_owner-snl-attrib $-1 $-1 $1418 $833 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1421 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1422 #
+cubit_owner-snl-attrib $-1 $-1 $1423 $836 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1426 #
+edge $2906 $2223 0 $2226 23 $1426 $2907 forward 7 unknown #
+ptlist-eye-attrib $-1 $2908 $-1 $1427 #
+vertex $2909 $1427 $2910 #
+straight-curve $-1 2.5 2.000000000000000444 -1.999999999999999778 1 -6.123233995736766036e-17 -6.123233995736766036e-17 I I #
+ptlist-eye-attrib $-1 $2911 $-1 $1429 #
+vertex $2912 $2221 $2913 #
+straight-curve $-1 2.5 2.000000000000000444 -25 -1 6.123233995736766036e-17 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1437 #
+loop $2914 $-1 $2251 $1437 #
+plane-surface $-1 10 3 -2.000000000000000444 -0 -0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1440 #
+coedge $2915 $1440 $1461 $1442 $2235 forward $847 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1442 #
+coedge $2916 $1443 $1442 $2917 $2918 reversed $519 $-1 #
+edge $2919 $2920 0 $2239 23 $2232 $2921 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1443 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1444 #
+ptlist-eye-attrib $-1 $2922 $-1 $1445 #
+vertex $2923 $2235 $2924 #
+ellipse-curve $-1 10 -0.1000000000000000056 -25 -0 -0 -1 0 2.099999999999999645 0 1 F 0 F 1.570796326794896558 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1447 #
+coedge $2925 $2917 $1455 $1447 $2243 reversed $2229 $-1 #
+edge $2926 $2245 0.4999999999999995559 $1458 2.5 $1447 $2927 forward 7 unknown #
+ptlist-eye-attrib $-1 $2928 $-1 $1448 #
+vertex $2929 $2918 $2930 #
+straight-curve $-1 10 1.999999999999999556 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $1451 $855 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1452 #
+point $-1 10 1.999999999999999556 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1455 #
+coedge $2931 $1455 $2917 $1461 $2258 reversed $2229 $-1 #
+ptlist-eye-attrib $-1 $2932 $-1 $1456 #
+ellipse-curve $-1 10 -0.1000000000000000056 -2.000000000000000444 -0 -0 -1 0 4.099999999999999645 0 1 F 0 F 1.570796326794896558 #
+cubit_owner-snl-attrib $-1 $-1 $1457 $858 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1458 #
+point $-1 10 4 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1461 #
+edge $2933 $1463 -2.500000000000001776 $2920 -0.5000000000000017764 $1461 $2934 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $1462 $861 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1463 #
+point $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 #
+ptlist-eye-attrib $-1 $2935 $-1 $1466 #
+straight-curve $-1 11.59999999999999787 -0.09999999999999964473 -25 1 6.092687330260005886e-17 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1474 #
+loop $2936 $-1 $2287 $1474 #
+plane-surface $-1 10 0.999999999999999778 -2.000000000000000444 -0 -0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1477 #
+coedge $2937 $1477 $1498 $1479 $2271 forward $871 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1479 #
+coedge $2938 $1480 $1479 $2939 $2940 reversed $530 $-1 #
+edge $2941 $2942 0 $2275 23 $2268 $2943 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1480 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1481 #
+ptlist-eye-attrib $-1 $2944 $-1 $1482 #
+vertex $2945 $2271 $2946 #
+ellipse-curve $-1 10 -0.1000000000000000056 -25 -0 -0 -1 0 0.1000000000000000056 0 1 F 0 F 1.570796326794894338 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1484 #
+coedge $2947 $2939 $1492 $1484 $2279 reversed $2265 $-1 #
+edge $2948 $2281 -1.5 $1495 0.4999999999999995559 $1484 $2949 forward 7 unknown #
+ptlist-eye-attrib $-1 $2950 $-1 $1485 #
+vertex $2951 $2940 $2952 #
+straight-curve $-1 10 0 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $1488 $879 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1489 #
+point $-1 10 0 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1492 #
+coedge $2953 $1492 $2939 $1498 $2294 reversed $2265 $-1 #
+ptlist-eye-attrib $-1 $2954 $-1 $1493 #
+ellipse-curve $-1 10 -0.1000000000000000056 -2.000000000000000444 -0 -0 -1 0 2.099999999999999645 0 1 F 0 F 1.570796326794896558 #
+cubit_owner-snl-attrib $-1 $-1 $1494 $882 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1495 #
+point $-1 10 1.999999999999999556 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1498 #
+edge $2955 $1500 -0.5 $2942 1.5 $1498 $2956 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $1499 $885 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1500 #
+point $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 #
+ptlist-eye-attrib $-1 $2957 $-1 $1503 #
+straight-curve $-1 11.59999999999999964 -0.09999999999999964473 -25 1 5.947623346206196809e-17 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1511 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999964473 -25 0 0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1512 #
+coedge $2958 $2308 $2328 $2314 $2959 forward $1512 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1516 #
+coedge $2960 $1517 $1516 $2961 $2962 reversed $541 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1517 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1519 #
+coedge $2963 $2961 $2303 $1519 $2309 reversed $1512 $-1 #
+edge $2964 $2311 0 $2316 23 $1519 $2965 forward 7 unknown #
+ptlist-eye-attrib $-1 $2966 $-1 $1520 #
+vertex $2967 $2962 $2968 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1522 #
+coedge $2969 $1532 $1522 $2303 $2959 reversed $1533 $-1 #
+ptlist-eye-attrib $-1 $2970 $-1 $1523 #
+vertex $2971 $2309 $2972 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999964473 -25 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $1525 $903 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1526 #
+point $-1 12.09999999999999964 -10 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1527 #
+point $-1 12.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $1529 $905 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1532 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1533 #
+cubit_owner-snl-attrib $-1 $-1 $1534 $908 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1537 #
+coedge $2973 $2303 $2961 $1537 $2329 forward $1512 $-1 #
+edge $2974 $2334 0 $2331 23 $2328 $2975 forward 7 unknown #
+ptlist-eye-attrib $-1 $2976 $-1 $1538 #
+vertex $2977 $2329 $2978 #
+straight-curve $-1 10.09999999999999964 -0.09999999999999976963 -25 0 -1 0 I I #
+ptlist-eye-attrib $-1 $2979 $-1 $1540 #
+vertex $2980 $2962 $2981 #
+straight-curve $-1 10.09999999999999964 -0.09999999999999976963 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1547 #
+plane-surface $-1 14.09999999999999964 -0.09999999999999953371 -25 0 0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1548 #
+coedge $2982 $2344 $2364 $2350 $2983 forward $1548 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1552 #
+coedge $2984 $1553 $1552 $2985 $2986 reversed $552 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1553 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1555 #
+coedge $2987 $2985 $2339 $1555 $2345 reversed $1548 $-1 #
+edge $2988 $2347 0 $2352 23 $1555 $2989 forward 7 unknown #
+ptlist-eye-attrib $-1 $2990 $-1 $1556 #
+vertex $2991 $2986 $2992 #
+straight-curve $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1558 #
+coedge $2993 $1568 $1558 $2339 $2983 reversed $1569 $-1 #
+ptlist-eye-attrib $-1 $2994 $-1 $1559 #
+vertex $2995 $2345 $2996 #
+straight-curve $-1 14.09999999999999964 -0.09999999999999953371 -25 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $1561 $926 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1562 #
+point $-1 14.09999999999999964 -10 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1563 #
+point $-1 14.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $1565 $928 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1568 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1569 #
+cubit_owner-snl-attrib $-1 $-1 $1570 $931 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1573 #
+coedge $2997 $2339 $2985 $1573 $2365 forward $1548 $-1 #
+edge $2998 $2370 0 $2367 23 $2364 $2999 forward 7 unknown #
+ptlist-eye-attrib $-1 $3000 $-1 $1574 #
+vertex $3001 $2365 $3002 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999965861 -25 0 -1 0 I I #
+ptlist-eye-attrib $-1 $3003 $-1 $1576 #
+vertex $3004 $2986 $3005 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1583 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1586 #
+coedge $3006 $2375 $1586 $2383 $3007 forward $941 $-1 #
+coedge $3008 $1586 $2374 $1588 $2378 forward $941 $-1 #
+edge $3009 $2380 -2.000000000000000444 $2394 1.272693617731295711e-16 $1586 $3010 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1588 #
+edge $3011 $2385 -1.570796326794896558 $2380 -0.78539816339744839 $2375 $3012 forward 7 unknown #
+ptlist-eye-attrib $-1 $3013 $-1 $1589 #
+vertex $3014 $1589 $3015 #
+straight-curve $-1 5 0.5857864376269048545 -0.5857864376269048545 -1 0 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1591 #
+coedge $3016 $1597 $1591 $2374 $3007 reversed $1583 $-1 #
+ptlist-eye-attrib $-1 $3017 $-1 $1592 #
+vertex $3018 $2378 $3019 #
+straight-curve $-1 5 0 -2 1 0 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $1593 $947 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1594 #
+point $-1 4 0 -2 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1597 #
+cubit_owner-snl-attrib $-1 $-1 $1598 $951 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1601 #
+ptlist-eye-attrib $-1 $3020 $-1 $1602 #
+vertex $3021 $3007 $3022 #
+straight-curve $-1 2.5 2.000000000000000444 -1.999999999999999778 1 -6.123233995736766036e-17 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1610 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1613 #
+coedge $3023 $2399 $1613 $2407 $3024 forward $961 $-1 #
+coedge $3025 $1613 $2398 $1615 $2402 forward $961 $-1 #
+edge $3026 $2418 -2.000000000000000444 $2404 -3.437583758320030035e-16 $1613 $3027 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1615 #
+edge $3028 $2409 -2.5 $2404 -0.5000000000000003331 $2399 $3029 forward 7 unknown #
+ptlist-eye-attrib $-1 $3030 $-1 $1616 #
+vertex $3031 $1616 $3032 #
+straight-curve $-1 2.5 2.000000000000000444 -1.999999999999999778 1 -6.123233995736766036e-17 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1618 #
+coedge $3033 $1624 $1618 $2398 $3024 reversed $1610 $-1 #
+ptlist-eye-attrib $-1 $3034 $-1 $1619 #
+vertex $3035 $2402 $3036 #
+straight-curve $-1 5 4 -2 -1 0 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $1620 $967 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1621 #
+point $-1 4 4 -2 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1624 #
+cubit_owner-snl-attrib $-1 $-1 $1625 $971 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1628 #
+ptlist-eye-attrib $-1 $3037 $-1 $1629 #
+vertex $3038 $3024 $3039 #
+straight-curve $-1 5 3.414213562373094923 -0.5857864376269048545 -1 0 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1637 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1640 #
+coedge $3040 $2423 $1640 $2431 $3041 forward $981 $-1 #
+coedge $3042 $1640 $2422 $1642 $2426 forward $981 $-1 #
+edge $3043 $2442 -2.000000000000000444 $2428 1.272693617731295711e-16 $1640 $3044 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1642 #
+edge $3045 $2433 -2.000000000000000444 $2428 -3.437583758320030035e-16 $2423 $3046 forward 7 unknown #
+ptlist-eye-attrib $-1 $3047 $-1 $1643 #
+vertex $3048 $2424 $3049 #
+straight-curve $-1 2.5 2.000000000000000444 -1.999999999999999778 1 -6.123233995736766036e-17 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1645 #
+coedge $3050 $1651 $1645 $2422 $3041 reversed $1637 $-1 #
+ptlist-eye-attrib $-1 $3051 $-1 $1646 #
+vertex $3052 $2426 $3053 #
+straight-curve $-1 5 3.414213562373094923 -0.5857864376269048545 -1 0 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $1647 $987 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1648 #
+point $-1 4 3.414213562373094923 -0.5857864376269047435 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1651 #
+cubit_owner-snl-attrib $-1 $-1 $1652 $991 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1655 #
+ptlist-eye-attrib $-1 $3054 $-1 $1656 #
+vertex $3055 $3041 $3056 #
+straight-curve $-1 5 0.5857864376269048545 -0.5857864376269048545 -1 0 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1664 #
+plane-surface $-1 5 1 -2 -6.123233995736766036e-17 0 -1 -1 0 6.123233995736766036e-17 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1665 #
+coedge $3057 $2474 $3058 $1670 $2451 forward $1665 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1668 #
+coedge $3059 $1668 $2456 $1681 $2467 reversed $1001 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1670 #
+edge $3060 $2458 -2.5 $2453 -0.5000000000000004441 $2447 $3061 forward 7 unknown #
+ptlist-eye-attrib $-1 $3062 $-1 $1671 #
+vertex $3063 $2475 $3064 #
+straight-curve $-1 2.5 2.000000000000000444 -25 1 -6.123233995736766036e-17 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1673 #
+coedge $3065 $2449 $1673 $3058 $3066 reversed $1001 $-1 #
+ptlist-eye-attrib $-1 $3067 $-1 $1674 #
+vertex $3068 $3066 $3069 #
+straight-curve $-1 5 4 -25 -1 0 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $1675 $1007 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1676 #
+point $-1 4 4 -25 #
+ptlist-eye-attrib $-1 $3070 $-1 $1679 #
+straight-curve $-1 4 4 -1.000000000000000222 -0 0 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1681 #
+coedge $3071 $1682 $1681 $3072 $3073 forward $1683 $-1 #
+edge $3074 $1685 1 $3075 5 $2449 $3076 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1682 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1683 #
+cubit_owner-snl-attrib $-1 $-1 $1684 $1012 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1685 #
+point $-1 4 4 -2 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1688 #
+coedge $3077 $3072 $2447 $1688 $2475 reversed $1665 $-1 #
+edge $3078 $2477 0 $2453 23 $1688 $3079 forward 7 unknown #
+ptlist-eye-attrib $-1 $3080 $-1 $1689 #
+vertex $3081 $1689 $3082 #
+straight-curve $-1 2.5 2.000000000000000444 -1.999999999999999778 1 -6.123233995736766036e-17 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1697 #
+plane-surface $-1 5 1 -25 -6.123233995736766036e-17 0 -1 -1 0 6.123233995736766036e-17 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1698 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1701 #
+coedge $3083 $2488 $1701 $2494 $3084 reversed $1022 $-1 #
+coedge $3085 $1701 $2488 $1722 $2513 forward $1022 $-1 #
+coedge $3086 $1716 $1715 $1701 $2486 reversed $1717 $-1 #
+edge $3087 $2515 -0.5000000000000004441 $3088 1.5 $1701 $3089 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1703 #
+coedge $3090 $2484 $2483 $1703 $2489 reversed $1022 $-1 #
+edge $3091 $2491 -0.5000000000000004441 $2496 1.5 $2488 $3092 forward 7 unknown #
+ptlist-eye-attrib $-1 $3093 $-1 $1704 #
+vertex $3094 $1704 $3095 #
+straight-curve $-1 2.5 2.000000000000000444 -1.999999999999999778 1 -6.123233995736766036e-17 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1706 #
+coedge $3096 $2502 $1706 $2483 $3084 forward $1698 $-1 #
+ptlist-eye-attrib $-1 $3097 $-1 $1707 #
+vertex $3098 $1707 $3099 #
+straight-curve $-1 5 0 -2 1 0 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $1708 $1028 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1709 #
+point $-1 4 0 -2 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1712 #
+coedge $3100 $1712 $2494 $1715 $2506 forward $1698 $-1 #
+ptlist-eye-attrib $-1 $3101 $-1 $1713 #
+straight-curve $-1 4 0 -0.999999999999999889 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1715 #
+edge $3102 $3088 -5 $1719 -1 $2502 $3103 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1716 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1717 #
+cubit_owner-snl-attrib $-1 $-1 $1718 $1033 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1719 #
+point $-1 4 0 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1722 #
+edge $3104 $2491 0 $2515 23 $2484 $3105 forward 7 unknown #
+ptlist-eye-attrib $-1 $3106 $-1 $1723 #
+vertex $3107 $2513 $3108 #
+straight-curve $-1 2.5 2.000000000000000444 -25 -1 6.123233995736766036e-17 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1731 #
+ptlist-eye-attrib $-1 $3109 $-1 $1735 #
+vertex $3110 $1757 $3111 #
+straight-curve $-1 4 0 -2 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1738 #
+ptlist-eye-attrib $-1 $3112 $-1 $1739 #
+ellipse-curve $-1 4 2 -2 1 -0 0 1.224646799147353207e-16 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1741 #
+edge $3113 $1749 -5 $1745 1 $1752 $3114 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1742 #
+cubit_owner-snl-attrib $-1 $-1 $1743 $1051 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1744 #
+point $-1 4 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1745 #
+point $-1 4 0.5857864376269048545 -0.5857864376269047435 #
+cubit_owner-snl-attrib $-1 $-1 $1748 $1054 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1749 #
+point $-1 10 0.5857864376269050766 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1752 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1753 #
+cubit_owner-snl-attrib $-1 $-1 $1754 $1057 #
+ptlist-eye-attrib $-1 $3115 $-1 $1757 #
+straight-curve $-1 5 0 -2 1 0 -6.123233995736766036e-17 I I #
+ptlist-eye-attrib $-1 $3116 $-1 $1759 #
+straight-curve $-1 2.5 2.000000000000000444 -1.999999999999999778 1 -6.123233995736766036e-17 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1766 #
+ptlist-eye-attrib $-1 $3117 $-1 $1770 #
+vertex $3118 $1770 $3119 #
+ellipse-curve $-1 4 2 -2 1 -0 0 1.224646799147353207e-16 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1773 #
+ptlist-eye-attrib $-1 $3120 $-1 $1774 #
+straight-curve $-1 4 0 -2 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1776 #
+edge $3121 $1780 1.5 $1784 7.5 $1787 $3122 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1777 #
+cubit_owner-snl-attrib $-1 $-1 $1778 $1075 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1779 #
+point $-1 4 3.414213562373094923 -0.5857864376269047435 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1780 #
+point $-1 4 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $1783 $1078 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1784 #
+point $-1 10 1.999999999999999556 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1787 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1788 #
+cubit_owner-snl-attrib $-1 $-1 $1789 $1081 #
+ptlist-eye-attrib $-1 $3123 $-1 $1792 #
+straight-curve $-1 5 4 -2 -1 0 6.123233995736766036e-17 I I #
+ptlist-eye-attrib $-1 $3124 $-1 $1794 #
+straight-curve $-1 5 3.414213562373094923 -0.5857864376269048545 -1 0 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1801 #
+ptlist-eye-attrib $-1 $3125 $-1 $1805 #
+vertex $3126 $1805 $3127 #
+ellipse-curve $-1 4 2 -2 1 -0 0 1.224646799147353207e-16 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1808 #
+ptlist-eye-attrib $-1 $3128 $-1 $1809 #
+straight-curve $-1 4 1.75 -2.25 0 0.7071067811865475727 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1811 #
+edge $3129 $1815 1.5 $1819 7.5 $1822 $3130 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1812 #
+cubit_owner-snl-attrib $-1 $-1 $1813 $1099 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1814 #
+point $-1 4 0.5857864376269048545 -0.5857864376269047435 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1815 #
+point $-1 4 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $1818 $1102 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1819 #
+point $-1 10 1.999999999999999556 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1822 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1823 #
+cubit_owner-snl-attrib $-1 $-1 $1824 $1105 #
+ptlist-eye-attrib $-1 $3131 $-1 $1827 #
+straight-curve $-1 5 3.414213562373094923 -0.5857864376269048545 -1 0 6.123233995736766036e-17 I I #
+ptlist-eye-attrib $-1 $3132 $-1 $1829 #
+straight-curve $-1 5 0.5857864376269048545 -0.5857864376269048545 -1 0 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1836 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1840 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1841 #
+edge $3133 $1851 0 $1854 1.570796326794896558 $1841 $3134 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1843 #
+ptlist-eye-attrib $-1 $3135 $-1 $1844 #
+vertex $3136 $1844 $3137 #
+ellipse-curve $-1 10 2 -2.000000000000000444 1 0 -6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1846 #
+ptlist-eye-attrib $-1 $3138 $-1 $1847 #
+straight-curve $-1 10 2.000000000000000444 -2.000000000000000444 4.329780281177467045e-17 -0.7071067811865475727 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $1849 $1123 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1850 #
+point $-1 10 0 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1851 #
+point $-1 10 1.999999999999999556 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $1853 $1125 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1854 #
+point $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1857 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1858 #
+cubit_owner-snl-attrib $-1 $-1 $1859 $1128 #
+ptlist-eye-attrib $-1 $3139 $-1 $1862 #
+ellipse-curve $-1 10 -0.1000000000000000056 -0.5857864376269050766 -0 -0 -1 0 0.6857864376269050544 0 1 F 0 F 1.570796326794896336 #
+ptlist-eye-attrib $-1 $3140 $-1 $1864 #
+ellipse-curve $-1 10 -0.1000000000000000056 -2.000000000000000444 -0 -0 -1 0 0.1000000000000000056 0 1 F 0 F 1.570796326794894338 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1871 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1875 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1876 #
+edge $3141 $1886 0 $1889 1.570796326794896558 $1876 $3142 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1878 #
+ptlist-eye-attrib $-1 $3143 $-1 $1879 #
+vertex $3144 $1879 $3145 #
+straight-curve $-1 10 1.5 -2.000000000000000444 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1881 #
+ptlist-eye-attrib $-1 $3146 $-1 $1882 #
+straight-curve $-1 10 1.999999999999999778 -2.000000000000000444 4.329780281177467045e-17 0.7071067811865475727 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $1884 $1146 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1885 #
+point $-1 10 4 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1886 #
+point $-1 10 3.414213562373094923 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $1888 $1148 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1889 #
+point $-1 13.51421356237309546 -0.09999999999999965861 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1892 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1893 #
+cubit_owner-snl-attrib $-1 $-1 $1894 $1151 #
+ptlist-eye-attrib $-1 $3147 $-1 $1897 #
+ellipse-curve $-1 10 -0.1000000000000000056 -2.000000000000000444 -0 -0 -1 0 2.099999999999999645 0 1 F 0 F 1.570796326794896558 #
+ptlist-eye-attrib $-1 $3148 $-1 $1899 #
+ellipse-curve $-1 10 -0.1000000000000000056 -2.000000000000000444 -0 -0 -1 0 4.099999999999999645 0 1 F 0 F 1.570796326794896558 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1906 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1910 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1911 #
+edge $3149 $1921 0 $1924 1.570796326794896336 $1911 $3150 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1913 #
+ptlist-eye-attrib $-1 $3151 $-1 $1914 #
+vertex $3152 $1914 $3153 #
+straight-curve $-1 10 1.999999999999999778 -2.000000000000000444 4.329780281177467045e-17 0.7071067811865475727 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1916 #
+ptlist-eye-attrib $-1 $3154 $-1 $1917 #
+straight-curve $-1 10 2.000000000000000444 -2.000000000000000444 4.329780281177467045e-17 -0.7071067811865475727 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $1919 $1169 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1920 #
+point $-1 10 3.414213562373094923 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1921 #
+point $-1 10 0.5857864376269050766 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $1923 $1171 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1924 #
+point $-1 10.68578643762690561 -0.09999999999999982514 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1927 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1928 #
+cubit_owner-snl-attrib $-1 $-1 $1929 $1174 #
+ptlist-eye-attrib $-1 $3155 $-1 $1932 #
+ellipse-curve $-1 10 -0.1000000000000000056 -2.000000000000000444 -0 -0 -1 0 2.099999999999999645 0 1 F 0 F 1.570796326794896558 #
+ptlist-eye-attrib $-1 $3156 $-1 $1934 #
+ellipse-curve $-1 10 -0.1000000000000000056 -0.5857864376269050766 -0 -0 -1 0 3.514213562373095012 0 1 F 0 F 1.570796326794896558 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1941 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1944 #
+coedge $3157 $2673 $1944 $2681 $3158 forward $1184 $-1 #
+coedge $3159 $1944 $2672 $1946 $2676 forward $1184 $-1 #
+edge $3160 $2678 -1.570796326794896558 $2692 -0.7853981633974478349 $1959 $3161 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1946 #
+edge $3162 $2683 -0.5 $2678 1.5 $1946 $3163 forward 7 unknown #
+ptlist-eye-attrib $-1 $3164 $-1 $1947 #
+vertex $3165 $2674 $3166 #
+straight-curve $-1 10.09999999999999964 -0.09999999999999976963 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1949 #
+coedge $3167 $1955 $1949 $2672 $3158 reversed $1941 $-1 #
+ptlist-eye-attrib $-1 $3168 $-1 $1950 #
+vertex $3169 $3158 $3170 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $1951 $1190 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1952 #
+point $-1 12.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1955 #
+cubit_owner-snl-attrib $-1 $-1 $1956 $1194 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1959 #
+ptlist-eye-attrib $-1 $3171 $-1 $1960 #
+vertex $3172 $2674 $3173 #
+straight-curve $-1 10.68578643762690561 -0.09999999999999982514 -0.5857864376269050766 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1968 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1971 #
+coedge $3174 $2697 $1971 $2705 $3175 forward $1204 $-1 #
+coedge $3176 $1971 $2696 $1973 $2700 forward $1204 $-1 #
+edge $3177 $2702 -2.500000000000001776 $2716 -0.5000000000000017764 $1986 $3178 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1973 #
+edge $3179 $2707 0.7853981633974490562 $2702 1.570796326794896558 $1973 $3180 forward 7 unknown #
+ptlist-eye-attrib $-1 $3181 $-1 $1974 #
+vertex $3182 $2698 $3183 #
+straight-curve $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1976 #
+coedge $3184 $1982 $1976 $2696 $3175 reversed $1968 $-1 #
+ptlist-eye-attrib $-1 $3185 $-1 $1977 #
+vertex $3186 $3175 $3187 #
+straight-curve $-1 13.51421356237309546 -0.09999999999999965861 -0.5857864376269050766 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $1978 $1210 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1979 #
+point $-1 13.51421356237309546 -10 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1982 #
+cubit_owner-snl-attrib $-1 $-1 $1983 $1214 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1986 #
+ptlist-eye-attrib $-1 $3188 $-1 $1987 #
+vertex $3189 $2698 $3190 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1995 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $1998 #
+coedge $3191 $2721 $1998 $2729 $3192 forward $1224 $-1 #
+coedge $3193 $1998 $2720 $2000 $2724 forward $1224 $-1 #
+edge $3194 $2726 -2.000000000000000888 $2740 -0 $2013 $3195 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2000 #
+edge $3196 $2731 -0.7853981633974478349 $2726 0.78539816339744839 $2000 $3197 forward 7 unknown #
+ptlist-eye-attrib $-1 $3198 $-1 $2001 #
+vertex $3199 $2722 $3200 #
+straight-curve $-1 13.51421356237309546 -0.09999999999999964473 -0.5857864376269050766 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2003 #
+coedge $3201 $2009 $2003 $2720 $3192 reversed $1995 $-1 #
+ptlist-eye-attrib $-1 $3202 $-1 $2004 #
+vertex $3203 $3192 $3204 #
+straight-curve $-1 10.68578643762690561 -0.09999999999999982514 -0.5857864376269050766 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2005 $1230 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2006 #
+point $-1 10.68578643762690561 -10 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2009 #
+cubit_owner-snl-attrib $-1 $-1 $2010 $1234 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2013 #
+ptlist-eye-attrib $-1 $3205 $-1 $2014 #
+vertex $3206 $2722 $3207 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2022 #
+plane-surface $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2023 #
+coedge $3208 $2772 $3209 $2028 $2749 forward $2023 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2026 #
+coedge $3210 $2026 $2754 $2039 $2765 forward $1244 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2028 #
+edge $3211 $2756 -0.5 $2751 1.5 $2745 $3212 forward 7 unknown #
+ptlist-eye-attrib $-1 $3213 $-1 $2029 #
+vertex $3214 $2773 $3215 #
+straight-curve $-1 10.09999999999999964 -0.09999999999999976963 -25 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2031 #
+coedge $3216 $2747 $2031 $3209 $3217 reversed $1244 $-1 #
+ptlist-eye-attrib $-1 $3218 $-1 $2032 #
+vertex $3219 $3217 $3220 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999964473 -25 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2033 $1250 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2034 #
+point $-1 12.09999999999999964 -10 -25 #
+ptlist-eye-attrib $-1 $3221 $-1 $2037 #
+straight-curve $-1 12.09999999999999964 -10 -1.000000000000000222 0 0 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2039 #
+coedge $3222 $2040 $2039 $3223 $3224 forward $2041 $-1 #
+edge $3225 $3226 0 $2043 9.900000000000000355 $2747 $3227 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2040 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2041 #
+cubit_owner-snl-attrib $-1 $-1 $2042 $1255 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2043 #
+point $-1 12.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2046 #
+coedge $3228 $3223 $2745 $2046 $2773 reversed $2023 $-1 #
+edge $3229 $2775 0 $2751 23 $2046 $3230 forward 7 unknown #
+ptlist-eye-attrib $-1 $3231 $-1 $2047 #
+vertex $3232 $2047 $3233 #
+straight-curve $-1 10.09999999999999964 -0.09999999999999976963 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2055 #
+plane-surface $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 0 0 -1 -1 0 0 forward_v I I I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2056 #
+coedge $3234 $2807 $3235 $2061 $2784 forward $2056 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2059 #
+coedge $3236 $2059 $2789 $2072 $2800 forward $1265 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2061 #
+edge $3237 $2791 -2.500000000000001776 $2786 -0.5000000000000017764 $2780 $3238 forward 7 unknown #
+ptlist-eye-attrib $-1 $3239 $-1 $2062 #
+vertex $3240 $2808 $3241 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999965861 -25 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2064 #
+coedge $3242 $2782 $2064 $3235 $3243 reversed $1265 $-1 #
+ptlist-eye-attrib $-1 $3244 $-1 $2065 #
+vertex $3245 $3243 $3246 #
+straight-curve $-1 14.09999999999999964 -0.09999999999999953371 -25 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2066 $1271 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2067 #
+point $-1 14.09999999999999964 -10 -25 #
+ptlist-eye-attrib $-1 $3247 $-1 $2070 #
+straight-curve $-1 14.09999999999999964 -10 -1.000000000000000222 0 0 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2072 #
+coedge $3248 $2073 $2072 $3249 $3250 forward $2074 $-1 #
+edge $3251 $3252 0 $2076 9.900000000000000355 $2782 $3253 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2073 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2074 #
+cubit_owner-snl-attrib $-1 $-1 $2075 $1276 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2076 #
+point $-1 14.09999999999999964 -10 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2079 #
+coedge $3254 $3249 $2780 $2079 $2808 reversed $2056 $-1 #
+edge $3255 $2810 0 $2786 23 $2079 $3256 forward 7 unknown #
+ptlist-eye-attrib $-1 $3257 $-1 $2080 #
+vertex $3258 $2080 $3259 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2088 #
+coedge $3260 $2090 $2088 $2096 $2821 reversed $1285 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2090 #
+ptlist-eye-attrib $-1 $3261 $-1 $2091 #
+straight-curve $-1 12.10000000000000142 -50 -2.000000000000000444 0.7071067811865475727 8.535385081223294926e-17 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $2092 $1290 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2093 #
+point $-1 10.68578643762690561 -50 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2096 #
+edge $3262 $2098 -0.5 $2108 1.5 $2096 $3263 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $2097 $1293 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2098 #
+point $-1 12.09999999999999964 -50 -2.000000000000000444 #
+ptlist-eye-attrib $-1 $3264 $-1 $2106 #
+ellipse-curve $-1 12.09999999999999964 -50 -2.000000000000000444 -5.947623346206196809e-17 1 6.123233995736766036e-17 7.283737893465489068e-33 -1.224646799147353207e-16 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2107 $1303 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2108 #
+point $-1 10.09999999999999964 -50 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2111 #
+coedge $3265 $2113 $2111 $2119 $2839 reversed $1311 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2113 #
+ptlist-eye-attrib $-1 $3266 $-1 $2114 #
+straight-curve $-1 12.09999999999999787 -50 -2.000000000000000444 0.7071067811865475727 -2.159975430125421666e-19 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $2115 $1316 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2116 #
+point $-1 12.09999999999999964 -50 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2119 #
+edge $3267 $2121 0.7853981633974490562 $2131 1.570796326794896558 $2119 $3268 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $2120 $1319 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2121 #
+point $-1 13.51421356237309546 -50 -0.5857864376269050766 #
+ptlist-eye-attrib $-1 $3269 $-1 $2129 #
+straight-curve $-1 11.59999999999999787 -50 -2.000000000000000444 -1 -6.092687330260005886e-17 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2130 $1329 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2131 #
+point $-1 14.09999999999999964 -50 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2134 #
+coedge $3270 $2136 $2134 $2142 $2857 reversed $1337 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2136 #
+ptlist-eye-attrib $-1 $3271 $-1 $2137 #
+straight-curve $-1 12.10000000000000142 -50 -2.000000000000000444 -0.7071067811865475727 -8.79761477904308817e-17 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $2138 $1342 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2139 #
+point $-1 12.09999999999999964 -50 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2142 #
+edge $3272 $2144 -0.7853981633974478349 $2154 0.78539816339744839 $2142 $3273 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $2143 $1345 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2144 #
+point $-1 10.68578643762690561 -50 -0.5857864376269050766 #
+ptlist-eye-attrib $-1 $3274 $-1 $2152 #
+straight-curve $-1 12.09999999999999964 -50 -2.000000000000000444 -0.7071067811865475727 -1.380542166881534628e-18 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $2153 $1355 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2154 #
+point $-1 13.51421356237309546 -50 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2159 #
+coedge $3275 $2160 $2159 $2164 $2873 reversed $799 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2160 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2161 #
+ptlist-eye-attrib $-1 $3276 $-1 $2162 #
+straight-curve $-1 10 1.5 -25 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2164 #
+edge $3277 $2190 0.4999999999999995559 $2169 2.5 $2867 $3278 forward 7 unknown #
+ptlist-eye-attrib $-1 $3279 $-1 $2167 #
+straight-curve $-1 10 4 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2168 $1372 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2169 #
+point $-1 10 4 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $2172 $1375 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2173 #
+point $-1 10 4 -25 #
+ptlist-eye-attrib $-1 $3280 $-1 $2185 #
+straight-curve $-1 10 1.999999999999999556 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2186 $1390 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2187 #
+point $-1 10 1.999999999999999556 -25 #
+cubit_owner-snl-attrib $-1 $-1 $2189 $1392 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2190 #
+point $-1 10 1.999999999999999556 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2195 #
+coedge $3281 $2196 $2195 $2207 $2902 reversed $823 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2196 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2197 #
+ptlist-eye-attrib $-1 $3282 $-1 $2198 #
+straight-curve $-1 10 1.5 -25 0 1 0 I I #
+ptlist-eye-attrib $-1 $3283 $-1 $2202 #
+straight-curve $-1 10 0 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2203 $1409 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2204 #
+point $-1 10 0 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2207 #
+edge $3284 $2209 -1.5 $2223 0.4999999999999995559 $2891 $3285 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $2208 $1412 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2209 #
+point $-1 10 0 -2.000000000000000444 #
+ptlist-eye-attrib $-1 $3286 $-1 $2221 #
+straight-curve $-1 10 1.999999999999999556 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2222 $1427 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2223 #
+point $-1 10 1.999999999999999556 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $2225 $1429 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2226 #
+point $-1 10 1.999999999999999556 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2229 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2232 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2234 #
+coedge $3287 $2251 $2242 $2234 $2918 forward $2229 $-1 #
+edge $3288 $2245 0 $2920 1.570796326794896558 $2234 $3289 forward 7 unknown #
+ptlist-eye-attrib $-1 $3290 $-1 $2235 #
+vertex $3291 $2258 $3292 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2238 $1445 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2239 #
+point $-1 12.09999999999999964 -0.09999999999999965861 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2242 #
+ptlist-eye-attrib $-1 $3293 $-1 $2243 #
+straight-curve $-1 10 1.5 -2.000000000000000444 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2244 $1448 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2245 #
+point $-1 10 1.999999999999999556 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2251 #
+cubit_owner-snl-attrib $-1 $-1 $2252 $1456 #
+ptlist-eye-attrib $-1 $3294 $-1 $2258 #
+straight-curve $-1 11.59999999999999787 -0.09999999999999964473 -2.000000000000000444 -1 -6.092687330260005886e-17 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2262 $1466 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2265 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2268 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2270 #
+coedge $3295 $2287 $2278 $2270 $2940 forward $2265 $-1 #
+edge $3296 $2281 0 $2942 1.570796326794894338 $2270 $3297 forward 7 unknown #
+ptlist-eye-attrib $-1 $3298 $-1 $2271 #
+vertex $3299 $2294 $3300 #
+straight-curve $-1 10.09999999999999964 -0.09999999999999976963 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2274 $1482 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2275 #
+point $-1 10.09999999999999964 -0.09999999999999976963 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2278 #
+ptlist-eye-attrib $-1 $3301 $-1 $2279 #
+straight-curve $-1 10 1.5 -2.000000000000000444 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2280 $1485 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2281 #
+point $-1 10 0 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2287 #
+cubit_owner-snl-attrib $-1 $-1 $2288 $1493 #
+ptlist-eye-attrib $-1 $3302 $-1 $2294 #
+straight-curve $-1 11.59999999999999964 -0.09999999999999964473 -2.000000000000000444 -1 -5.947623346206196809e-17 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2298 $1503 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2303 #
+edge $3303 $2331 -1.5 $2316 0.5 $2303 $3304 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2305 #
+coedge $3305 $2328 $2308 $2305 $2962 forward $1512 $-1 #
+edge $3306 $2311 -0.5 $2334 1.5 $2961 $3307 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2308 #
+ptlist-eye-attrib $-1 $3308 $-1 $2309 #
+straight-curve $-1 12.09999999999999964 -50 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2310 $1520 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2311 #
+point $-1 12.09999999999999964 -50 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2314 #
+cubit_owner-snl-attrib $-1 $-1 $2315 $1523 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2316 #
+point $-1 12.09999999999999964 -50 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2328 #
+ptlist-eye-attrib $-1 $3309 $-1 $2329 #
+straight-curve $-1 10.09999999999999964 -50 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2330 $1538 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2331 #
+point $-1 10.09999999999999964 -50 -25 #
+cubit_owner-snl-attrib $-1 $-1 $2333 $1540 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2334 #
+point $-1 10.09999999999999964 -50 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2339 #
+edge $3310 $2367 0.5000000000000017764 $2352 2.500000000000001776 $2339 $3311 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2341 #
+coedge $3312 $2364 $2344 $2341 $2986 forward $1548 $-1 #
+edge $3313 $2347 -2.500000000000001776 $2370 -0.5000000000000017764 $2985 $3314 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2344 #
+ptlist-eye-attrib $-1 $3315 $-1 $2345 #
+straight-curve $-1 14.09999999999999964 -50 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2346 $1556 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2347 #
+point $-1 14.09999999999999964 -50 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2350 #
+cubit_owner-snl-attrib $-1 $-1 $2351 $1559 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2352 #
+point $-1 14.09999999999999964 -50 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2364 #
+ptlist-eye-attrib $-1 $3316 $-1 $2365 #
+straight-curve $-1 12.09999999999999964 -50 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2366 $1574 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2367 #
+point $-1 12.09999999999999964 -50 -25 #
+cubit_owner-snl-attrib $-1 $-1 $2369 $1576 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2370 #
+point $-1 12.09999999999999964 -50 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2374 #
+edge $3317 $2394 -0.5000000000000003331 $2385 1.5 $2374 $3318 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2375 #
+ptlist-eye-attrib $-1 $3319 $-1 $2376 #
+straight-curve $-1 0 2 -2 -4.329780281177467045e-17 0.7071067811865475727 -0.7071067811865475727 I I #
+ptlist-eye-attrib $-1 $3320 $-1 $2378 #
+ellipse-curve $-1 0 2 -1.999999999999999778 -1 0 6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2379 $1589 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2380 #
+point $-1 0 0.5857864376269046325 -0.5857864376269046325 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2383 #
+cubit_owner-snl-attrib $-1 $-1 $2384 $1592 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2385 #
+point $-1 0 0 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $2393 $1602 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2394 #
+point $-1 0 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2398 #
+edge $3321 $2418 0.78539816339744839 $2409 1.570796326794896558 $2398 $3322 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2399 #
+ptlist-eye-attrib $-1 $3323 $-1 $2400 #
+straight-curve $-1 0 2 -2 -4.329780281177467045e-17 -0.7071067811865475727 -0.7071067811865475727 I I #
+ptlist-eye-attrib $-1 $3324 $-1 $2402 #
+straight-curve $-1 0 1.5 -1.999999999999999778 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2403 $1616 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2404 #
+point $-1 0 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2407 #
+cubit_owner-snl-attrib $-1 $-1 $2408 $1619 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2409 #
+point $-1 0 4 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $2417 $1629 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2418 #
+point $-1 0 3.414213562373095368 -0.5857864376269046325 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2422 #
+edge $3325 $2442 -0.78539816339744839 $2433 0.78539816339744839 $2422 $3326 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2423 #
+ptlist-eye-attrib $-1 $3327 $-1 $2424 #
+straight-curve $-1 0 2 -2 -4.329780281177467045e-17 0.7071067811865475727 -0.7071067811865475727 I I #
+ptlist-eye-attrib $-1 $3328 $-1 $2426 #
+straight-curve $-1 0 2 -2 -4.329780281177467045e-17 -0.7071067811865475727 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $2427 $1643 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2428 #
+point $-1 0 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2431 #
+cubit_owner-snl-attrib $-1 $-1 $2432 $1646 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2433 #
+point $-1 0 3.414213562373095368 -0.5857864376269046325 #
+cubit_owner-snl-attrib $-1 $-1 $2441 $1656 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2442 #
+point $-1 0 0.5857864376269046325 -0.5857864376269046325 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2447 #
+coedge $3329 $2447 $3072 $2456 $3066 forward $1665 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2449 #
+ptlist-eye-attrib $-1 $3330 $-1 $2451 #
+straight-curve $-1 0 1.5 -25 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2452 $1671 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2453 #
+point $-1 0 2.000000000000000444 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2456 #
+edge $3331 $3075 0 $2458 23 $3058 $3332 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $2457 $1674 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2458 #
+point $-1 0 4 -25 #
+cubit_owner-snl-attrib $-1 $-1 $2463 $1679 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2466 #
+coedge $3333 $3058 $2474 $2466 $3073 reversed $1665 $-1 #
+edge $3334 $3075 -2.5 $2477 -0.5000000000000004441 $3072 $3335 forward 7 unknown #
+ptlist-eye-attrib $-1 $3336 $-1 $2467 #
+vertex $3337 $3073 $3338 #
+straight-curve $-1 5 4 -2 -1 0 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2474 #
+ptlist-eye-attrib $-1 $3339 $-1 $2475 #
+straight-curve $-1 0 2.000000000000000444 -1.999999999999999778 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2476 $1689 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2477 #
+point $-1 0 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2483 #
+edge $3340 $2496 0 $3088 23 $2494 $3341 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2484 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2485 #
+ptlist-eye-attrib $-1 $3342 $-1 $2486 #
+vertex $3343 $3084 $3344 #
+straight-curve $-1 0 1.5 -25 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2488 #
+ptlist-eye-attrib $-1 $3345 $-1 $2489 #
+straight-curve $-1 0 1.5 -1.999999999999999778 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2490 $1704 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2491 #
+point $-1 0 2.000000000000000444 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2494 #
+cubit_owner-snl-attrib $-1 $-1 $2495 $1707 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2496 #
+point $-1 0 0 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2502 #
+cubit_owner-snl-attrib $-1 $-1 $2503 $1713 #
+ptlist-eye-attrib $-1 $3346 $-1 $2506 #
+straight-curve $-1 5 0 -25 1 0 -6.123233995736766036e-17 I I #
+ptlist-eye-attrib $-1 $3347 $-1 $2513 #
+straight-curve $-1 0 2.000000000000000444 -1.999999999999999778 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2514 $1723 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2515 #
+point $-1 0 2.000000000000000444 -25 #
+cubit_owner-snl-attrib $-1 $-1 $2518 $1735 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2519 #
+point $-1 4 0 -2 #
+cubit_owner-snl-attrib $-1 $-1 $2522 $1739 #
+ptlist-eye-attrib $-1 $3348 $-1 $2525 #
+straight-curve $-1 5 0.5857864376269048545 -0.5857864376269048545 -1 0 6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $2538 $1757 #
+cubit_owner-snl-attrib $-1 $-1 $2540 $1759 #
+cubit_owner-snl-attrib $-1 $-1 $2543 $1770 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2544 #
+point $-1 4 4 -2 #
+cubit_owner-snl-attrib $-1 $-1 $2547 $1774 #
+ptlist-eye-attrib $-1 $3349 $-1 $2550 #
+straight-curve $-1 2.5 2.000000000000000444 -1.999999999999999778 1 -6.123233995736766036e-17 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $2563 $1792 #
+cubit_owner-snl-attrib $-1 $-1 $2565 $1794 #
+cubit_owner-snl-attrib $-1 $-1 $2568 $1805 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2569 #
+point $-1 4 3.414213562373094923 -0.5857864376269047435 #
+cubit_owner-snl-attrib $-1 $-1 $2572 $1809 #
+ptlist-eye-attrib $-1 $3350 $-1 $2575 #
+straight-curve $-1 2.5 2.000000000000000444 -1.999999999999999778 1 -6.123233995736766036e-17 -6.123233995736766036e-17 I I #
+cubit_owner-snl-attrib $-1 $-1 $2588 $1827 #
+cubit_owner-snl-attrib $-1 $-1 $2590 $1829 #
+ptlist-eye-attrib $-1 $3351 $-1 $2595 #
+ellipse-curve $-1 10 -0.1000000000000000056 -2.000000000000000444 -0 -0 -1 0 2.099999999999999645 0 1 F 0 F 1.570796326794896558 #
+cubit_owner-snl-attrib $-1 $-1 $2597 $1844 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2598 #
+point $-1 10 0.5857864376269050766 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $2601 $1847 #
+cubit_owner-snl-attrib $-1 $-1 $2614 $1862 #
+cubit_owner-snl-attrib $-1 $-1 $2616 $1864 #
+ptlist-eye-attrib $-1 $3352 $-1 $2621 #
+ellipse-curve $-1 10 -0.1000000000000000056 -0.5857864376269050766 -0 -0 -1 0 3.514213562373095012 0 1 F 0 F 1.570796326794896558 #
+cubit_owner-snl-attrib $-1 $-1 $2623 $1879 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2624 #
+point $-1 10 1.999999999999999556 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $2627 $1882 #
+cubit_owner-snl-attrib $-1 $-1 $2640 $1897 #
+cubit_owner-snl-attrib $-1 $-1 $2642 $1899 #
+ptlist-eye-attrib $-1 $3353 $-1 $2647 #
+ellipse-curve $-1 10 -0.1000000000000000056 -0.5857864376269050766 -0 -0 -1 0 0.6857864376269050544 0 1 F 0 F 1.570796326794896336 #
+cubit_owner-snl-attrib $-1 $-1 $2649 $1914 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2650 #
+point $-1 10 1.999999999999999556 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $2653 $1917 #
+cubit_owner-snl-attrib $-1 $-1 $2666 $1932 #
+cubit_owner-snl-attrib $-1 $-1 $2668 $1934 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2672 #
+edge $3354 $2692 -2.000000000000000888 $2683 -1.256073966947020133e-15 $2681 $3355 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2673 #
+ptlist-eye-attrib $-1 $3356 $-1 $2674 #
+ellipse-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 -5.947623346206196809e-17 1 6.123233995736766036e-17 7.283737893465489068e-33 -1.224646799147353207e-16 2 1 I I #
+ptlist-eye-attrib $-1 $3357 $-1 $2676 #
+straight-curve $-1 11.59999999999999964 -0.09999999999999964473 -2.000000000000000444 -1 -5.947623346206196809e-17 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2677 $1947 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2678 #
+point $-1 10.09999999999999964 -0.09999999999999976963 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2681 #
+cubit_owner-snl-attrib $-1 $-1 $2682 $1950 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2683 #
+point $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $2691 $1960 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2692 #
+point $-1 10.68578643762690561 -0.09999999999999982514 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2696 #
+edge $3358 $2716 1.256073966947020133e-15 $2707 2.000000000000001776 $2705 $3359 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2697 #
+ptlist-eye-attrib $-1 $3360 $-1 $2698 #
+straight-curve $-1 11.59999999999999787 -0.09999999999999964473 -2.000000000000000444 -1 -6.092687330260005886e-17 -0 I I #
+ptlist-eye-attrib $-1 $3361 $-1 $2700 #
+ellipse-curve $-1 12.09999999999999787 -0.09999999999999964473 -2.000000000000000444 -6.092687330260005886e-17 1 6.123233995736766036e-17 7.461390037208549677e-33 -1.224646799147353207e-16 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2701 $1974 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2702 #
+point $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2705 #
+cubit_owner-snl-attrib $-1 $-1 $2706 $1977 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2707 #
+point $-1 13.51421356237309546 -0.09999999999999965861 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $2715 $1987 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2716 #
+point $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2720 #
+edge $3362 $2740 1.256073966947020133e-15 $2731 2.000000000000000888 $2729 $3363 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2721 #
+ptlist-eye-attrib $-1 $3364 $-1 $2722 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 -0.7071067811865475727 -1.380542166881534628e-18 -0.7071067811865475727 I I #
+ptlist-eye-attrib $-1 $3365 $-1 $2724 #
+ellipse-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 -6.318472141319946874e-17 1 6.123233995736766036e-17 7.737896683369195163e-33 -1.224646799147353207e-16 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2725 $2001 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2726 #
+point $-1 13.51421356237309546 -0.09999999999999964473 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2729 #
+cubit_owner-snl-attrib $-1 $-1 $2730 $2004 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2731 #
+point $-1 10.68578643762690561 -0.09999999999999982514 -0.5857864376269050766 #
+cubit_owner-snl-attrib $-1 $-1 $2739 $2014 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2740 #
+point $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2745 #
+coedge $3366 $2745 $3223 $2754 $3217 forward $2023 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2747 #
+ptlist-eye-attrib $-1 $3367 $-1 $2749 #
+straight-curve $-1 11.59999999999999964 -0.09999999999999964473 -25 -1 -5.947623346206196809e-17 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2750 $2029 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2751 #
+point $-1 10.09999999999999964 -0.09999999999999976963 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2754 #
+edge $3368 $3226 0 $2756 23 $3209 $3369 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $2755 $2032 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2756 #
+point $-1 12.09999999999999964 -0.09999999999999964473 -25 #
+cubit_owner-snl-attrib $-1 $-1 $2761 $2037 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2764 #
+coedge $3370 $3209 $2772 $2764 $3224 reversed $2023 $-1 #
+edge $3371 $3226 -0.5 $2775 1.5 $3223 $3372 forward 7 unknown #
+ptlist-eye-attrib $-1 $3373 $-1 $2765 #
+vertex $3374 $3224 $3375 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2772 #
+ptlist-eye-attrib $-1 $3376 $-1 $2773 #
+straight-curve $-1 10.09999999999999964 -0.09999999999999976963 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2774 $2047 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2775 #
+point $-1 10.09999999999999964 -0.09999999999999976963 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2780 #
+coedge $3377 $2780 $3249 $2789 $3243 forward $2056 $-1 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2782 #
+ptlist-eye-attrib $-1 $3378 $-1 $2784 #
+straight-curve $-1 11.59999999999999787 -0.09999999999999964473 -25 -1 -6.092687330260005886e-17 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2785 $2062 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2786 #
+point $-1 12.09999999999999964 -0.09999999999999965861 -25 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2789 #
+edge $3379 $3252 0 $2791 23 $3235 $3380 forward 7 unknown #
+cubit_owner-snl-attrib $-1 $-1 $2790 $2065 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2791 #
+point $-1 14.09999999999999964 -0.09999999999999953371 -25 #
+cubit_owner-snl-attrib $-1 $-1 $2796 $2070 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2799 #
+coedge $3381 $3235 $2807 $2799 $3250 reversed $2056 $-1 #
+edge $3382 $3252 -2.500000000000001776 $2810 -0.5000000000000017764 $3249 $3383 forward 7 unknown #
+ptlist-eye-attrib $-1 $3384 $-1 $2800 #
+vertex $3385 $3250 $3386 #
+straight-curve $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2807 #
+ptlist-eye-attrib $-1 $3387 $-1 $2808 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2809 $2080 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2810 #
+point $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2813 #
+cubit_owner-snl-attrib $-1 $-1 $2815 $2091 #
+ptlist-eye-attrib $-1 $3388 $-1 $2821 #
+straight-curve $-1 11.59999999999999964 -50 -2.000000000000000444 -1 -5.947623346206196809e-17 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2825 $2106 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2831 #
+cubit_owner-snl-attrib $-1 $-1 $2833 $2114 #
+ptlist-eye-attrib $-1 $3389 $-1 $2839 #
+ellipse-curve $-1 12.09999999999999787 -50 -2.000000000000000444 -6.092687330260005886e-17 1 6.123233995736766036e-17 7.461390037208549677e-33 -1.224646799147353207e-16 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2843 $2129 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2849 #
+cubit_owner-snl-attrib $-1 $-1 $2851 $2137 #
+ptlist-eye-attrib $-1 $3390 $-1 $2857 #
+ellipse-curve $-1 12.09999999999999964 -50 -2.000000000000000444 -6.318472141319946874e-17 1 6.123233995736766036e-17 7.737896683369195163e-33 -1.224646799147353207e-16 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $2861 $2152 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2867 #
+cubit_owner-snl-attrib $-1 $-1 $2870 $2162 #
+ptlist-eye-attrib $-1 $3391 $-1 $2873 #
+straight-curve $-1 10 1.5 -2.000000000000000444 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2874 $2167 #
+cubit_owner-snl-attrib $-1 $-1 $2882 $2185 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2891 #
+cubit_owner-snl-attrib $-1 $-1 $2894 $2198 #
+cubit_owner-snl-attrib $-1 $-1 $2896 $2202 #
+ptlist-eye-attrib $-1 $3392 $-1 $2902 #
+straight-curve $-1 10 1.5 -2.000000000000000444 0 1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2906 $2221 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2917 #
+ptlist-eye-attrib $-1 $3393 $-1 $2918 #
+ellipse-curve $-1 10 -0.1000000000000000056 -2.000000000000000444 -0 -0 -1 0 2.099999999999999645 0 1 F 0 F 1.570796326794896558 #
+cubit_owner-snl-attrib $-1 $-1 $2919 $2235 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2920 #
+point $-1 12.09999999999999964 -0.09999999999999965861 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $2926 $2243 #
+cubit_owner-snl-attrib $-1 $-1 $2933 $2258 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2939 #
+ptlist-eye-attrib $-1 $3394 $-1 $2940 #
+ellipse-curve $-1 10 -0.1000000000000000056 -2.000000000000000444 -0 -0 -1 0 0.1000000000000000056 0 1 F 0 F 1.570796326794894338 #
+cubit_owner-snl-attrib $-1 $-1 $2941 $2271 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2942 #
+point $-1 10.09999999999999964 -0.09999999999999976963 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $2948 $2279 #
+cubit_owner-snl-attrib $-1 $-1 $2955 $2294 #
+ptlist-eye-attrib $-1 $3395 $-1 $2959 #
+straight-curve $-1 11.59999999999999964 -50 -25 1 5.947623346206196809e-17 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2961 #
+ptlist-eye-attrib $-1 $3396 $-1 $2962 #
+straight-curve $-1 11.59999999999999964 -50 -2.000000000000000444 -1 -5.947623346206196809e-17 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2964 $2309 #
+cubit_owner-snl-attrib $-1 $-1 $2974 $2329 #
+ptlist-eye-attrib $-1 $3397 $-1 $2983 #
+straight-curve $-1 11.59999999999999787 -50 -25 1 6.092687330260005886e-17 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $2985 #
+ptlist-eye-attrib $-1 $3398 $-1 $2986 #
+straight-curve $-1 11.59999999999999787 -50 -2.000000000000000444 -1 -6.092687330260005886e-17 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $2988 $2345 #
+cubit_owner-snl-attrib $-1 $-1 $2998 $2365 #
+ptlist-eye-attrib $-1 $3399 $-1 $3007 #
+straight-curve $-1 0 1.5 -1.999999999999999778 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $3009 $2376 #
+cubit_owner-snl-attrib $-1 $-1 $3011 $2378 #
+ptlist-eye-attrib $-1 $3400 $-1 $3024 #
+ellipse-curve $-1 0 2 -1.999999999999999778 -1 0 6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $3026 $2400 #
+cubit_owner-snl-attrib $-1 $-1 $3028 $2402 #
+ptlist-eye-attrib $-1 $3401 $-1 $3041 #
+ellipse-curve $-1 0 2 -1.999999999999999778 -1 0 6.123233995736766036e-17 1.224646799147353207e-16 0 2 1 I I #
+cubit_owner-snl-attrib $-1 $-1 $3043 $2424 #
+cubit_owner-snl-attrib $-1 $-1 $3045 $2426 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $3058 #
+cubit_owner-snl-attrib $-1 $-1 $3060 $2451 #
+ptlist-eye-attrib $-1 $3402 $-1 $3066 #
+straight-curve $-1 0 4 -1.999999999999999778 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $3072 #
+ptlist-eye-attrib $-1 $3403 $-1 $3073 #
+straight-curve $-1 0 1.5 -1.999999999999999778 0 -1 0 I I #
+cubit_owner-snl-attrib $-1 $-1 $3074 $2467 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $3075 #
+point $-1 0 4 -1.999999999999999778 #
+cubit_owner-snl-attrib $-1 $-1 $3078 $2475 #
+ptlist-eye-attrib $-1 $3404 $-1 $3084 #
+straight-curve $-1 0 0 -1.999999999999999778 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $3087 $2486 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $3088 #
+point $-1 0 0 -25 #
+cubit_owner-snl-attrib $-1 $-1 $3091 $2489 #
+cubit_owner-snl-attrib $-1 $-1 $3102 $2506 #
+cubit_owner-snl-attrib $-1 $-1 $3104 $2513 #
+cubit_owner-snl-attrib $-1 $-1 $3113 $2525 #
+cubit_owner-snl-attrib $-1 $-1 $3121 $2550 #
+cubit_owner-snl-attrib $-1 $-1 $3129 $2575 #
+cubit_owner-snl-attrib $-1 $-1 $3133 $2595 #
+cubit_owner-snl-attrib $-1 $-1 $3141 $2621 #
+cubit_owner-snl-attrib $-1 $-1 $3149 $2647 #
+ptlist-eye-attrib $-1 $3405 $-1 $3158 #
+straight-curve $-1 12.10000000000000142 -0.09999999999999964473 -2.000000000000000444 0.7071067811865475727 8.535385081223294926e-17 -0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $3160 $2674 #
+cubit_owner-snl-attrib $-1 $-1 $3162 $2676 #
+ptlist-eye-attrib $-1 $3406 $-1 $3175 #
+straight-curve $-1 12.09999999999999787 -0.09999999999999964473 -2.000000000000000444 0.7071067811865475727 -2.159975430125421666e-19 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $3177 $2698 #
+cubit_owner-snl-attrib $-1 $-1 $3179 $2700 #
+ptlist-eye-attrib $-1 $3407 $-1 $3192 #
+straight-curve $-1 12.10000000000000142 -0.09999999999999964473 -2.000000000000000444 -0.7071067811865475727 -8.79761477904308817e-17 0.7071067811865475727 I I #
+cubit_owner-snl-attrib $-1 $-1 $3194 $2722 #
+cubit_owner-snl-attrib $-1 $-1 $3196 $2724 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $3209 #
+cubit_owner-snl-attrib $-1 $-1 $3211 $2749 #
+ptlist-eye-attrib $-1 $3408 $-1 $3217 #
+straight-curve $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $3223 #
+ptlist-eye-attrib $-1 $3409 $-1 $3224 #
+straight-curve $-1 11.59999999999999964 -0.09999999999999964473 -2.000000000000000444 -1 -5.947623346206196809e-17 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $3225 $2765 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $3226 #
+point $-1 12.09999999999999964 -0.09999999999999964473 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $3229 $2773 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $3235 #
+cubit_owner-snl-attrib $-1 $-1 $3237 $2784 #
+ptlist-eye-attrib $-1 $3410 $-1 $3243 #
+straight-curve $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 0 0 -1 I I #
+cubit_owner-snl-attrib $-1 $-1 $-1 $3249 #
+ptlist-eye-attrib $-1 $3411 $-1 $3250 #
+straight-curve $-1 11.59999999999999787 -0.09999999999999964473 -2.000000000000000444 -1 -6.092687330260005886e-17 -0 I I #
+cubit_owner-snl-attrib $-1 $-1 $3251 $2800 #
+cubit_owner-snl-attrib $-1 $-1 $-1 $3252 #
+point $-1 14.09999999999999964 -0.09999999999999953371 -2.000000000000000444 #
+cubit_owner-snl-attrib $-1 $-1 $3255 $2808 #
+cubit_owner-snl-attrib $-1 $-1 $3262 $2821 #
+cubit_owner-snl-attrib $-1 $-1 $3267 $2839 #
+cubit_owner-snl-attrib $-1 $-1 $3272 $2857 #
+cubit_owner-snl-attrib $-1 $-1 $3277 $2873 #
+cubit_owner-snl-attrib $-1 $-1 $3284 $2902 #
+cubit_owner-snl-attrib $-1 $-1 $3288 $2918 #
+cubit_owner-snl-attrib $-1 $-1 $3296 $2940 #
+cubit_owner-snl-attrib $-1 $-1 $3303 $2959 #
+cubit_owner-snl-attrib $-1 $-1 $3306 $2962 #
+cubit_owner-snl-attrib $-1 $-1 $3310 $2983 #
+cubit_owner-snl-attrib $-1 $-1 $3313 $2986 #
+cubit_owner-snl-attrib $-1 $-1 $3317 $3007 #
+cubit_owner-snl-attrib $-1 $-1 $3321 $3024 #
+cubit_owner-snl-attrib $-1 $-1 $3325 $3041 #
+cubit_owner-snl-attrib $-1 $-1 $3331 $3066 #
+cubit_owner-snl-attrib $-1 $-1 $3334 $3073 #
+cubit_owner-snl-attrib $-1 $-1 $3340 $3084 #
+cubit_owner-snl-attrib $-1 $-1 $3354 $3158 #
+cubit_owner-snl-attrib $-1 $-1 $3358 $3175 #
+cubit_owner-snl-attrib $-1 $-1 $3362 $3192 #
+cubit_owner-snl-attrib $-1 $-1 $3368 $3217 #
+cubit_owner-snl-attrib $-1 $-1 $3371 $3224 #
+cubit_owner-snl-attrib $-1 $-1 $3379 $3243 #
+cubit_owner-snl-attrib $-1 $-1 $3382 $3250 #
+End-of-ACIS-data 

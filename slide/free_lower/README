@@ -1,0 +1,49 @@
+1) Fixed grid solution:
+    -Specify velocity at outflow equal to web speed. "pull liquid
+     through".  If you specify at the inflow, and natural at the
+     outflow, the reversal of velocity at the kink points in the
+     bead kill you. Turn off GD_* bc's for inflow.
+
+2) To make matters a bit better, allow for velocity to be sucked through
+   lower meniscus.  Otherwise your initial guess isn't good enough. 
+
+3) Steps 1 and 2 are in 3layer.inp.fixed
+
+4) Release top surface, sset 8.  Follow run1 script for relaxation strategy.
+   Input file is in 3layer.inp.1free.  Notice how the inflow GD_* are turned
+   back on as are the zero flow through bottom.  For some reason through
+   the bottom a strange recirculation occurs with velo_normal there, so just
+   turn it off. 
+
+5) release next to top surface sset 7.   Follow run2 script with 3layer.inp.2free
+
+
+6).  Next release bottom meniscus. sset 25. First run a quick solution with
+velo_normal applied to sset 25 and no U=V=0 ther.  Then go for a free solution
+by blotting results, picking off the pressure, setting the backpressure
+(about -700 here) and going for it.   10 its at 0.1 and then full newton
+does the job.  Save solution in contin.dat.3free
+
+7) Now we cannot release the inteface between layer 1 and 2 due to the fact
+that the thickness on the web is so thin becaue of no slip right up to the
+contact line.  We could redo our initial guess to better reflect this or
+we can slow the flow down near the contact line with some slip.  I added
+VELO_SLIP in place of V = websp on sset 91.   Used coefficient of 0.0001
+took full Newton step, and then a coeffiecient of 0.01
+
+
+
+Lessons learned.  Bottom layer should be thicker, or initial guess MUCH
+thinner, due to lack of flow there.
+
+Closed flow field is the secret. Remember that the menisci are confined and
+so artificial presure drops are produced in your fixed grid solution. I found
+that even allowing some flow through the bottom meniscus by commenting
+out U=V=0 on NS25 helped.  ONCE you get the top surface free, then all of your
+pressures are close to the real case.  You can promptly reapply the velo
+normal condition on the lower meniscus and start releasing the interfaces and
+the lower meniscus.  I find that GOMA will produce articial recirculations 
+when trying to apply velo_normal to kinked sections of surface, but that you
+can get it to be smooth by coarsening the grid or changing the inflow and
+outflow conditions.  Remember, once you get a good fixed grid solution, you
+can change all those conditions back to the desired state.

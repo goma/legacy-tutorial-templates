@@ -1,0 +1,23 @@
+## /usr/local/bin/cubit_Sep1798, Cubit Version 2.0.3-17, Run on 09/17/98 at 11:31:35 AM
+## Command Options:
+## -warning = On
+## -information = On
+## cubit02.jou 
+nodeset associativity on 
+set associativity complete on 
+import fastq "geometry3.cubit" 
+label surface on 
+display 
+mesh surface all
+$$curve 13 interval 4 
+$$curve 14 interval 10 
+$$curve 15 interval 10 
+$$curve 4 interval 8 
+$$curve 17 interval 14 
+$$curve 18 interval 10 
+$$curve 19 interval 12 
+$$curve 20 interval 2 
+$$curve 10 interval 8 
+$$curve 3 interval 8 
+$$mesh surface 4 
+export genesis "slide_orig.exoII" 

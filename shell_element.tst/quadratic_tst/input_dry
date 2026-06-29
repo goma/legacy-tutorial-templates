@@ -1,0 +1,183 @@
+ FEM File Specifications
+ ---
+FEM file                         = tmp.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results       = yes
+ ---
+General Specifications
+ ---
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = -0
+Initial Guess                    = zero
+ --- 
+Time Integration Specifications
+ ---
+Time integration                 = steady
+ ---
+Solver Specifications
+ ---
+ ---
+Solver Specifications
+ ---
+Solution Algorithm               = umf
+Matrix storage format            = msr
+Preconditioner                   = dom_decomp
+Matrix subdomain solver          = ilut
+Matrix Scaling                   = row_sum
+Size of Krylov subspace          = 200
+Matrix output type               = 20
+$Matrix reorder                   = rcm
+Orthogonalization                = classical
+Maximum Linear Solve Iterations  = 200
+Matrix graph fillin = 1
+$Matrix BILU Threshold = 1.e-02
+Matrix Relative Threshold        = 1.0
+Matrix Absolute Threshold        = 1.e-02
+Matrix ILUT fill factor = 2
+
+Number of Newton Iterations      = 10
+Newton correction factor         = 1.
+Normalized Residual Tolerance    = 1.0e-7
+Residual Ratio Tolerance         = 1.0e-7
+Pressure Stabilization           = no
+Pressure Stabilization Scaling   = 0.01
+
+Pressure Datum = 100.0 cgs
+
+-----------------
+Continuation Specs
+--------------------
+Continuation = none
+Continuation Type = BC
+Boundary condition ID            = 4
+Boundary condition data float tag= 0
+Material id                      = 1
+Material property tag            = 1700
+Material property tag subindex   = 0
+Initial parameter value          = 1.
+Final parameter value            = 1500.
+delta_s                          = -300.0
+Maximum number of path steps     = 40
+Minimum path step                = 1.0e-05
+Maximum path step                = 300.0
+Continuation Printing Frequency               = 1
+
+-----------------------
+
+ ---
+Boundary Condition Specifications
+ ---
+Number of BC			 =    -1
+
+BC = DX NS 1 0.
+BC = DY NS 1 0.
+$BC = DX NS 2 0.
+$BC = DY NS 2 0.
+
+BC = DX NS 100 0.
+BC = DY NS 100 0.
+
+BC = DX NS 300 0.
+BC = DY NS 300 0.
+
+$BC = SH_K NS 100 0.
+BC = SH_K NS 200 0.
+BC = SH_K NS 300 0.
+BC = SH_TENS NS 300 -1000000.
+
+BC = VELO_NORMAL SS 2 0.
+BC = VELO_TANGENT SS 2 0 1.e0 0. 0.
+
+BC = SH_FLUID_STRESS SS 2 1.0
+
+BC = P NS 3 10000.
+
+BC = U NS 1 0.0
+BC = V NS 1 0.0
+
+
+#########
+END OF BC
+#########
+
+Problem Description
+---
+ 
+Number of Materials = 3
+ 
+ MAT =   newt    1
+ 	Coordinate System	= CARTESIAN
+	Element Mapping		= isoparametric
+	Mesh Motion		= ARBITRARY
+	Number of bulk species	= 0
+	Number of EQ		= 5
+	EQ = mesh1      Q2 D1 Q2  0 0 1 1 0
+	EQ = mesh2      Q2 D2 Q2  0 0 1 1 0
+        EQ = momentum1  Q2 U1 Q2  1. 1. 1. 1. 1. 0. 
+        EQ = momentum2  Q2 U2 Q2  1. 1. 1. 1. 1. 0.
+	EQ = continuity Q1 P Q1   1.          0.
+				  - - - - - - -
+                                  d m a b d s p
+				  i a d n i r o
+				  v s v d f c r
+				    s     f   o
+			                      u
+					      s
+# Shell top (shell block)
+MAT = shell 2
+
+	Coordinate System      = CARTESIAN
+	Element Mapping	       = isoparametric
+	Mesh Motion	       = ARBITRARY
+	Number of bulk species = 0
+
+	Number of EQ = 4
+ 	EQ = shell_curvature Q2  K     Q2        1. 
+ 	EQ = shell_tension   Q2  TENS  Q2        1. 
+	EQ = mesh1      Q2 D1 Q2  0 0 1 1 0
+	EQ = mesh2      Q2 D2 Q2  0 0 1 1 0
+                                              dif  src  por
+MAT = shell 3
+
+	Coordinate System      = CARTESIAN
+	Element Mapping	       = isoparametric
+	Mesh Motion	       = ARBITRARY
+	Number of bulk species = 0
+
+	Number of EQ = 4
+ 	EQ = shell_curvature Q2  K     Q2        1. 
+ 	EQ = shell_tension   Q2  TENS  Q2        1. 
+	EQ = mesh1      Q2 D1 Q2  0 0 1 1 0
+	EQ = mesh2      Q2 D2 Q2  0 0 1 1 0
+                                              dif  src  por
+
+
+--
+Post Processing Specifications
+
+Stream Function = no
+Streamwise normal stress = no
+Pressure contours = yes
+Second Invarient of Strain = no
+Mesh Dilatation = no
+Navier Stokes Residuals = no
+Moving Mesh Residuals = no
+Mass Diffusion Vectors = no
+Mass Fluxlines = no
+Energy Conduction Vectors = no
+Energy Fluxlines = no
+Time Derivatives = no
+Mesh Stress Tensor = no
+Mesh Strain Tensor = no
+
+$$Post Processing Fluxes =
+
+$$FLUX = VOLUME_FLUX  1000  1  0  flux.out
+$$FLUX = VOLUME_FLUX  2000 1  0  flux.out
+
+$$END OF FLUX
+
+

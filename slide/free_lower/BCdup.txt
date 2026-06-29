@@ -1,0 +1,172 @@
+
+At node 1:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+ R_MESH2         gets PLANE           from SS 5,
+
+At node 3:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 9:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 11:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 25:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 27:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 49:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets DX              from NS 102,
+ R_MESH2         gets DY              from NS 102,
+
+At node 51:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 81:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 83:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 121:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 123:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 169:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets DX              from NS 103,
+ R_MESH2         gets DY              from NS 103,
+
+At node 171:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 225:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 227:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 289:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 291:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets PLANE           from SS 1,
+
+At node 361:
+ R_MOMENTUM1     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MOMENTUM2     gets GD_PARAB        from SS 1, GD_LINEAR       from SS 1,
+ R_MESH1         gets DX              from NS 104,
+ R_MESH2         gets DY              from NS 104,
+
+At node 907:
+ R_MOMENTUM1     gets U               from NS 5, U               from NS 24,
+ R_MOMENTUM2     gets V               from NS 5, V               from NS 24,
+ R_MESH1         gets PLANE           from SS 5,
+ R_MESH2         gets PLANE           from SS 24,
+
+At node 1068:
+ R_MOMENTUM1     gets U               from NS 24, U               from NS 116, CAPILLARY       from SS 25,
+ R_MOMENTUM2     gets V               from NS 24, V               from NS 116, CAPILLARY       from SS 25,
+ R_MESH1         gets CA              from NS 116,
+ R_MESH2         gets PLANE           from SS 24,
+
+At node 1172:
+ R_MOMENTUM1     gets U               from NS 35, U               from NS 91, U               from NS 125, VELO_SLIP       from SS 91, CAPILLARY       from SS 25,
+ R_MOMENTUM2     gets V               from NS 125, VELO_SLIP       from SS 91, CAPILLARY       from SS 25,
+ R_MESH1         gets CA              from NS 125,
+ R_MESH2         gets PLANE           from SS 35,
+
+At node 1173:
+ R_MOMENTUM1     gets U               from NS 35, U               from NS 91, VELO_SLIP       from SS 91,
+ R_MOMENTUM2     gets V               from NS 35, VELO_SLIP       from SS 91,
+ R_MESH1         gets PLANE           from SS 35,
+
+At node 1210:
+ R_MOMENTUM1     gets U               from NS 35, U               from NS 91, VELO_SLIP       from SS 91,
+ R_MOMENTUM2     gets V               from NS 35, VELO_SLIP       from SS 91,
+ R_MESH1         gets PLANE           from SS 35,
+
+At node 1211:
+ R_MOMENTUM1     gets U               from NS 35, U               from NS 91, VELO_SLIP       from SS 91,
+ R_MOMENTUM2     gets V               from NS 35, VELO_SLIP       from SS 91,
+ R_MESH1         gets PLANE           from SS 35,
+
+At node 1248:
+ R_MOMENTUM1     gets U               from NS 35, U               from NS 91, VELO_SLIP       from SS 91,
+ R_MOMENTUM2     gets V               from NS 35, VELO_SLIP       from SS 91,
+ R_MESH1         gets PLANE           from SS 35,
+
+At node 1249:
+ R_MOMENTUM1     gets U               from NS 35, U               from NS 91, VELO_SLIP       from SS 91,
+ R_MOMENTUM2     gets V               from NS 35, VELO_SLIP       from SS 91,
+ R_MESH1         gets PLANE           from SS 35,
+
+At node 1286:
+ R_MOMENTUM1     gets U               from NS 35, U               from NS 91, VELO_SLIP       from SS 91,
+ R_MOMENTUM2     gets V               from NS 35, VELO_SLIP       from SS 91,
+ R_MESH1         gets PLANE           from SS 35,
+
+At node 1918:
+ R_MOMENTUM1     gets CAPILLARY       from SS 6,
+ R_MOMENTUM2     gets CAPILLARY       from SS 6, VELO_TANGENT    from SS 50,
+ R_MESH1         gets PLANE           from SS 50,
+ R_MESH2         gets KINEMATIC       from SS 6,
+
+At node 1924:
+ R_MOMENTUM1     gets U               from NS 35,
+ R_MOMENTUM2     gets V               from NS 35, VELO_TANGENT    from SS 50,
+ R_MESH1         gets PLANE           from SS 35,
+ R_MESH2         gets PLANE           from SS 50,
+
+At node 1927:
+ R_MOMENTUM1     gets CAPILLARY       from SS 7,
+ R_MOMENTUM2     gets CAPILLARY       from SS 7, VELO_TANGENT    from SS 50,
+ R_MESH1         gets PLANE           from SS 50,
+ R_MESH2         gets KINEMATIC       from SS 7,
+
+At node 1933:
+ R_MOMENTUM1     gets SURFTANG        from NS 138, CAPILLARY       from SS 8,
+ R_MOMENTUM2     gets SURFTANG        from NS 138, CAPILLARY       from SS 8,
+ R_MESH1         gets PLANE           from SS 50,
+ R_MESH2         gets KINEMATIC       from SS 8,
+

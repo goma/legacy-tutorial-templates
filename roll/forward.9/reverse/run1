@@ -1,0 +1,10 @@
+#
+/home/prschun/fem/gomadir/goma/src/goma -a -i roll_input -r 0.005 -n 30
+cp out.exoII out.exoII.tmp
+cp soln.dat contin.dat.1
+cp soln.dat contin.dat
+/home/prschun/fem/gomadir/goma/src/goma -a -i roll_input -r 0.03 -n 20
+cp soln.dat contin.dat
+/home/prschun/fem/gomadir/goma/src/goma -a -i roll_input -r 0.2 -n 20
+cp soln.dat contin.dat
+/home/prschun/fem/gomadir/goma/src/goma -a -i roll_input -r 1.0

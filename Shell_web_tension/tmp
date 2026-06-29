@@ -1,0 +1,430 @@
+$ Aprepro ($Revision: 1.73 $) Mon Apr 26 10:18:47 2004
+# step1.input: Find the steady-state solution on the coarse
+# mesh with all contact lines fixed.
+#
+
+# slot.geom:  Geometry file for simplified tensioned web/slot coater.
+
+# NOTES:
+#	1. All angles in degrees, lengths in mm.
+#	2. Cartesian origin on web at midplane of slot.
+#	3. GD data tables will be required for land loci.
+
+# ----------------------------------------------------------------------------
+# --- INPUT dimension table (make any changes here) ---
+
+# UPSTREAM (right) die:
+# Radius of die curvature:		8
+# Land height above web:   		0.03
+# Slot height above land:  		2
+# Slot width (between dies):		0.2
+# Web contact line x-position:		0.4
+# Web contact line angle:		55.7
+# Radius of die rounds/fillets:		0.005
+
+# DOWNSTREAM (left) die:
+# Land height above web:   		0.03
+# Slot height above land:  		2
+# Land length (along bottom):		0.4
+# Angle of back side (from vertical)	20
+# Die contact line distance from lip:   0.004201037
+
+# WEB (moving substrate):
+# Initial y-position			0
+# Thickness				0.1
+# Upstream length (to upstream die lip) 5
+# Length of web CL slip region		0.004
+# Downstream length (from downstream die lip)
+#					5
+# Downstream film thickness		0.012
+
+# MESH PROPERTIES:
+# Nominal element sizes:
+# Teeny (near die lips & contact lines)	0.0025
+# Teeny2 (for upstream meniscus)	0.0021
+# Teeny3 (for downstream separation line)	0.001
+# Small (on downstream film thickness)	0.003
+# Small2 (on downstream film thickness)	0.004
+# Medium (at bottom of slot)		0.005
+# Big (start of flat film length)	0.007
+# Large (slot inlet & upstream web)	0.02
+# Huge (far end of flat film length)	0.03
+# On slip region only:			0.002
+
+# MATERIAL PROPERTIES:
+#--NOTE TO SELF:  Check these units!!!!
+# Density [g/mm^3]			0.00093
+# Viscosity [g/mm-s]			0.6
+# Surface tension [dyn/mm]		125
+# Navier slip coefficient		0.001
+# Web bending stiffness			160
+
+# OPERATING PARAMETERS:
+# Web speed [mm/s]			-2000
+# Upstream idler tension [Pa]		50000000
+# Upstream angle (from horizontal)	4
+# Downstream angle (from horizontal)	0
+
+
+
+# END OF INPUT DIMENSION TABLE
+# ----------------------------------------------------------------------------
+
+# Intermediate calculations:
+
+# These are geometric parameters for Cubit...
+# Z-dimension for meshing		1
+# Half of Z-dimension			0.5
+# Half of slot width			0.1
+# Upstream web end x-position		5.1
+# DCL starting x-position		0.4
+# Upstream side of slot			0.1
+# Downstream side of slot		-0.1
+# Downstream CL starting x-position	-0.5
+# Downstream lip x-position		-0.5
+# Downstream meniscus circle radius	0.018
+# Start of flat region			-0.518
+# Sine of side angle alpha1		0.3420201433
+# Cosine of side angle alpha1		0.9396926208
+# Tangent of side angle alpha1		0.3639702343
+# Top of downstream die x-position	-1.227940469
+# Downstream web end x-position		-5.1
+# Web/fluid contact plane y-position	0
+# Downstream film surface y-position	0.012
+# Downstream land y-position		0.03
+# Upstream land y-position		0.03
+# Inflow plane height			2.03
+# Center of upstream die circle		8.03
+# Initial die brick length		5.2
+# Initial die brick height		2
+# Initial die brick center X		-2.5
+# Initial die brick center Y		1.03
+# Die/round radius difference		7.995
+# Sine of round angle			0.0006253908693
+# Cosine of round angle			0.9999998044
+# Upstream round center X-position	0.105
+# Upstream round center Y-position	0.03500156348
+# Upstream round bottom X-position	0.105003127
+# Upstream round bottom Y-position	0.03000156446
+# Left round center X-position		-0.105
+# Left round center Y-position		0.035
+# Slope of downstream die side		-2.747477419
+# Y-intercept of parallel line		-1.329119688
+# Downstream round center Y-position	0.035
+# Downstream round center X-position	-0.4964989623
+# Downstream round side X-position	-0.5011974254
+# Downstream round side Y-position	0.03328989928
+# Web brick length			10.2
+# Web brick height			0.1
+# Web brick center X			0
+# Web brick center Y			-0.05
+# Downstream die CL X-position		-0.5014368393
+# Downstream die CL Y-position		0.03394768347
+# DS Curve circle center Y		0.3759303142
+# DS Curve circle radius		0.3639303142
+# DS Curve circle center X		-0.6259083375 
+# Downstream flat brick length		4.474091662
+# Downstream flat brick height		2.018
+# Downstream flat brick center X	-2.862954169
+# Downstream flat brick center Y	1.021
+# Downstream bead brick length		5.5
+# Downstream bead brick height		0.43
+# Downstream bead center X		-2.35
+# Downstream bead center Y		0.215
+# Upstream die CL X-position		0.4
+# Upstream die CL X-displacement	0.3
+# Upstream die CL Y-position		0.03562697893
+# Tangent of dynamic contact angle	1.465945179
+# Web dynamic CL x-displacement		0.02430307726
+# Web dynamic CL x-position		0.3756969227
+# End of dynamic CL slip region		0.3716969227
+# Target length of curve at DS die CL	0.01
+# Angular displacement for target	1.574361279 
+# X-displacement for target length	0.1150287676
+
+# These are needed to match fully-developed inflow to film outflow:
+# Outflow rate [mm^2/s]			24
+# Inverse of slot half-width		10
+# Average inflow speed			120
+# Peak inflow speed (Hagen-Poiesuille)	180
+# GD_PARAB BC coefficients:		180
+#					0
+#					-18000
+
+# These are to set the downstream web angle:
+# Sine of angle				0
+# Cosine of angle			1
+# Distance from pivot			4.6
+# Idler X-position			-5.1
+# Idler Y-position			0
+# PLANE_BC coefficients:		1
+#					-0
+#					5.1
+#
+# Another way from PRS
+#
+#                                    0           -5.1
+#                                    0.012 -5.1
+#
+#     0 -5.1
+#     4.600015652
+#     0.012 -5.1
+#     
+
+
+$ Film outflow plane coefficients
+$
+$   -0
+$   5.1 
+$   1
+$
+
+$Upstream angle calculations
+#      0.3487823687 
+
+-------------------------------------------------------------------------------
+		      FEM Problem Specifications
+-------------------------------------------------------------------------------
+FEM file			= slot.exoII
+Output EXODUS II file		= step5_out.exoII
+GUESS file			= contin.dat
+SOLN file			= soln.dat
+Write intermediate results	= yes
+
+-------------------------------------------------------------------------------
+			General Specifications
+-------------------------------------------------------------------------------
+Number of processors	= 1
+Output Level		= 0
+Debug			= 0 
+Initial Guess		= read
+Pad Sparse Matrix	= no
+Anneal Mesh on Output	= no
+
+-------------------------------------------------------------------------------
+		   Time Integration Specifications
+-------------------------------------------------------------------------------
+Time integration = steady
+
+-------------------------------------------------------------------------------
+			Solver Specifications
+-------------------------------------------------------------------------------
+# GMRES
+# Solution Algorithm			= gmres
+# Preconditioner			= dom_decomp
+# Subdomain Solver			= ilut
+# Size of Krylov subspace		= 200
+# Maximum Linear Solve Iterations	= 100
+# Orthogonalization			= modified
+#
+# LU
+# Solution Algorithm			= lu
+#
+# UMF
+Solution Algorithm			= umf
+#
+Number of Newton Iterations		= 30
+Newton correction factor		= 1
+Normalized Residual Tolerance		= 1.0e-10
+Residual Ratio Tolerance		= 1.0e-2
+Pressure Stabilization                  = yes
+Pressure Stabilization Scaling          = 1.0
+
+-------------------------------------------------------------------------------
+		  Boundary Condition Specifications
+-------------------------------------------------------------------------------
+Number of BC = -1
+
+## Geometry first
+##
+BC = GD_LINEAR  SS 30  R_MESH_NORMAL  0  MESH_POSITION2  0  0.0  -1.0
+BC = GD_TABLE   SS 30  R_MESH_NORMAL  0  MESH_POSITION1  0  1.0  LINEAR FILE=downstream_land.dat
+#BC = PLANE SS 20 1.0 0.0 0.0 0.2 
+BC = PLANE SS 20 0.0 1.0 0.0 -2.03 
+#BC = PLANE SS 40 1.0 0.0 0.0 0.0 
+BC = GD_LINEAR  SS 10  R_MESH_NORMAL  0  MESH_POSITION2  0  0.0  -1.0
+BC = GD_TABLE   SS 10  R_MESH_NORMAL  0  MESH_POSITION1  0  1.0  LINEAR FILE=upstream_land.dat
+#BC = PLANE  SS 60  0.0 1.0 0.0 -0.012
+BC = PLANE  SS 50  1.0 0.0 0.0 5.1
+$BC = DX  NS 60  0.0 1.0
+$BC = DY  NS 60  0.0 1.0
+#BC = DY  NS 61  0.0 1.0
+#BC = DY  NS 62  0.0 1.0
+#BC = DX  NS 63  0.0 1.0
+#BC = DY  NS 63  0.0 1.0
+#BC = GD_CIRC  SS 63  R_MESH_NORMAL 0 MESH_POSITION1 0 3.305622703 0.1 1.0
+#BC = GD_CIRC  SS 63  R_MESH_NORMAL 0 MESH_POSITION2 0 0.0 3.305622703 1.0
+
+## This next bc is to keep the upstream motion of the mesh from distorting
+## the downstream motion.
+##
+# BC = DX  NS  17  0.0
+BC = DX  NS  91  0.0
+BC = DY  NS  91  0.0
+BC = DY  NS  92  0.0
+BC = DX  NS  93  0.0
+
+## No slip surfaces
+##
+BC =  U  NS 10  0.0
+BC =  V  NS 10  0.0
+BC =  U  NS 30  0.0
+BC =  V  NS 30  0.0
+$BC = DX  NS 10  0.0
+$BC = DY  NS 10  0.0
+$BC = DX  NS 30  0.0
+$BC = DY  NS 30  0.0
+#BC =  U  NS 20  0.0
+#BC =  V  NS 20  0.0
+#BC =  U  NS 40  0.0
+#BC =  V  NS 40  0.0
+#BC =  U  NS 50  0.0
+#BC =  V  NS 50  0.0
+
+
+## Inflow 
+##
+BC = GD_LINEAR  SS 20  R_MOMENTUM2  0  VELOCITY2  0  0.0  1.0
+BC = GD_PARAB   SS 20  R_MOMENTUM2  0  MESH_POSITION1 0 180 0 -18000
+BC = VELO_TANGENT  SS 20  0  0.0  0.0  0.0
+BC = DX NS 20 0.0
+BC = DY NS 20 0.0
+
+## Web
+##
+BC = VELO_SLIP	SS 99  1000  -2000  0.0  0.0 
+#BC = V  NS 99  0.0
+#BC = U  NS 60  -2000
+#BC = V  NS 60  0.0  
+BC = VELO_TANGENT SS 60 0 -2000 0.0 0.0
+BC = VELO_NORMAL SS 60 0.0
+
+## Contact lines
+##
+## Upstream static contact line
+##
+BC =  U  NS 100  0.0
+BC =  V  NS 100  0.0
+$BC =  DX NS 100  0.0
+$BC =  DY NS 100  0.0
+
+## DCL
+##
+BC =  U  NS 200  0.0
+#BC =  U  NS 200  -2000
+BC =  V  NS 200  0.0
+#BC =  DX NS 200  0.0
+#BC =  DY NS 200  0.0
+
+## Now for menisci and DCL disting conditions
+##
+## First upstream
+## Do you want the kinematic condition at the upstream meniscus?
+##
+$BC = VELO_NORMAL  SS 70  0.0
+ BC = KINEMATIC_COLLOC  SS 70  0.0
+ BC = CAPILLARY  SS 70  125  -1365000  0.0
+ BC = CA  NS 100  0.90757  0.0  -1.0  0.0
+ BC = CA  NS 200  2.05949  0.0  1.0  0.0
+$$Remember this ol' trick. See tutorial. 
+ BC = GD_LINEAR SS 60 R_MESH2 0 MESH_POSITION1 0 -0 0.
+
+
+## The downstream
+## Do you want the kinematic condition at the downstream meniscus?
+##
+$BC = VELO_NORMAL  SS 40  0.0
+ BC = KINEMATIC_COLLOC  SS 40  0.0
+ BC = CAPILLARY  SS 40  125  0.0  0.0
+ BC = CAP_ENDFORCE  NS 400  1.0  0.0  0.0  125
+ BC = CA  NS 300  1.3  0.0  0.0  0.0
+$BC = DX  NS  300  0.0  1.0
+$BC = DY  NS  300  0.0  1.0
+ BC =  U  NS 300  0.0
+ BC =  V  NS 300  0.0
+
+
+
+## This is for the outflow boundary
+##
+BC = VELO_TANGENT  SS 50  0  0.0  0.0  0.0  0.0
+
+## Shell BC's for web
+#BC = DX NS 60 0.0
+#BC = DY NS 60 0.0
+$BC = DX NS 80 0.0
+$BC = DY NS 80 0.0
+
+$$$Upstream idler
+BC = DX NS 600 0.0
+BC = DY NS 600 0.3487823687 1.0
+
+$$Downstream idler
+BC = DX NS 500 0.0
+BC = DY NS 500 0.0
+
+
+
+#BC = SH_K NS 200 0.0
+BC = SH_K NS 500 0.0
+BC = SH_K NS 600 0.0
+$BC = SH_K NS 60 0.
+#BC = SH_K NS 80 0.0
+
+#BC = SH_TENS NS 200 10.0
+#BC = SH_TENS NS 500 10000.0
+BC = SH_TENS NS 600 50000000
+BC = SH_FLUID_STRESS SS 60 1.0
+
+END OF BC
+
+------------------------------------------------------------------------------
+			 Problem Description
+-------------------------------------------------------------------------------
+Number of Materials	= 3
+
+MAT			= fluid 1
+Coordinate System	= CARTESIAN
+Element Mapping		= isoparametric
+Mesh Motion		= ARBITRARY
+Number of bulk species	= 0
+
+Number of EQ = 5
+EQ = momentum1  Q1	U1	Q1  0.0  1.0  1.0  1.0  1.0  0.0
+EQ = momentum2  Q1	U2	Q1  0.0  1.0  1.0  1.0  1.0  0.0
+EQ = continuity	Q1	P 	Q1	 1.0                 0.0
+EQ = mesh1	Q1	D1	Q1  0.0  0.0  0.0  1.0  0.0  0.0
+EQ = mesh2	Q1	D2	Q1  0.0  0.0  0.0  1.0  0.0  0.0
+                                    div  mas  adv  bnd  dif  src   porous
+MAT = shell 2
+
+Coordinate System      = CARTESIAN
+Element Mapping        = isoparametric
+Mesh Motion            = ARBITRARY
+Number of bulk species = 0
+
+Number of EQ = 4
+EQ = shell_curvature Q1  K     Q1        1. 
+EQ = shell_tension   Q1  TENS  Q1        1. 
+EQ = mesh1      Q1 D1 Q1  0 0 1 1 0
+EQ = mesh2      Q1 D2 Q1  0 0 1 1 0
+                                      dif  src  por
+                                    div  mas  adv  bnd  dif  src   porous
+MAT = shell 3
+
+Coordinate System      = CARTESIAN
+Element Mapping        = isoparametric
+Mesh Motion            = ARBITRARY
+Number of bulk species = 0
+
+Number of EQ = 4
+EQ = shell_curvature Q1  K     Q1        1. 
+EQ = shell_tension   Q1  TENS  Q1        1. 
+EQ = mesh1      Q1 D1 Q1  0 0 1 1 0
+EQ = mesh2      Q1 D2 Q1  0 0 1 1 0
+                                      dif  src  por
+
+------------------------------------------------------------------------------
+		    Post Processing Specifications
+------------------------------------------------------------------------------
+Stream Function			= no

@@ -1,0 +1,98 @@
+Aprepro: ERR:  Improperly Nested ifdef/ifndef statements (input_axi_wet_restart, line 150)
+Copyright (c) 2002  Sandia Corporation.
+
+Under the terms of Contract DE-AC04-94AL85000, there is a non-exclusive
+license for use of this work by or on behalf of the U.S. Government. Export
+of this program may require a license from the United States Government.
+
+PRS, PAS, RRR, KSC, RAC, TAB, DRN, PLH, DAL, IDG, ACK, ACS, RBS, RRL, MMH, SRS
+HKM, RAR, EDW, PKN ...
+
+
+Number of unknowns            = 9890
+
+Number of matrix nonzeroes    = 283417
+		 Level set read from exodus database 
+
+	 Gradient norm error exceeds tolerance: 0.31585 > 0.3
+	 Huygens renormalization :     done. 
+
+=> Try for soln at t=11.041 with dt=0.001 [0 for 0] (BE)
+
+    N e w t o n  C o n v e r g e n c e  - I m p l i c i t   T i m e   S t e p
+
+  ToD    itn   L_oo    L_1     L_2     L_oo    L_1     L_2   lis  asm/slv (sec)
+-------- --- ------- ------- ------- ------- ------- ------- --- ---------------
+14:17:20 [0] 7.0e-03 1.8e-01 1.1e-02 4.5e-02 5.0e-01 6.3e-02  1  1.2e+00/4.3e-01
+14:17:21 [1] 5.6e-06 1.0e-05 5.7e-06 1.1e-03 5.2e-03 1.4e-03  1  1.1e+00/2.5e-01
+14:17:23 [2] 1.2e-07 1.6e-07 1.2e-07 3.4e-05 1.1e-03 1.2e-04  1  7.7e-01/2.5e-01
+scaled solution norms   4.216230e+00  3.419454e-01  8.763010e-01 
+
+CONSTANT DELTA_T          [, 1.3e-03, 3.2e-05, 3.0e-02, 8.0e-06]
+Predictor-corrector norm: [,   1 v  ,   1 y  ,   0 P  ,   1 F  ]
+
+	 Renormalization unnecessary ( 0.032881 < 0.3 ). 
+
+=> Try for soln at t=11.042 with dt=0.001 [1 for 1] (BE)
+
+    N e w t o n  C o n v e r g e n c e  - I m p l i c i t   T i m e   S t e p
+
+  ToD    itn   L_oo    L_1     L_2     L_oo    L_1     L_2   lis  asm/slv (sec)
+-------- --- ------- ------- ------- ------- ------- ------- --- ---------------
+14:17:24 [0] 1.6e-03 7.3e-03 2.3e-03 5.1e-02 1.8e-01 6.4e-02  1  7.6e-01/2.5e-01
+14:17:25 [1] 1.4e-06 2.4e-06 1.6e-06 1.4e-04 2.2e-03 2.3e-04  1  7.6e-01/2.5e-01
+14:17:26 [2] 3.0e-07 3.4e-07 3.0e-07 3.3e-05 1.1e-03 1.2e-04  1  7.7e-01/2.4e-01
+scaled solution norms   4.216230e+00  3.419480e-01  8.762963e-01 
+
+CONSTANT DELTA_T          [, 1.2e-03, 5.0e-07, 3.0e-02, 7.4e-08]
+Predictor-corrector norm: [,   1 v  ,   1 y  ,   0 P  ,   1 F  ]
+
+	 Renormalization unnecessary ( 0.0335363 < 0.3 ). 
+
+=> Try for soln at t=11.043 with dt=0.001 [2 for 2] (BE)
+
+    N e w t o n  C o n v e r g e n c e  - I m p l i c i t   T i m e   S t e p
+
+  ToD    itn   L_oo    L_1     L_2     L_oo    L_1     L_2   lis  asm/slv (sec)
+-------- --- ------- ------- ------- ------- ------- ------- --- ---------------
+14:17:27 [0] 1.2e-03 4.9e-03 1.8e-03 2.6e-03 1.9e-02 4.7e-03  1  7.7e-01/2.5e-01
+14:17:28 [1] 1.4e-07 3.1e-07 1.9e-07 3.1e-05 9.9e-04 1.2e-04  1  7.6e-01/2.5e-01
+scaled solution norms   4.216230e+00  3.419501e-01  8.762915e-01 
+
+CONSTANT DELTA_T          [, 1.1e-04, 3.9e-07, 1.1e-03, 3.3e-08]
+Predictor-corrector norm: [,   1 v  ,   1 y  ,   0 P  ,   1 F  ]
+
+	 Renormalization unnecessary ( 0.0342266 < 0.3 ). 
+
+=> Try for soln at t=11.044 with dt=0.001 [3 for 3] (BE)
+
+    N e w t o n  C o n v e r g e n c e  - I m p l i c i t   T i m e   S t e p
+
+  ToD    itn   L_oo    L_1     L_2     L_oo    L_1     L_2   lis  asm/slv (sec)
+-------- --- ------- ------- ------- ------- ------- ------- --- ---------------
+14:17:30 [0] 9.6e-04 3.8e-03 1.4e-03 1.9e-03 1.3e-02 3.0e-03  1  7.7e-01/2.5e-01
+14:17:31 [1] 1.7e-07 2.6e-07 1.9e-07 9.0e-06 2.4e-04 3.1e-05  1  7.7e-01/2.5e-01
+scaled solution norms   4.216230e+00  3.419521e-01  8.762867e-01 
+
+OK  7.8e-05 < 1.5 1.0e+01 [, 7.8e-05, 3.9e-07, 4.2e-04, 2.9e-08]
+Predictor-corrector norm: [,   1 v  ,   1 y  ,   0 P  ,   1 F  ]
+
+	 Renormalization unnecessary ( 0.0349499 < 0.3 ). 
+
+=> Try for soln at t=11.0455 with dt=0.0015 [4 for 4] (BE)
+
+    N e w t o n  C o n v e r g e n c e  - I m p l i c i t   T i m e   S t e p
+
+  ToD    itn   L_oo    L_1     L_2     L_oo    L_1     L_2   lis  asm/slv (sec)
+-------- --- ------- ------- ------- ------- ------- ------- --- ---------------
+14:17:32 [0] 1.4e-03 5.6e-03 2.0e-03 3.0e-03 2.0e-02 4.6e-03  1  7.7e-01/2.5e-01
+14:17:33 [1] 2.2e-07 3.6e-07 2.4e-07 4.8e-05 1.4e-03 1.7e-04  1  7.7e-01/2.6e-01
+scaled solution norms   4.216230e+00  3.419552e-01  8.762796e-01 
+
+OK  1.3e-04 < 1.5 1.0e+01 [, 1.3e-04, 1.1e-06, 1.4e-03, 4.6e-08]
+Predictor-corrector norm: [,   1 v  ,   1 y  ,   0 P  ,   1 F  ]
+
+	 Renormalization unnecessary ( 0.0360917 < 0.3 ). 
+
+Proc 0 runtime:       0.26 Minutes.
+

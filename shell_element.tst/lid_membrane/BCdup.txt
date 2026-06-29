@@ -1,0 +1,93 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 2 (proc node 2) (0.5, 0.5)
+ R_MOMENTUM1     gets   U               (6) from NS 1
+ R_MOMENTUM2     gets   V               (7) from NS 1
+ R_MESH1         gets   DX              (0) from NS 1
+ R_MESH2         gets   DY              (1) from NS 1
+
+At global node 3 (proc node 3) (-0.5, 0.5)
+ R_MOMENTUM1     gets   U               (6) from NS 1
+ R_MOMENTUM2     gets   V               (7) from NS 1
+ R_MESH1         gets   DX              (0) from NS 1
+ R_MESH2         gets   DY              (1) from NS 1
+
+At global node 18 (proc node 18) (0.428571, 0.5)
+ R_MOMENTUM1     gets   CAPILLARY       (9) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT    (8) from SS 2
+			CAPILLARY       (9) from SS 2
+ R_MESH1         gets   KINEMATIC       (12) from SS 2
+
+At global node 19 (proc node 19) (0.357143, 0.5)
+ R_MOMENTUM1     gets   CAPILLARY       (9) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT    (8) from SS 2
+			CAPILLARY       (9) from SS 2
+ R_MESH1         gets   KINEMATIC       (12) from SS 2
+
+At global node 20 (proc node 20) (0.285714, 0.5)
+ R_MOMENTUM1     gets   CAPILLARY       (9) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT    (8) from SS 2
+			CAPILLARY       (9) from SS 2
+ R_MESH1         gets   KINEMATIC       (12) from SS 2
+
+At global node 21 (proc node 21) (0.214286, 0.5)
+ R_MOMENTUM1     gets   CAPILLARY       (9) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT    (8) from SS 2
+			CAPILLARY       (9) from SS 2
+ R_MESH1         gets   KINEMATIC       (12) from SS 2
+
+At global node 22 (proc node 22) (0.142857, 0.5)
+ R_MOMENTUM1     gets   CAPILLARY       (9) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT    (8) from SS 2
+			CAPILLARY       (9) from SS 2
+ R_MESH1         gets   KINEMATIC       (12) from SS 2
+
+At global node 23 (proc node 23) (0.0714286, 0.5)
+ R_MOMENTUM1     gets   CAPILLARY       (9) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT    (8) from SS 2
+			CAPILLARY       (9) from SS 2
+ R_MESH1         gets   KINEMATIC       (12) from SS 2
+
+At global node 24 (proc node 24) (2.77556e-17, 0.5)
+ R_MOMENTUM1     gets   CAPILLARY       (9) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT    (8) from SS 2
+			CAPILLARY       (9) from SS 2
+ R_MESH1         gets   KINEMATIC       (12) from SS 2
+
+At global node 25 (proc node 25) (-0.0714286, 0.5)
+ R_MOMENTUM1     gets   CAPILLARY       (9) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT    (8) from SS 2
+			CAPILLARY       (9) from SS 2
+ R_MESH1         gets   KINEMATIC       (12) from SS 2
+
+At global node 26 (proc node 26) (-0.142857, 0.5)
+ R_MOMENTUM1     gets   CAPILLARY       (9) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT    (8) from SS 2
+			CAPILLARY       (9) from SS 2
+ R_MESH1         gets   KINEMATIC       (12) from SS 2
+
+At global node 27 (proc node 27) (-0.214286, 0.5)
+ R_MOMENTUM1     gets   CAPILLARY       (9) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT    (8) from SS 2
+			CAPILLARY       (9) from SS 2
+ R_MESH1         gets   KINEMATIC       (12) from SS 2
+
+At global node 28 (proc node 28) (-0.285714, 0.5)
+ R_MOMENTUM1     gets   CAPILLARY       (9) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT    (8) from SS 2
+			CAPILLARY       (9) from SS 2
+ R_MESH1         gets   KINEMATIC       (12) from SS 2
+
+At global node 29 (proc node 29) (-0.357143, 0.5)
+ R_MOMENTUM1     gets   CAPILLARY       (9) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT    (8) from SS 2
+			CAPILLARY       (9) from SS 2
+ R_MESH1         gets   KINEMATIC       (12) from SS 2
+
+At global node 30 (proc node 30) (-0.428571, 0.5)
+ R_MOMENTUM1     gets   CAPILLARY       (9) from SS 2
+ R_MOMENTUM2     gets   VELO_TANGENT    (8) from SS 2
+			CAPILLARY       (9) from SS 2
+ R_MESH1         gets   KINEMATIC       (12) from SS 2
+

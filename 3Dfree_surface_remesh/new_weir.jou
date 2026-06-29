@@ -1,0 +1,176 @@
+## /usr/local/eng_sci/cubit/version4/cubit-4.0_exe, Cubit Version 4.0.1-00200, Run on 12/19/2000 at 10:12:36 AM
+## Command Options:
+## -warning = On
+## -information = On
+import acis "new_weir_acis.sat" 
+imprint all 
+merge all 
+compress ids 
+label all off
+graph mode wire
+surface 54 size 0.5
+surface 51 46 size 0.5
+surface 54 scheme pave 
+surface 51 46 scheme pave
+mesh surface 54 
+mesh surf 51 46 
+curve 77 size 1 
+mesh curve 77 
+copy mesh curve 77 onto curve 78 sour vert 40 targ vert 41 
+copy mesh curve 77 onto curve 68 sour vert 40 targ vert 36
+copy mesh curve 77 onto curve 70 sour vert 40 targ vert 37
+copy mesh curve  77 onto curve 71 sour vert 40 targ vert 38
+vol 11 12 10 size 1
+vol 11 12 10 scheme auto
+#volume 11 scheme sweep sour surf 51 targ surf 48
+mesh volume 11 12 10 
+curve 24 size 1 
+curve 24 scheme bias 1.1 start vertex 15 
+mesh curve 24 
+copy mesh curve 24 onto curve 96 source vertex 15 target vertex 46 
+copy mesh curve 24 onto curve 93 source vertex 15 target vertex 45 
+copy mesh curve 24 onto curve 37 source vertex 15 target vertex 22 
+copy mesh curve 24 onto curve 27 source vertex 15 target vertex 17 
+volume 15 16 17 size 1 
+volume 15 16 17 scheme auto 
+mesh volume 15 16 17 
+curve 50 45 41 99 102 interval 5
+volume 18 19 20 size .5
+volume 18 19 20 scheme auto
+mesh vol 18 19 20
+curve 106 size 1
+curve 106 scheme dual 1.2
+mesh curve 106
+copy mesh curve 106 onto curve 107 source vert 24 targ vert 48
+copy mesh curve 106 onto curve 105 source vert 24 targ vert 47
+copy mesh curve 106 onto curve 103 source vert 24 targ vert 28
+copy mesh curve 106 onto curve 104 source vert 24 targ vert 26
+vol 21 22 23 size 1
+vol 21 22 23 scheme auto
+mesh vol 21 22 23
+
+curve 15 size 2
+curve 15 scheme bias 1.1 start vert 7
+mesh curve 15
+
+copy mesh curve 15 onto curve 14 source vert 7 targe vert 8
+copy mesh curve 15 onto curve 4 source vert 7 targe vert 1
+copy mesh curve 15 onto curve 7 source vert 7 targe vert 2
+copy mesh curve 15 onto curve 6 source vert 7 targe vert 3
+
+vol 1 2 3 size 2
+vol 1 2 3 scheme auto
+mesh vol 1 2 3
+
+
+curve 87 size 2
+curve 87 scheme bias 1.15 start vert 40
+mesh curve 87
+
+copy mesh curve 87 onto curve 86 sour vert 40 targ vert 38
+copy mesh curve 87 onto curve 22 sour vert 40 targ vert 13
+copy mesh curve 87 onto curve 20 sour vert 40 targ vert 11
+
+vol 13 scheme auto 
+mesh vol 13
+
+copy mesh surf 57 onto surf 61 sour vert 38 targe vert 37 sour curve 86 targ curve 89 nosmooth
+
+vol 14 scheme auto
+mesh vol 14
+
+
+copy mesh surf 14 onto surface 17 sour curve 22 targe curve 25 sour vert 13 targ vert 15 nosmooth
+copy mesh surf 16 onto surface 19 sour curve 24 targe curve 26 sour vert 15 targ vert 16 nosmooth
+
+vol 4 scheme auto
+mesh vol 4
+
+copy mesh surf 18 onto surf 21 sour curve 30 targ curve 36 sour vert 17 targ vert 22 nosmooth
+
+copy mesh surf 20 onto surf 23 sour curve 33 targ curve 36 sour vert 20 targ vert 22 nosmooth
+
+
+vol 5 scheme auto
+mesh vol 5
+
+copy mesh surf 17 onto surf 27 sour curve 25 targ curve 42 sour vert 15 targ vert 24 nosmooth
+
+vol 6 scheme auto
+mesh vol 6
+
+copy mesh surf 23 onto surf 31 sour curve 30 targ curve 44 sour vert 17 targ vert 26 nosmooth
+
+vol 7 scheme auto
+mesh vol 7
+
+
+copy mesh surf 27 onto surf 39 sour curve 42 targ curve 61 sour vert 23 targ vert 33 nosmooth
+copy mesh surf 83 onto surf 89 sour curve 106 targ curve 110 sour vert 7 targ vert 33 nosmooth
+
+vol 25 scheme auto
+mesh vol 25
+
+
+copy mesh surf 88 onto surf 87 sour curve 54 targ curve 53 sour vert 3 targ vert 2 nosmooth
+
+vol 24 scheme auto
+mesh vol 24
+
+copy mesh surf 39 onto surf 41 sour curve 61 targ curve 63 sour vert 7 targ vert 10 nosmooth
+copy mesh surf 8 onto surf 42 sour curve 15 targ curve 64 sour vert 7 targ vert 33 nosmooth
+
+vol 9 scheme auto
+mesh vol 9
+
+copy mesh surf 35 onto surf 36 sour curve 57 targ curve 58 sour vert 31 targ vert 32 nosmooth
+
+vol 8 scheme auto
+mesh vol 8
+
+
+graph mode hid
+
+nodeset 10 surface 60 59 46 54 51
+nodeset 20 surface 55 70 78 85
+nodeset 30 surface 65 21 87 80 30 72
+nodeset 35 surface 61 44 
+nodeset 40 surface 56 62 22 19 32 28 89 86 38 42
+nodeset 60 surface 52 58 67 15 75 25 82 90 9 40 12 3 36
+nodeset 64 surface 58 52 67 15
+nodeset 65 surface 75 25 82 90 40 9 12 3 36
+nodeset 70 surface 39 34 6 11 1
+nodeset 72 surface 27 31 71 77 74
+nodeset 75 surface 66 69 63 23 17
+nodeset 80 surface 13 5 10 41 37
+nodeset 33 surface 61 44 65 21
+nodeset 44 surface 30 72
+nodeset 55 surface 80 87
+nodeset 66 surface 48 53 43 20 14
+
+nodeset 100 curve 107 102 96 78
+nodeset 200 curve 18
+nodeset 300 curve 53 1
+
+sideset 10 surface 60 59 46 54 51
+sideset 20 surface 55 70 78 85
+sideset 30 surface 65 21 87 80 30 72
+sideset 35 surface 61 44 
+sideset 40 surface 56 62 22 19 32 28 89 86 38 42
+sideset 60 surface 52 58 67 15 75 25 82 90 9 40 12 3 36
+sideset 70 surface 39 34 6 11 1
+sideset 72 surface 27 31 71 77 74
+sideset 75 surface 66 69 63 23 17
+sideset 80 surface 13 5 10 41 37
+sideset 33 surface 61 44 65 21
+sideset 44 surface 30 72
+sideset 55 surface 80 87
+sideset 66 surface 48 53 43 20 14
+sideset 64 surface 58 52 67 15
+sideset 65 surface 75 25 82 90 40 9 12 3 36
+
+block 1 vol all
+block 1 element type hex8
+
+
+export genesis "new_weir.exoII"

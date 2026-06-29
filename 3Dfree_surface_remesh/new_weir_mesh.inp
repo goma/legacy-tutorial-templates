@@ -1,0 +1,164 @@
+{include("new_weir.defs")}
+
+FEM File Specifications
+-- ---- --------------
+FEM file                         = contin.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results       = yes
+Anneal Mesh on Output            = yes
+
+General Specifications
+------- --------------
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0 
+#Initial Guess                    = zero
+Initial Guess                    = read_exoII
+
+Time Integration Specifications
+---- ----------- --------------
+Time integration                 = steady
+delta_t                          = 5.0e-6
+Maximum number of time steps     = 200
+Maximum time                     = 1
+Minimum time step                = 1e-9
+Maximum time step                = .008
+Time step parameter		 = 0.5
+Time step error                  = 1e-1 0 1 1 0 0 0 0
+Printing Frequency		 = 10
+Initial Time 			 = 0.0
+
+
+Continuation Specification
+
+Continuation 			= none
+Continuation Type		= MT
+Boundary conditition ID		= 0
+Boundary condition data float tag = 0
+Material id			= 1
+Material property tag		= 6000
+Material property tag subindex  = 0
+Initial parameter value		=  10000
+Final parameter value		= 1
+delta_s				= 100
+Maximum number of path steps	= 10000
+Minimum path step 		= 0.00001
+Maximum path step		= 100000.0
+Continuation Printing Frequency	= 1
+
+Solver Specifications
+------ --------------
+Solution Algorithm               = gmres
+Preconditioner                   = ilut
+Matrix Scaling                   = row_sum
+Matrix reorder                   = rcm
+Matrix ILUT fill factor          = 2.0
+#Matrix drop tolerance            = 1.e-9
+#Matrix Scaling                   = sym_diag
+Matrix residual norm type        = r0
+#Matrix output type               = 10
+Matrix factorization overlap     = none
+#Matrix factorization reuse       = calc
+Matrix drop tolerance            = 0
+Matrix polynomial order          = 3
+Size of Krylov subspace          = 300
+Orthogonalization                = modified
+Maximum Linear Solve Iterations  = 300
+Number of Newton Iterations      = 10 
+Newton correction factor         = 1  
+Normalized Residual Tolerance    = 1e-10
+Residual Ratio Tolerance         = 1e-8
+Pressure Stabilization           = no
+Pressure Stabilization Scaling   = .0
+
+Boundary Condition Specifications
+-------- --------- --------------
+Number of BC			 = -1
+
+
+BC = PLANEZ SS 20 0 0 1 0 
+
+BC = PLANEY SS 33 0 1 0 0
+
+BC = PLANEX SS 55 1 0 0 {-10.1*scale}
+
+BC = SPLINE SS 44 {scale*10.0} {-0.1*scale} {scale*0.1}
+
+BC = DX NS 66 0.0
+
+BC = DY NS 70 0.0
+BC = DY NS 72 0.0
+BC = DX NS 75 0.0
+
+BC = DZ NS 40 0.0
+
+BC = DX NS 10 0.0
+
+BC = DX NS 80 0.0
+BC = DY NS 80 0.0
+BC = DZ NS 80 0.0
+
+
+
+END OF BC
+
+
+Rotation Specifications =
+
+ROT = MESH SURFACE 44 SPLINE 44 T2 0 T1 0 SEED 0 0 1
+
+ROT = MESH EDGE 44 33 SPLINE 44 PLANEY 33 T 0 NONE
+ROT = MESH EDGE 44 55 PLANEX 55 SPLINE 44 T 0 NONE
+ROT = MESH EDGE 44 20 SPLINE 44 T 0 PLANEZ 20 NONE
+ROT = MESH EDGE 44 40 SPLINE 44 T 0 DZ 40 NONE
+
+ROT = MESH VERTEX 44 33 20 SPLINE 44 PLANEY 33 PLANEZ 20 NONE
+ROT = MESH VERTEX 44 55 20 PLANEX 55 SPLINE 44 PLANEZ 20 NONE
+ROT = MESH VERTEX 44 33 40 SPLINE 44 PLANEY 33 DZ 40 NONE
+ROT = MESH VERTEX 44 55 40 PLANEX 55 SPLINE 44 DZ 40 NONE
+
+END OF ROT
+
+
+Problem Description
+------- -----------
+Number of Materials		= 1
+MAT = newt 1
+	Coordinate System	= CARTESIAN
+	Element Mapping		= isoparametric
+	Mesh Motion		= ARBITRARY
+	Number of bulk species	= 0
+	Number of EQ		= 3
+
+
+	EQ = mesh1       Q1 D1 Q1   0 0 0 1 0 0 
+	EQ = mesh2       Q1 D2 Q1   0 0 0 1 0 0 
+	EQ = mesh3       Q1 D3 Q1   0 0 0 1 0 0 
+				  - - - - - - -
+                                  d m a b d s p
+				  i a d n i r o
+				  v s v d f c r
+				    s     f   o
+			                      u
+					      s
+Post Processing Specifications
+---- ---------- -------------- 
+Stream Function			= no
+Streamwise normal stress	= no
+Pressure contours		= no
+Second Invarient of Strain	= no
+Mesh Dilatation			= no
+Navier Stokes Residuals		= yes
+Moving Mesh Residuals		= no
+Mass Diffusion Vectors		= no
+Mass Fluxlines			= no
+Energy Conduction Vectors	= no
+Energy Fluxlines		= no
+Time Derivatives		= no
+Mesh Stress Tensor		= no
+
+
+Post Processing Fluxes =
+END OF FLUX

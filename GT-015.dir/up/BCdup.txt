@@ -1,0 +1,1762 @@
+
+At node 6:
+ R_MOMENTUM1     gets   SURFTANG        from NS 1400
+			CAPILLARY       from SS 6
+
+ R_MOMENTUM2     gets   SURFTANG        from NS 1400
+			CAPILLARY       from SS 6
+
+ R_MESH1         gets   PLANE           from SS 8
+
+ R_MESH2         gets   KINEMATIC       from SS 6
+
+
+At node 16:
+ R_MOMENTUM1     gets   U               from NS 9
+
+ R_MOMENTUM2     gets   V               from NS 9
+			VELO_TANGENT    from SS 8
+
+ R_MESH1         gets   PLANE           from SS 8
+
+ R_MESH2         gets   PLANE           from SS 9
+
+
+At node 191:
+ R_MOMENTUM1     gets   U               from NS 9
+			VELO_SLIP       from SS 21
+
+ R_MOMENTUM2     gets   V               from NS 9
+			V               from NS 21
+			VELO_SLIP       from SS 21
+
+ R_MESH1         gets   PLANE           from SS 9
+
+
+At node 210:
+ R_MOMENTUM1     gets   U               from NS 700
+			VELO_SLIP       from SS 21
+			CAPILLARY       from SS 23
+
+ R_MOMENTUM2     gets   V               from NS 21
+			V               from NS 700
+			VELO_SLIP       from SS 21
+			CAPILLARY       from SS 23
+
+ R_MESH1         gets   CA              from NS 700
+
+ R_MESH2         gets   PLANE           from SS 9
+
+
+At node 215:
+ R_MOMENTUM1     gets   U               from NS 1
+			U               from NS 100
+			CAPILLARY       from SS 23
+
+ R_MOMENTUM2     gets   V               from NS 1
+			V               from NS 100
+			CAPILLARY       from SS 23
+
+ R_MESH1         gets   CA              from NS 100
+
+ R_MESH2         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 220:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 221:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 222:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 223:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 224:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 225:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 226:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 227:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 228:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 229:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 230:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 231:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 232:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 233:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 234:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 235:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 236:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 237:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 238:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 239:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 240:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 241:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 242:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 243:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 244:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 245:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   V               from NS 1
+			VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+ R_MESH2         gets   PLANE           from SS 3
+
+
+At node 246:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 247:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 248:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 249:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 250:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 251:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 252:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 253:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 254:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 255:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 256:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 257:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 258:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 259:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 260:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 261:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 262:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 263:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   V               from NS 1
+			VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+ R_MESH2         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 264:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 265:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 266:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 267:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 268:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 269:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 270:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 271:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 272:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 273:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 274:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 275:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 276:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 277:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 278:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 279:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 280:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 281:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 282:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 283:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 284:
+ R_MOMENTUM1     gets   U               from NS 1
+			U               from NS 400
+			CAPILLARY       from SS 6
+
+ R_MOMENTUM2     gets   V               from NS 1
+			V               from NS 400
+			CAPILLARY       from SS 6
+
+ R_MESH1         gets   CA              from NS 400
+
+ R_MESH2         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 285:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 286:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 287:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 288:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 289:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 290:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 291:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 292:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 293:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 294:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 295:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 296:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 297:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 298:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 299:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 300:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 301:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 302:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 303:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 304:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 305:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 306:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 307:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 308:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 309:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 310:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 311:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 312:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 961:
+ R_MOMENTUM1     gets   VELO_SLIP       from SS 21
+
+ R_MOMENTUM2     gets   V               from NS 21
+			VELO_SLIP       from SS 21
+
+ R_MESH1         gets   PLANE           from SS 9
+
+
+At node 971:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 972:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 973:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 974:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 975:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 976:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 977:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 978:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 979:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 980:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 981:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 982:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 983:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 984:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 985:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 986:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 987:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 988:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 989:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 990:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 991:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 992:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 993:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 994:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 995:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 996:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 997:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 998:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 999:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1000:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1001:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1002:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1003:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1004:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1005:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1006:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1007:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1008:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1009:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1010:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1011:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1012:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1013:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 1
+			GD_TABLE        from SS 1
+
+
+At node 1014:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 1015:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 1016:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 1017:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 1018:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 1019:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 1020:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 1021:
+ R_MOMENTUM1     gets   GD_LINEAR       from SS 3
+			GD_PARAB        from SS 3
+
+ R_MOMENTUM2     gets   VELO_TANGENT    from SS 3
+
+ R_MESH1         gets   PLANE           from SS 3
+
+
+At node 1022:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1023:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1024:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1025:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1026:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1027:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1028:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1029:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1030:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1031:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1032:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1033:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1034:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1035:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1036:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1037:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1038:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1039:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1040:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1041:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1042:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1043:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1044:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1045:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1046:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1047:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1048:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1049:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1050:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1051:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1052:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1053:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1054:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1055:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1056:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1057:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1058:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1059:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1060:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1061:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1062:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+
+At node 1063:
+ R_MOMENTUM1     gets   U               from NS 1
+
+ R_MOMENTUM2     gets   V               from NS 1
+
+ R_MESH1         gets   GD_LINEAR       from SS 5
+			GD_TABLE        from SS 5
+
+

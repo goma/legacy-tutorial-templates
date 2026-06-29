@@ -1,0 +1,164 @@
+{Include(slot.geom)}
+
+-------------------------------------------------------------------------------
+		      FEM Problem Specifications
+-------------------------------------------------------------------------------
+FEM file			= slot.exoII
+Output EXODUS II file		= slot-stab-out.exoII
+GUESS file			= WHOCARES
+SOLN file			= slot-stab-soln.dat
+Write intermediate results	= no
+
+-------------------------------------------------------------------------------
+			General Specifications
+-------------------------------------------------------------------------------
+Number of processors	= 1
+Output Level		= 2
+Debug			= 0 
+Initial Guess		= read_exoII_file slot-stab-in.exoII
+Pad Sparse Matrix	= no
+Anneal Mesh on Output	= no
+
+-------------------------------------------------------------------------------
+		   Time Integration Specifications
+-------------------------------------------------------------------------------
+Time integration = steady
+
+-------------------------------------------------------------------------------
+			Solver Specifications
+-------------------------------------------------------------------------------
+Solution Algorithm			= umf
+UMF XDIM				= 10000000
+UMF IDIM				= 10000000
+Number of Newton Iterations		= 50
+#Newton correction factor		= 0.7 1.0e-5  0.4 1.0e-4  0.2 1.0e-3
+#Newton correction factor		= 0.95 1.0e-5 0.7 1.0e-4 0.45 1.0e-3
+Newton correction factor		= 1
+Normalized Residual Tolerance		= 1.0e-13
+Residual Ratio Tolerance		= 1.0e-2
+
+------------------------------------------------------------
+                 Eigensolver Specifications
+------------------------------------------------------------
+Linear Stability		= yes
+Eigen Number of modes		= 10
+Eigen Record modes		= 0
+Eigen Size of Krylov subspace	= 120
+Eigen Maximum Iterations	= 100
+Eigen Number of Filter Steps	= 4
+Eigen Recycle			= no
+Eigen Tolerance			= 1.0e-16
+Eigen Initial Vector Weight	= 0.1
+Eigen Initial Shifts		= E_SHIFT E_SHIFT E_SHIFT E_SHIFT
+
+-------------------------------------------------------------------------------
+		  Boundary Condition Specifications
+-------------------------------------------------------------------------------
+Number of BC = -1
+
+BC = FIX NS 1 MESH_DISPLACEMENT1 0.0
+BC = FIX NS 1 MESH_DISPLACEMENT2 0.0
+BC = FIX NS 3 MESH_DISPLACEMENT1 0.0
+BC = FIX NS 3 MESH_DISPLACEMENT2 0.0
+BC = FIX NS 9 MESH_DISPLACEMENT1 0.0
+BC = FIX NS 9 MESH_DISPLACEMENT2 0.0
+BC = FIX NS 21 MESH_DISPLACEMENT1 0.0
+BC = FIX NS 21 MESH_DISPLACEMENT2 0.0
+
+## Geometry first
+##
+BC = PLANE  SS  8  {a8}  {b8}  {c8}  {d8}
+## To release this you have to start with theta=1.45
+##
+## This next bc is to keep the upstream motion of the mesh from distorting
+## the downstream motion.
+##
+# BC = DX  NS  17  0.0
+
+## No slip surfaces
+##
+BC =  U  NS  1  0.0
+BC =  V  NS  1  0.0
+
+## Inflow 
+##
+BC = GD_LINEAR  SS  3  R_MOMENTUM1  0  VELOCITY2  0  0.0  1.0
+BC = GD_PARAB   SS  3  R_MOMENTUM1  0  MESH_POSITION1  0  { -6.0 * inflow_speed * x6_new * x5_new/S2/S2 }  { 6.0 * inflow_speed * (x6_new + x5_new)/S2/S2 }  { -6.0 * inflow_speed/S2/S2 }
+BC = VELO_TANGENT  SS  3  0  0.0  0.0  0.0
+
+## Web
+##
+BC = VELO_SLIP	SS  21  {1.0/beta}  {webspeed}  0.0  0.0 
+BC = U  NS  9  {webspeed}
+BC = V  NS  9  0.0  
+BC = V  NS  21  0.0
+
+## Contact lines
+##
+## Upstream static contact line
+##
+BC =  U  NS  100  0.0
+BC =  V  NS  100  0.0
+
+## DCL
+##
+BC =  U  NS  700  0.0
+BC =  V  NS  700  0.0
+
+## Downstream static separation line
+##
+BC =  U  NS  400  0.0
+BC =  V  NS  400  0.0
+
+## Now for menisci and DCL disting conditions
+##
+## First upstream
+## Do you want the kinematic condition at the upstream meniscus?
+##
+# BC = VELO_NORMAL  SS  23  0.0
+BC = KINEMATIC  SS  23  0.0
+BC = CAPILLARY  SS  23  {surface_tension}  {vacuum}  0.0
+## Use this to get to really low backpressures
+##
+# BC = CA  NS  700  1.50757  0.0  -1.0  0.0
+
+## The downstream
+## Do you want the kinematic condition at the downstream meniscus?
+##
+# BC = VELO_NORMAL  SS  6  0.0
+BC = KINEMATIC  SS  6  0.0
+BC = CAPILLARY  SS  6  {surface_tension}  0.0  0.0
+BC = SURFTANG  NS  1400  1.0  0.0  0.0  {surface_tension}
+
+## This is for the outflow boundary
+##
+BC = VELO_TANGENT  SS  8  0  0.0  0.0  0.0  0.0
+
+END OF BC
+
+------------------------------------------------------------------------------
+			 Problem Description
+-------------------------------------------------------------------------------
+Number of Materials	= 1
+MAT			= fluid 1
+Coordinate System	= CARTESIAN
+Element Mapping		= isoparametric
+Mesh Motion		= ARBITRARY
+Number of bulk species	= 0
+
+Number of EQ = 5
+EQ = momentum1  Q2	U1	Q2  0.0  1.0  1.0  1.0  1.0  0.0
+EQ = momentum2  Q2	U2	Q2  0.0  1.0  1.0  1.0  1.0  0.0
+EQ = continuity	Q1	P 	Q1	 1.0                 0.0
+EQ = mesh1	Q2	D1	Q2  0.0  0.0  0.0  1.0  0.0  0.0
+EQ = mesh2	Q2	D2	Q2  0.0  0.0  0.0  1.0  0.0  0.0
+                                    div  mas  adv  bnd  dif  src   porous
+
+------------------------------------------------------------------------------
+		    Post Processing Specifications
+------------------------------------------------------------------------------
+Stream Function			= no
+Streamwise normal stress	= no
+Pressure contours		= no
+Vorticity Vector		= no
+Velocity Divergence		= no

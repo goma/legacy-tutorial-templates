@@ -1,0 +1,86 @@
+#!/bin/csh
+#
+# Set environment variable GOMA_VERSION when entering test directory
+
+# Define Goma Errors to be used as search strings in error file
+
+     set SEGF = 'Segmentation'
+     set DEFG = 'Deformation'
+     set BUS  = 'Bus'
+     set NAN  = 'NaN'
+
+set strliste = ( $SEGF \
+                 $DEFG \
+                 $BUS \
+                 $NAN )
+                
+
+#Define Goma Messages to be used as search strings in output file
+
+     set DUN  = 'done'
+
+set strlisto = ( $DUN  )
+
+
+#Problem 3Dslot
+#==============
+
+#cd $PROBLEM_DIR
+
+#Flags and files are:
+
+ set AF = '-a'
+ set IF = '-i' 
+ set IFILE = 'input'
+ set EF = '-se'
+ set EFILE = 'serr.3ds'
+ set OF = '-so'
+ set OFILE = 'sout.3ds'
+
+echo " "
+echo "Current Directory:" `pwd`  " Running problem $IFILE."
+echo " "
+
+set NP = 4
+set GOMA_VERSION = ~/_temp/src/goma
+
+#Run
+  brk -n $NP brk_udp.in contin.exoII
+
+/usr/local/mpich-1.1.2/bin/mpirun -machinefile machinelist -np $NP  $GOMA_VERSION $AF $IF $IFILE $EF $EFILE $OF $OFILE
+
+  fix -n $NP out
+  fix -n $NP anneal
+
+    rm *1of4*
+    rm *2of4*
+    rm *3of4*
+    rm *4of4*
+
+#Check for Error Messages
+foreach current_job ($strliste)
+#  echo " ** Search for $current_job in" $EFILE
+  if ($current_job == $SEGF) then
+    set current_job = "$SEGF Fault"
+  else if ($current_job == $DEFG) then
+    set current_job = "$DEFG Gradient"
+  else if ($current_job == $BUS) then
+    set current_job = "$BUS Error"
+  endif
+  grep "$current_job" $EFILE
+  set temp_status = $status
+  if ($temp_status == 0) then
+    echo " String "$current_job" found; check results."
+    exit
+  endif
+end
+
+#Check for Output Messages
+foreach current_job ($strlisto)
+#  echo " ** Search for" $current_job "in" $OFILE
+  grep $current_job $OFILE
+  set temp_status = $status
+  if ($temp_status != 0) then
+    echo " String "$current_job" not found; job did not finish normally."
+  endif
+end

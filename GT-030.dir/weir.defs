@@ -1,0 +1,38 @@
+$ viscosity = {mu=12150.} P
+$ density   = {rho= 0.905} gm/cm3
+$ Length scale    = { Ls = 1.0 } cm
+$ Velocity scale  = { Us = 5.*0.01637*2.5/0.905 } cm/s
+$ surface tension = {sig = mu*Us/300.0 } dyn/cm
+$ heat capacity = {Cp = 1.344e7} cgs
+$ thermal conductivity = {kth = 1.4e5} cgs
+$ convective heat transfer coef = { hcon = 1500} cgs
+
+$ geometry scale = {scale=1.0}
+
+$ scaled length  = { Ls = Ls/scale}
+
+$ Re1 = { Re1 = rho*Us*Ls/mu }
+$ Ca1 = { Ca1 =5.46 }
+$ St1 = { St1 = mu*Us/(rho*980*Ls*Ls)}
+$ Pr1 = { Pr1 = mu*Cp/kth}
+$ Nu1 = { Nu1 = hcon*Ls/kth}
+
+
+$ viscosity2 = {mu2=0.1215} P
+$ density2   = {rho2= 0.746e-3} gm/cm3
+$ Length scale2    = { Ls2 = 1.0 } cm
+$ Velocity scale2  = { Us2 = 0.0001} cm/s
+$ surface tension2 = {sig2 = mu2*Us2/300.0 } dyn/cm
+$ heat capacity2 = {Cp2 = 1.344e7} cgs
+$ thermal conductivity2 = {kth2 = 1.4e5} cgs
+$ convective heat transfer coef2 = { hcon2 = 1500} cgs
+
+$ geometry scale2 = {scale2=1.0}
+
+$ scaled length2  = { Ls2 = Ls2/scale2}
+
+$ Re2 = { Re2 = rho2*Us*Ls2/mu }
+$ Ca2 = { Ca2 =5.46 }
+$ St2 = { St2 = mu2*Us2/(rho2*980*Ls2*Ls2)}
+$ Pr2 = { Pr2 = mu2*Cp2/kth2}
+$ Nu2 = { Nu2 = hcon2*Ls2/kth2}

@@ -1,0 +1,10 @@
+$$$ BlotII2 out.exoII.just_before_remesh cps ""
+DETOUR
+QA OFF
+OUTLINE OFF
+ZOOM -30.0000E-3 30.0000E-3 0.140000 0.158000
+CONT T22_RS
+mlines
+PLOT
+$$$ Nodal= T22_RS                           FMIN= -1.15782E+05 FMAX=  3.92260E+04
+EXIT

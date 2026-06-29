@@ -1,0 +1,17 @@
+## /usr/local/bin/cubit_Sep1698, Cubit Version 2.0.3-16, Run on 09/16/98 at 03:24:51 PM
+## Command Options:
+## -warning = On
+## -information = On
+nodeset associativity on 
+set associativity complete on 
+import free mesh "out.exoII" step 19
+label surface on 
+display 
+curve 1 interval 10
+curve 2 interval 50
+curve 3 interval 20
+curve 4 interval 50
+surface 1 scheme pave
+mesh surface 1
+export genesis "rem.gen" 
+

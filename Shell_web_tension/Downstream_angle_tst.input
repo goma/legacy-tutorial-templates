@@ -1,0 +1,90 @@
+# step1.input: Find the steady-state solution on the coarse
+# mesh with all contact lines fixed.
+#
+
+{Include(slot.geom)}
+
+-------------------------------------------------------------------------------
+		      FEM Problem Specifications
+-------------------------------------------------------------------------------
+FEM file			= slot.exoII
+Output EXODUS II file		= step6_out.exoII
+GUESS file			= contin.dat
+SOLN file			= soln.dat
+Write intermediate results	= yes
+
+-------------------------------------------------------------------------------
+			General Specifications
+-------------------------------------------------------------------------------
+Number of processors	= 1
+Output Level		= 0
+Debug			= 0 
+$Initial Guess		= read_exoII_file tmp.int
+Initial Guess		= read
+Pad Sparse Matrix	= no
+Anneal Mesh on Output	= no
+
+-------------------------------------------------------------------------------
+		   Time Integration Specifications
+-------------------------------------------------------------------------------
+Time integration = steady
+
+-------------------------------------------------------------------------------
+			Solver Specifications
+-------------------------------------------------------------------------------
+# GMRES
+# Solution Algorithm			= gmres
+# Preconditioner			= dom_decomp
+# Subdomain Solver			= ilut
+# Size of Krylov subspace		= 200
+# Maximum Linear Solve Iterations	= 100
+# Orthogonalization			= modified
+#
+# LU
+# Solution Algorithm			= lu
+#
+# UMF
+Solution Algorithm			= umf
+#
+Number of Newton Iterations		= 30
+Newton correction factor		= 1
+Normalized Residual Tolerance		= 1.0e-10
+Residual Ratio Tolerance		= 1.0e-2
+Pressure Stabilization                  = yes
+Pressure Stabilization Scaling          = 1.0
+
+-------------------------------------------------------------------------------
+		  Boundary Condition Specifications
+-------------------------------------------------------------------------------
+Number of BC = -1
+
+## Geometry first
+##
+BC = DX NS 700 0.
+BC = DY NS 700 0.
+
+BC = PLANE  SS 50  {a50} {b50} 0.0 {d50}
+
+BC = DX NS 500 {xnew_1 - xold_1} 1.0
+BC = DY NS 500 {ynew_1 - yold_1} 1.0
+
+END OF BC
+------------------------------------------------------------------------------
+			 Problem Description
+-------------------------------------------------------------------------------
+Number of Materials	= 1
+
+MAT			= fluid 1
+Coordinate System	= CARTESIAN
+Element Mapping		= isoparametric
+Mesh Motion		= ARBITRARY
+Number of bulk species	= 0
+
+Number of EQ = 2
+EQ = mesh1	Q1	D1	Q1  0.0  0.0  0.0  1.0  0.0  0.0
+EQ = mesh2	Q1	D2	Q1  0.0  0.0  0.0  1.0  0.0  0.0
+                                    div  mas  adv  bnd  dif  src   porous
+------------------------------------------------------------------------------
+		    Post Processing Specifications
+------------------------------------------------------------------------------
+Stream Function			= no

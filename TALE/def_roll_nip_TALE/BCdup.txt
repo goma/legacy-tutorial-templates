@@ -1,0 +1,286 @@
+
+At node 1:
+ R_MESH1         gets KIN_DISPLACEMENT from SS 1,
+ R_MESH2         gets DY              from NS 8,
+ R_SOLID1        gets DX_RS           from NS 1, DX_RS           from NS 8,
+ R_SOLID2        gets DY_RS           from NS 1, DY_RS           from NS 8,
+
+At node 2:
+ R_MOMENTUM1     gets NO_SLIP_RS      from SS 2,
+ R_MOMENTUM2     gets NO_SLIP_RS      from SS 2,
+ R_MESH1         gets PLANE           from SS 5,
+ R_MESH2         gets DY              from NS 8, KIN_DISPLACEMENT from SS 2,
+ R_SOLID1        gets DX_RS           from NS 8, SOLID_FLUID_RS  from SS 2,
+ R_SOLID2        gets DY_RS           from NS 8, SOLID_FLUID_RS  from SS 2,
+
+At node 218:
+ R_MOMENTUM1     gets NO_SLIP_RS      from SS 2,
+ R_MOMENTUM2     gets NO_SLIP_RS      from SS 2,
+ R_MESH1         gets PLANE           from SS 6,
+ R_MESH2         gets DY              from NS 7, KIN_DISPLACEMENT from SS 2,
+ R_SOLID1        gets DX_RS           from NS 7, SOLID_FLUID_RS  from SS 2,
+ R_SOLID2        gets DY_RS           from NS 7, SOLID_FLUID_RS  from SS 2,
+
+At node 228:
+ R_MESH1         gets KIN_DISPLACEMENT from SS 1,
+ R_MESH2         gets DY              from NS 7,
+ R_SOLID1        gets DX_RS           from NS 1, DX_RS           from NS 7,
+ R_SOLID2        gets DY_RS           from NS 1, DY_RS           from NS 7,
+
+At node 358:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets PLANE           from SS 5,
+ R_MESH2         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 362:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 363:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 364:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 365:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 366:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 367:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 368:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 369:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 370:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 371:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 372:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 373:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 374:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 375:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 376:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 426:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 427:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 428:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 429:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 430:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 431:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 432:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 433:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 434:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 435:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 436:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 437:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 438:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 439:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 440:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 606:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets PLANE           from SS 6,
+ R_MESH2         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 607:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 608:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 609:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 610:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 611:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 612:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 613:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 614:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 615:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 646:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 647:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 648:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 649:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 650:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 651:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 652:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 653:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 654:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+
+At node 655:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 4,
+ R_MOMENTUM2     gets VELO_TANGENT    from SS 4,
+ R_MESH1         gets GD_PARAB        from SS 4, GD_PARAB        from SS 4,
+

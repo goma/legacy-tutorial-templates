@@ -1,0 +1,53 @@
+
+I found this problem a bit easier than forward roll coating.   I chose
+the initial conditions to be in the same ballpark as those for forward
+roll in forward.8 and forward.9.
+
+Key points:
+
+1) start with a small density.  Ramp it up later.  This is set in liquid.mat
+2) the gap I started with is 0.01 cm, or 100 microns.  I tried a larger gap
+at first but the right hand film split would not converge with major 
+relaxation.
+3) This is all about an initial guess.  PLEASE learn from the forward roll 
+coating template the controls on locating your initial guess for the film
+split and the rolling bank.  There are two sets of offset angles you have
+to become familiar with.  I hunted around with the x20 and related offset
+angles to come up with these settings.  I would guess a value, i.e., 2.6 
+degrees, set the extent of the film split region, i.e., 2.7 degrees, which
+means the mesh around the film split is 0.1 degrees, generate a mesh,
+get a fixed grid solution, and then release the meniscus with  0.01 relaxation
+and observe which way it wants to go.  Several trial and errors nailed the
+settings here.
+
+4) The left and dcl/outflow meniscus was also iterated on this way. The
+key here is that under these settings, that dcl wants to locate WAY into
+the nip.  So I started over with a mesh that more-or-less follows that.
+Observe the interaction of points 117 and surround points to control this.
+This is explained in several forward roll coating memos. 
+
+The following relaxation schemes worked:
+
+Fixed case
+
+goma -a -i roll_input -r 1.0
+
+
+right meniscus or film split
+#
+goma -a -i roll_input -r 0.005 -n 30
+cp out.exoII out.exoII.tmp
+cp soln.dat contin.dat.1
+cp soln.dat contin.dat
+goma -a -i roll_input -r 0.03 -n 20
+cp soln.dat contin.dat
+goma -a -i roll_input -r 0.2 -n 20
+cp soln.dat contin.dat
+goma -a -i roll_input -r 1.0
+
+Left, DCL meniscus
+goma -a -i roll_input -r 0.1
+cp soln.dat contin.dat
+goma -a -i roll_input -r 1.0
+
+

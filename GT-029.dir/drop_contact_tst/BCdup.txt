@@ -1,0 +1,904 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 1 (proc node 1) (1.5, -1.5)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 2 (proc node 2) (1.5, 1.5)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 3 (proc node 3) (-1.5, 1.5)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 4 (proc node 4) (-1.5, -1.5)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 5 (proc node 5) (1.5, -1.45)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 6 (proc node 6) (1.5, -1.4)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 7 (proc node 7) (1.5, -1.35)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 8 (proc node 8) (1.5, -1.3)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 9 (proc node 9) (1.5, -1.25)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 10 (proc node 10) (1.5, -1.2)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 11 (proc node 11) (1.5, -1.15)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 12 (proc node 12) (1.5, -1.1)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 13 (proc node 13) (1.5, -1.05)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 14 (proc node 14) (1.5, -1)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 15 (proc node 15) (1.5, -0.95)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 16 (proc node 16) (1.5, -0.9)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 17 (proc node 17) (1.5, -0.85)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 18 (proc node 18) (1.5, -0.8)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 19 (proc node 19) (1.5, -0.75)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 20 (proc node 20) (1.5, -0.7)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 21 (proc node 21) (1.5, -0.65)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 22 (proc node 22) (1.5, -0.6)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 23 (proc node 23) (1.5, -0.55)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 24 (proc node 24) (1.5, -0.5)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 25 (proc node 25) (1.5, -0.45)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 26 (proc node 26) (1.5, -0.4)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 27 (proc node 27) (1.5, -0.35)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 28 (proc node 28) (1.5, -0.3)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 29 (proc node 29) (1.5, -0.25)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 30 (proc node 30) (1.5, -0.2)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 31 (proc node 31) (1.5, -0.15)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 32 (proc node 32) (1.5, -0.1)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 33 (proc node 33) (1.5, -0.05)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 34 (proc node 34) (1.5, 0)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 35 (proc node 35) (1.5, 0.05)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 36 (proc node 36) (1.5, 0.1)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 37 (proc node 37) (1.5, 0.15)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 38 (proc node 38) (1.5, 0.2)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 39 (proc node 39) (1.5, 0.25)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 40 (proc node 40) (1.5, 0.3)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 41 (proc node 41) (1.5, 0.35)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 42 (proc node 42) (1.5, 0.4)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 43 (proc node 43) (1.5, 0.45)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 44 (proc node 44) (1.5, 0.5)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 45 (proc node 45) (1.5, 0.55)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 46 (proc node 46) (1.5, 0.6)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 47 (proc node 47) (1.5, 0.65)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 48 (proc node 48) (1.5, 0.7)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 49 (proc node 49) (1.5, 0.75)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 50 (proc node 50) (1.5, 0.8)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 51 (proc node 51) (1.5, 0.85)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 52 (proc node 52) (1.5, 0.9)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 53 (proc node 53) (1.5, 0.95)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 54 (proc node 54) (1.5, 1)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 55 (proc node 55) (1.5, 1.05)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 56 (proc node 56) (1.5, 1.1)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 57 (proc node 57) (1.5, 1.15)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 58 (proc node 58) (1.5, 1.2)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 59 (proc node 59) (1.5, 1.25)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 60 (proc node 60) (1.5, 1.3)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 61 (proc node 61) (1.5, 1.35)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 62 (proc node 62) (1.5, 1.4)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 63 (proc node 63) (1.5, 1.45)
+ R_MOMENTUM1     gets   U               (2) from NS 5
+ R_MOMENTUM2     gets   V               (3) from NS 5
+
+At global node 123 (proc node 123) (-1.5, 1.45)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 124 (proc node 124) (-1.5, 1.4)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 125 (proc node 125) (-1.5, 1.35)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 126 (proc node 126) (-1.5, 1.3)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 127 (proc node 127) (-1.5, 1.25)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 128 (proc node 128) (-1.5, 1.2)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 129 (proc node 129) (-1.5, 1.15)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 130 (proc node 130) (-1.5, 1.1)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 131 (proc node 131) (-1.5, 1.05)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 132 (proc node 132) (-1.5, 1)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 133 (proc node 133) (-1.5, 0.95)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 134 (proc node 134) (-1.5, 0.9)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 135 (proc node 135) (-1.5, 0.85)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 136 (proc node 136) (-1.5, 0.8)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 137 (proc node 137) (-1.5, 0.75)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 138 (proc node 138) (-1.5, 0.7)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 139 (proc node 139) (-1.5, 0.65)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 140 (proc node 140) (-1.5, 0.6)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 141 (proc node 141) (-1.5, 0.55)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 142 (proc node 142) (-1.5, 0.5)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 143 (proc node 143) (-1.5, 0.45)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 144 (proc node 144) (-1.5, 0.4)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 145 (proc node 145) (-1.5, 0.35)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 146 (proc node 146) (-1.5, 0.3)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 147 (proc node 147) (-1.5, 0.25)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 148 (proc node 148) (-1.5, 0.2)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 149 (proc node 149) (-1.5, 0.15)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 150 (proc node 150) (-1.5, 0.1)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 151 (proc node 151) (-1.5, 0.05)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 152 (proc node 152) (-1.5, 0)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 153 (proc node 153) (-1.5, -0.05)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 154 (proc node 154) (-1.5, -0.1)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 155 (proc node 155) (-1.5, -0.15)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 156 (proc node 156) (-1.5, -0.2)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 157 (proc node 157) (-1.5, -0.25)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 158 (proc node 158) (-1.5, -0.3)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 159 (proc node 159) (-1.5, -0.35)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 160 (proc node 160) (-1.5, -0.4)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 161 (proc node 161) (-1.5, -0.45)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 162 (proc node 162) (-1.5, -0.5)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 163 (proc node 163) (-1.5, -0.55)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 164 (proc node 164) (-1.5, -0.6)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 165 (proc node 165) (-1.5, -0.65)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 166 (proc node 166) (-1.5, -0.7)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 167 (proc node 167) (-1.5, -0.75)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 168 (proc node 168) (-1.5, -0.8)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 169 (proc node 169) (-1.5, -0.85)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 170 (proc node 170) (-1.5, -0.9)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 171 (proc node 171) (-1.5, -0.95)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 172 (proc node 172) (-1.5, -1)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 173 (proc node 173) (-1.5, -1.05)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 174 (proc node 174) (-1.5, -1.1)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 175 (proc node 175) (-1.5, -1.15)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 176 (proc node 176) (-1.5, -1.2)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 177 (proc node 177) (-1.5, -1.25)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 178 (proc node 178) (-1.5, -1.3)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 179 (proc node 179) (-1.5, -1.35)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 180 (proc node 180) (-1.5, -1.4)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 181 (proc node 181) (-1.5, -1.45)
+ R_MOMENTUM1     gets   U               (5) from NS 3
+ R_MOMENTUM2     gets   V               (6) from NS 3
+
+At global node 182 (proc node 182) (-1.45, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 183 (proc node 183) (-1.4, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 184 (proc node 184) (-1.35, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 185 (proc node 185) (-1.3, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 186 (proc node 186) (-1.25, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 187 (proc node 187) (-1.2, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 188 (proc node 188) (-1.15, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 189 (proc node 189) (-1.1, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 190 (proc node 190) (-1.05, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 191 (proc node 191) (-1, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 192 (proc node 192) (-0.95, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 193 (proc node 193) (-0.9, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 194 (proc node 194) (-0.85, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 195 (proc node 195) (-0.8, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 196 (proc node 196) (-0.75, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 197 (proc node 197) (-0.7, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 198 (proc node 198) (-0.65, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 199 (proc node 199) (-0.6, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 200 (proc node 200) (-0.55, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 201 (proc node 201) (-0.5, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 202 (proc node 202) (-0.45, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 203 (proc node 203) (-0.4, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 204 (proc node 204) (-0.35, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 205 (proc node 205) (-0.3, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 206 (proc node 206) (-0.25, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 207 (proc node 207) (-0.2, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 208 (proc node 208) (-0.15, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 209 (proc node 209) (-0.1, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 210 (proc node 210) (-0.05, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 211 (proc node 211) (0, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 212 (proc node 212) (0.05, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 213 (proc node 213) (0.1, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 214 (proc node 214) (0.15, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 215 (proc node 215) (0.2, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 216 (proc node 216) (0.25, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 217 (proc node 217) (0.3, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 218 (proc node 218) (0.35, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 219 (proc node 219) (0.4, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 220 (proc node 220) (0.45, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 221 (proc node 221) (0.5, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 222 (proc node 222) (0.55, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 223 (proc node 223) (0.6, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 224 (proc node 224) (0.65, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 225 (proc node 225) (0.7, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 226 (proc node 226) (0.75, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 227 (proc node 227) (0.8, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 228 (proc node 228) (0.85, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 229 (proc node 229) (0.9, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 230 (proc node 230) (0.95, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 231 (proc node 231) (1, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 232 (proc node 232) (1.05, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 233 (proc node 233) (1.1, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 234 (proc node 234) (1.15, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 235 (proc node 235) (1.2, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 236 (proc node 236) (1.25, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 237 (proc node 237) (1.3, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 238 (proc node 238) (1.35, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 239 (proc node 239) (1.4, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+
+At global node 240 (proc node 240) (1.45, -1.5)
+ R_MOMENTUM1     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+			VELO_NORMAL     (9) from SS 2
+ R_MOMENTUM2     gets   VELO_SLIP_LS    (7) from SS 2
+			WETTING_SPEED_LINEAR (8) from SS 2
+

@@ -1,0 +1,23 @@
+## /net/sass2248/usr/local/eng_sci/cubit/bin/cubit, Cubit Version 3.1.0-15, Run on 01/28/2000 at 05:18:19 
+## Command Options:
+## -warning = On
+## -information = On
+brick width 1 depth 1 height 2 
+label surface all 
+display 
+list volume 
+surf all size 0.14
+mesh surface 1
+sideset 1 curve 1 3 4 
+nodeset 1 curve 1 3 4 
+nodeset 2 curve 2
+sideset 2 curve 2 both
+nodeset 3 curve 4
+sideset 3 curve 4
+nodeset 100 vertex 3
+nodeset 200 vertex 2
+block 1 surface 1 
+block 2 curve 2
+block 1 element type quad9
+block 2 element type bar3
+export genesis "box.exoII" 

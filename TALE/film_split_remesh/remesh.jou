@@ -1,0 +1,37 @@
+## /usr/local/bin/cubit_Sep1698, Cubit Version 2.0.3-16, Run on 09/16/98 at 03:24:51 PM
+## Command Options:
+## -warning = On
+## -information = On
+nodeset associativity on 
+set associativity complete on 
+import free mesh "out.exoII" last 
+label surface on 
+display 
+
+curve 10 12 6 8 18 interval 15
+curve 2 scheme bias 0.8
+curve 15 interval 20
+curve 1 2 4 7 11 interval 4
+curve 14 16 17 interval 20
+curve 22 19 interval 3
+curve 22 19 scheme bias 0.4
+
+surface 1 scheme map
+$$surface 1 size 0.02 
+mesh surface 1
+surface 2 scheme  map
+$$surface 2 size 0.018
+mesh surface 2 
+surface 3 scheme  map
+surface 3 smooth Scheme Laplacian 
+surface 3 size 0.02
+mesh surface 3
+surface 4 scheme map
+$$surface 4 size 0.1
+mesh surface 4
+surface 5 scheme map
+$$surface 4 size 0.1
+mesh surface 5
+
+export genesis "rem.gen" 
+

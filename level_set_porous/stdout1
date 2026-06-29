@@ -1,0 +1,31 @@
+4.6.0
+Warning: Time step error prefers 1 flt 8 ints
+Best guess:   d=0, v=1, T=1, y=1, P=0, S=1, V=0, sd=0
+
+
+----------------- Communications Stats ------------
+
+		Number of Neighbors
+		Max:     1 (Proc = 0)		 Avg:  1.000		Min: 1 (Proc = 0)
+
+		Size of Messages
+		Max:   139 (Proc = 1)		 Avg: 139.500		Min: 139 (Proc = 0)
+--------------------------------------------------
+
+
+
+##################################### PRINT_SYNC_START #########################
+
+Initial guess read from "restart_1of2.exoII" ...
+Nodal variable VX found in exoII database - reading.
+Nodal variable VY found in exoII database - reading.
+Nodal variable P found in exoII database - reading.
+Nodal variable F found in exoII database - reading.
+Nodal variable P_LIQ found in exoII database - reading.
+
+	 Using Coupled Level Set evolution!
+
+	Subgrid Integration of level set interface active.
+
+-done
+

@@ -1,0 +1,162 @@
+{include(Defs)}
+FEM File Specifications
+--- ---- --------------
+FEM file                         = filament.exoII
+$FEM file                         = tmp.int
+Output EXODUS II file            = out_solid.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results       = no
+Anneal Mesh on Output            = yes
+
+General Specifications
+------- --------------
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0 
+Initial Guess                    = zero
+$Initial Guess                    = read_exoII_file restart.exoII
+$External Field = FVP11 Q1 restart.exoII
+$External Field = FVP22 Q1 restart.exoII
+$External Field = FVP33 Q1 restart.exoII
+$External Field = FVP12 Q1 restart.exoII
+$External Field = FVP21 Q1 restart.exoII
+$External Field = TVP11 Q1 restart.exoII
+$External Field = TVP22 Q1 restart.exoII
+$External Field = TVP33 Q1 restart.exoII
+$External Field = TVP12 Q1 restart.exoII
+$External Field = TVP21 Q1 restart.exoII
+
+Time Integration Specifications
+---- ----------- --------------
+Time integration                 = transient
+delta_t                          = 5.0e-6
+Maximum number of time steps     = 10000
+Maximum time                     = 2.5
+Minimum time step                = 1e-9
+Maximum time step                = .1
+Time step parameter		 = 0.
+Time step error                  = .01 1 1 1 1 0 0 0
+Printing Frequency		 = 1
+$Initial Time 			 = 0.9020E+0
+$Initial Time 			 = 1.514000
+$Initial Time 			 = 0.178600E+01
+Initial Time                     =  0.
+$Initial Time 			 = 1.509
+
+Solver Specifications
+------ --------------
+Solution Algorithm               = umf
+UMF XDIM =  6000000
+UMF IDIM =  6000000
+Preconditioner                   = dom_decomp
+Matrix subdomain solver          = ilut
+$Matrix storage format            = vbr
+Matrix Output type 		 = 10
+Polynomial                       = 1
+Size of Krylov subspace          = 64
+Matrix reorder                   = rcm
+Orthogonalization                = modified
+Maximum Linear Solve Iterations  = 64
+Matrix BILU Threshold = 1.e-03
+Number of Newton Iterations      = 10
+Newton correction factor         = 1  
+Normalized Residual Tolerance    = 1e-7
+Residual Ratio Tolerance         = 1e-4
+Pressure Stabilization           = no
+Pressure Stabilization Scaling   = 0.0001
+
+
+Boundary Condition Specifications
+-------- --------- --------------
+Number of BC			 = -1
+
+
+#
+# symmetry plane at mid fiber boundary
+#
+
+$$BC = VELO_NORMAL SS 1 0.
+BC = PLANE SS 1 1.0 0. 0. 0.
+
+# 
+# Centerline
+# 
+
+$$BC = V NS 4 0.0
+BC = PLANE SS 4 0.0 1. 0. 0. 
+
+#
+# moving top
+#
+
+$BC = V NS 3 0.
+
+$$BC = GD_LINEAR SS 3 R_MESH1 0 MESH_DISPLACEMENT1 0 {-L0-9.771632E-02} 0.
+$BC = GD_LINEAR SS 3 R_MESH1 0 MESH_DISPLACEMENT1 0 {-L0} 0.
+$BC = GD_TIME SS 3 R_MESH1 0 EXPONENTIAL 0 0. 1.
+$BC = GD_LINEAR SS 3 R_MESH1 0 MESH_DISPLACEMENT1 0 {L0} 1.
+BC = GD_LINEAR SS 3 R_MESH1 0 MESH_POSITION1 0 {-L0} 0.
+BC = GD_TIME SS 3 R_MESH1 0 EXPONENTIAL 0 0. 1.
+BC = GD_LINEAR SS 3 R_MESH1 0 MESH_POSITION1 0 0. 1.
+#BC = PLANE SS 3 1. 0. 0. 0.0
+$BC = MOVING_PLANE SS 3 1. 0. 0. -{L0} -20.0 0.0 0.0
+$BC = MOVING_PLANE SS 3 1. 0. 0. -.206 -20.0 0.0 0.0
+$BC = MOVING_PLANE SS 3 1. 0. 0. -1.525E+00 -20.0 0.0 0.0
+$$BC = MOVING_PLANE SS 3 1. 0. 0. -3.0207E+00 -20.0 0.0 0.0
+$$BC = MOVING_PLANE SS 3 1. 0. 0. -3.4864E+00 -20.0 0.0 0.0
+$$BC = MOVING_PLANE SS 3 1. 0. 0. -3.8219 -20.0 0.0 0.0
+$$BC = MOVING_PLANE SS 3 1. 0. 0. -3.932 -20.0 0.0 0.
+$$BC = MOVING_PLANE SS 5 1. 0. 0. -4.0383E+00 -20.0 0.0 0.0
+
+
+#
+# top
+#
+
+$BC = DY NS 3 0.0
+
+END OF BC
+
+
+Problem Description
+------- -----------
+Number of Materials		= 1
+MAT = solid 1
+	Coordinate System	= CARTESIAN
+	Element Mapping		= isoparametric
+	Mesh Motion		= LAGRANGIAN
+	Number of bulk species	= 1
+	Number of EQ		= 2
+	EQ = mesh1       Q1 	D1 	Q1    1 0 1 1 1 0 
+	EQ = mesh2       Q1 	D2 	Q1    1 0 1 1 1 0 
+        EQ = continuity  P1      P      P1    1.                          1.
+#
+					     - - - - - - -
+                                 	     d m a b d s p
+				 	     i a d n i r o
+				   	     v s v d f c r
+				  	       s     f   o
+			                 	         u
+					     		 s
+Post Processing Specifications
+---- ---------- -------------- 
+Stream Function			= no
+Streamwise normal stress	= no
+Pressure contours		= no
+Second Invarient of Strain	= no
+Mesh Dilatation			= no
+Navier Stokes Residuals		= no
+Moving Mesh Residuals		= no
+Mass Diffusion Vectors		= no
+Mass Fluxlines			= no
+Energy Conduction Vectors	= no
+Energy Fluxlines		= no
+Time Derivatives		= no
+Mesh Stress Tensor = yes
+Mesh Strain Tensor = yes
+Viscoplastic Def_Grad Tensor = yes
+
+Post Processing Fluxes =
+FLUX = FORCE_X 3 1 0 flux.out
+END OF FLUX

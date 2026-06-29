@@ -1,0 +1,33 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 1 (proc node 1) (7.74597, 0)
+ R_MOMENTUM1     gets   CA              (11) from NS 200
+ R_MOMENTUM2     gets   V               (8) from NS 200
+ R_MESH1         gets   KINEMATIC_PETROV (9) from SS 70
+ R_MESH2         gets   GD_LINEAR       (13) from SS 60
+ R_SHELL_CURVATURE gets   SH_FLUID_STRESS (21) from SS 60
+ R_SHELL_TENSION gets   SH_FLUID_STRESS (21) from SS 60
+
+At global node 7 (proc node 7) (7.74597, 4)
+ R_MOMENTUM1     gets   U               (2) from NS 10
+ R_MOMENTUM2     gets   V               (3) from NS 10
+ R_MESH1         gets   PLANE           (0) from SS 10
+ R_MESH2         gets   KINEMATIC_PETROV (9) from SS 70
+
+At global node 17 (proc node 17) (0, 4)
+ R_MOMENTUM1     gets   U               (2) from NS 10
+ R_MOMENTUM2     gets   V               (3) from NS 10
+ R_MESH1         gets   PLANE           (0) from SS 10
+ R_MESH2         gets   PLANE           (1) from SS 50
+
+At global node 27 (proc node 27) (0, 0)
+ R_MOMENTUM1     gets   VELO_NORMAL     (5) from SS 60
+			VELO_NORMAL     (5) from SS 60
+			VELO_NORMAL     (5) from SS 60
+ R_MOMENTUM2     gets   VELO_TANGENT    (4) from SS 60
+ R_MESH1         gets   DX              (17) from NS 500
+ R_MESH2         gets   DY              (18) from NS 500
+ R_SHELL_CURVATURE gets   SH_K            (19) from NS 500
+ R_SHELL_TENSION gets   SH_FLUID_STRESS (21) from SS 60
+

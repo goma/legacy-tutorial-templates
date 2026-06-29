@@ -1,0 +1,17 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 2 (proc node 2) (0.5, 0.5)
+ R_MESH1         gets   DX              (0) from NS 1
+ R_MESH2         gets   DY              (1) from NS 1
+ R_SHELL_CURVATURE gets   SH_K            (10) from NS 200
+ R_SHELL_X       gets   SH_X            (6) from NS 200
+ R_SHELL_Y       gets   SH_Y            (7) from NS 200
+
+At global node 21 (proc node 21) (-0.5, 0.5)
+ R_MESH1         gets   DX              (0) from NS 1
+ R_MESH2         gets   DY              (1) from NS 1
+ R_SHELL_CURVATURE gets   SH_K            (13) from NS 100
+ R_SHELL_X       gets   SH_X            (4) from NS 100
+ R_SHELL_Y       gets   SH_Y            (5) from NS 100
+

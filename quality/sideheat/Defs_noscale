@@ -1,0 +1,100 @@
+/*
+ * this is the definition file
+ * for foam/bubbly liquid-froth
+ */
+
+$unit conversion (lb/ft3->gm/cm3)  {unit1 = 0.0162}
+$unit conversion (C->K)  {unit2 = 273.15}
+$unit conversion (cp->gm/cm/sec) {unit3 = 0.01}
+$unit conversion (W/m/K -> cal/sec/cm/K) {unit4 = 2.3901e-3}
+$unit conversion (J/kg/K -> cal/g/K) {unit5 = 0.239e-3}
+${ qtop = 4.2*860.421/3600 } cal-gm/sec corresponding to 4.2 W/cm2
+${ base_mu = 10.} cp
+${ E = 500. } cal/mol
+${ E = 2500 } cal/mol scaled with dimensionless temperature
+$ {gas_const = 1.987} cal/mol/K
+$ {E_mu = E/gas_const} 
+
+$Densities
+$foam density (8,12,20 lb/ft3)   {rho_foam_lb = 12. }
+$foam density {rho_foam = rho_foam_lb*unit1}
+$ {rho_mylar = 1.39} gm/cm3 mylar density from DuPont
+$ {rho_shell = 8.} gm/cm3 from 8000Kg/m3 of SS304
+$ {rho_weaklink = 1.57} gm/cm3 stronglink density
+$ {rho_stronglink = 5.430} gm/cm3 weaklink density
+$bubbly liq density (assume water gm/cm3)  {rho_liq=0.5*rho_foam}
+$froth density (assume gas gm/cm3) {rho_gas=0.5*rho_foam}
+
+$ Radiation source from the wall
+$  {T_bubble = 500. + unit2 } kelvin
+$  {T_room= 26.+ unit2 } kelvin
+$  {T_wall= 750. + unit2 } kelvin
+$ must nondimensionalize temperature
+$  {T_2= T_wall}
+$  {T_1= T_room-1}
+$ {dim_fac = 1.}
+$ Initial Temperature
+$ { T_init = T_room}
+$  {T_DA= 90. + unit2   }
+$  {T_top = T_wall }
+$  {T_melt = T_DA}
+
+$ thermal conductivity, 2zones
+$ { k_foam = 8.0e-2*dim_fac } cal/s/cm/K k of foam
+$ { k_liq = 2.5e-2*dim_fac} cal/s/cm/K Mike uses 2.5e-4
+$ { k_mylar = 3.7e-4*dim_fac } cal/s/cm/K k of mylar
+$ { k_weaklink = 0.18*unit4*dim_fac } cal/s/cm/K k of sl
+$ { k_stronglink = 15*unit4*dim_fac } cal/s/cm/K k of wl
+$ { k_shell = 16.2*unit4*dim_fac } cal/s/cm/K k of ss304 shell
+
+$ Heat capacities
+$ {cp_foam = 0.334*dim_fac} cal/g/K Cp of foam
+$ {cp_shell = 500*unit5*dim_fac} cal/g/K Cp of SS304 shell
+$ {cp_weaklink = 1120*unit5*dim_fac} cal/g/K Cp of sl
+$ {cp_stronglink = 502.*unit5*dim_fac} cal/g/K Cp of wl
+$ {cp_mylar = 0.28*dim_fac} cal/g/K Cp of mylar
+$ {cp_liq  = 0.444*dim_fac} I am using a table cal/g/K
+
+$ Diffusivity
+$ {D_foam = 1.e-1 } 1/cm2/sec
+$ {D_mylar = D_foam}
+$ {D_stronglink = D_foam}
+$ {D_shell = D_foam}
+$ {D_weaklink = D_foam}
+$ {D_S1 = D_foam}
+$ {D_S2 = D_foam}
+$ {D_G1 = D_foam}
+$ {D_G2 = D_foam}
+
+$ Viscosity
+$ not applicable as it is a solid { mu_foam = 10.0}
+$ {mu_mylar = mu_foam}
+$ {mu_stronglink = mu_foam}
+$ {mu_weaklink = mu_foam}
+$ {mu_shell = mu_foam}
+
+$ Rxn kinetic parameters
+$ Rxn 1 prefactor {a_1 = 3.e15} 1/s
+$ Rxn 2 prefactor {a_2 = 3.e15} 1/s
+$ Rxn 1 act energy {e_1 = 37200} cal/mol
+$ Rxn 2 act energy {e_2 = 52500} cal/mol
+$ gas constant {R_g = 1.987 } cal/gmolK
+$ Rxn 1 std dev {esig_1 = 0.*3880} cal/mol
+$ Rxn 2 std dev {esig_2 = 0.*6781.5} cal/mol
+$ Rxn 1 Arrhenius { expon_1 = e_1/R_g}
+$ Rxn 2 Arrhenius { expon_2 = e_2/R_g}
+
+$ Initial concentration
+$ {foam_init = .99}
+$ {c1_init = (1.-foam_init)*0.3}
+$ {c2_init = (1.-foam_init)*0.7}
+
+$ gravity force
+$ { angle= 45}
+$ { g = 9.8} cm/sec/sec
+$ {f_x = g*cosd(angle)}
+$ {f_y = -g} 
+
+
+
+

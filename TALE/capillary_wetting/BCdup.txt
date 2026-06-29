@@ -1,0 +1,311 @@
+
+At node 1:
+ R_MOMENTUM1     gets SURFTANG        from NS 1, VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6, CAPILLARY       from SS 7,
+ R_MOMENTUM2     gets SURFTANG        from NS 1, VELO_SLIP       from SS 6, CAPILLARY       from SS 7,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+ R_MESH2         gets KINEMATIC       from SS 7,
+
+At node 2:
+ R_MOMENTUM1     gets SURFTANG        from NS 2, VELO_NORMAL     from SS 11, CAPILLARY       from SS 7,
+ R_MOMENTUM2     gets SURFTANG        from NS 2, CAPILLARY       from SS 7,
+ R_MESH1         gets KINEMATIC       from SS 7,
+ R_MESH2         gets KIN_DISPLACEMENT from SS 16,
+ R_SOLID1        gets SOLID_FLUID_RS  from SS 16,
+ R_SOLID2        gets SOLID_FLUID_RS  from SS 16,
+
+At node 9:
+ R_MOMENTUM1     gets NO_SLIP_RS      from SS 23,
+ R_MOMENTUM2     gets NO_SLIP_RS      from SS 23,
+ R_MESH1         gets KIN_DISPLACEMENT from SS 16,
+ R_MESH2         gets PLANEY          from SS 14,
+ R_SOLID1        gets SOLID_FLUID_RS  from SS 16,
+ R_SOLID2        gets SOLID_FLUID_RS  from SS 16,
+
+At node 15:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 18:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 19:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 20:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 21:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 22:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 55:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 56:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 57:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 58:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 59:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 60:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 128:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 129:
+ R_MOMENTUM1     gets NO_SLIP_RS      from SS 23,
+ R_MOMENTUM2     gets NO_SLIP_RS      from SS 23,
+ R_MESH1         gets KIN_DISPLACEMENT from SS 16,
+ R_MESH2         gets PLANEY          from SS 15,
+ R_SOLID1        gets SOLID_FLUID_RS  from SS 16,
+ R_SOLID2        gets SOLID_FLUID_RS  from SS 16,
+
+At node 132:
+ R_MOMENTUM1     gets SURFTANG        from NS 4, VELO_NORMAL     from SS 12, CAP_REPULSE     from SS 4,
+ R_MOMENTUM2     gets SURFTANG        from NS 4, CAP_REPULSE     from SS 4,
+ R_MESH1         gets KINEMATIC       from SS 4,
+ R_MESH2         gets KIN_DISPLACEMENT from SS 16,
+ R_SOLID1        gets SOLID_FLUID_RS  from SS 16,
+ R_SOLID2        gets SOLID_FLUID_RS  from SS 16,
+
+At node 138:
+ R_MOMENTUM1     gets SURFTANG        from NS 3, VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6, CAP_REPULSE     from SS 4,
+ R_MOMENTUM2     gets SURFTANG        from NS 3, VELO_SLIP       from SS 6, CAP_REPULSE     from SS 4,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+ R_MESH2         gets KINEMATIC       from SS 4,
+
+At node 145:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 146:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 147:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 148:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 149:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 182:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 183:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 184:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 185:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 186:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 187:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 383:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 390:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 397:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 404:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 411:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 418:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 425:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 432:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 439:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 446:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 453:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 460:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 467:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 474:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 481:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 488:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 495:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 502:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 509:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 516:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 523:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 530:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 537:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 544:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 551:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 558:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 565:
+ R_MOMENTUM1     gets VELO_NORMAL     from SS 6, VELO_SLIP       from SS 6,
+ R_MOMENTUM2     gets VELO_SLIP       from SS 6,
+ R_MESH1         gets GD_LINEAR       from SS 6, GD_TABLE        from SS 6,
+
+At node 780:
+ R_MESH1         gets KIN_DISPLACEMENT from SS 1,
+ R_MESH2         gets DY              from NS 7,
+ R_SOLID1        gets FORCE_RS        from SS 1,
+ R_SOLID2        gets DY_RS           from NS 7, FORCE_RS        from SS 1,
+
+At node 933:
+ R_MESH1         gets KIN_DISPLACEMENT from SS 1,
+ R_SOLID1        gets FORCE_RS        from SS 1,
+ R_SOLID2        gets DY_RS           from NS 6, FORCE_RS        from SS 1,
+

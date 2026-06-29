@@ -1,0 +1,44 @@
+
+out*files :
+
+There are three case studies that are ready to plot up, etc.
+The first is for a Gap_New of 0.0003, or -0.0007 roll movement. 
+It did not work across a remap because of majorly distorted grid.
+
+The Second is a zero roll movement case (i.e., nocompr case) Worked.
+
+The third is a Gap_new of 0.0005 starting with a refined mesh.   No
+problems across a remesh /remap.
+
+The mif files have the frame plots of stresses and pressures on the
+roll surface before and after remesh. for the 2nd and third cases.
+
+You might want to plot the final converged pressure on the same plots.
+
+Still need to verify against the nonTALE version.  
+
+LOOK at the "success" or failure cubit meshes during remeshing. IT will
+tell you if you get an element with a negative jacobian.  This is
+bad and after remeshing you will find that goma will bomb immediately with
+a def grad.   Examine long thin regions of the mesh.  This is where
+it is likely coming from. Try changing the grading and smoothing the mesh there.
+
+BIG TIME HELP:   MUST anneal during remeshing, viz.
+
+mapvar
+map 1 to 1
+mpa 2 to 2
+search .1
+def 2    <<<<<<<<<<<<<<<
+time 6
+end
+
+
+
+
+Then set Gap = new gap, maintaining gap_originial.  And change factors
+on delta_gap and delta_gap_new
+
+
+
+

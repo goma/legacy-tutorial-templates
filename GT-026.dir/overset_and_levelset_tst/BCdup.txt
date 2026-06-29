@@ -1,0 +1,47 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 1 (proc node 1) (1.25, 0.15)
+ R_MOMENTUM1     gets   U               (3) from NS 20
+ R_MOMENTUM2     gets   V               (2) from NS 20
+
+At global node 2 (proc node 2) (1.25, -0.15)
+ R_MOMENTUM2     gets   V               (1) from NS 40
+
+At global node 3 (proc node 3) (-1.25, -0.15)
+ R_MOMENTUM2     gets   V               (1) from NS 40
+
+At global node 4 (proc node 4) (-1.25, 0.15)
+ R_MOMENTUM1     gets   U               (3) from NS 20
+ R_MOMENTUM2     gets   V               (2) from NS 20
+
+At global node 6 (proc node 6) (-0.97, -0.175)
+ R_MESH1         gets   GD_LINEAR       (8) from SS 2
+			GD_TIME         (9) from SS 2
+			GD_LINEAR       (10) from SS 2
+ R_MESH2         gets   DY              (11) from NS 2
+
+At global node 7 (proc node 7) (-1.03, -0.175)
+ R_MESH1         gets   GD_LINEAR       (8) from SS 2
+			GD_TIME         (9) from SS 2
+			GD_LINEAR       (10) from SS 2
+ R_MESH2         gets   DY              (11) from NS 2
+
+At global node 1717 (proc node 1717) (-0.985, -0.175)
+ R_MESH1         gets   GD_LINEAR       (8) from SS 2
+			GD_TIME         (9) from SS 2
+			GD_LINEAR       (10) from SS 2
+ R_MESH2         gets   DY              (11) from NS 2
+
+At global node 1718 (proc node 1718) (-1, -0.175)
+ R_MESH1         gets   GD_LINEAR       (8) from SS 2
+			GD_TIME         (9) from SS 2
+			GD_LINEAR       (10) from SS 2
+ R_MESH2         gets   DY              (11) from NS 2
+
+At global node 1719 (proc node 1719) (-1.015, -0.175)
+ R_MESH1         gets   GD_LINEAR       (8) from SS 2
+			GD_TIME         (9) from SS 2
+			GD_LINEAR       (10) from SS 2
+ R_MESH2         gets   DY              (11) from NS 2
+

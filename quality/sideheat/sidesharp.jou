@@ -1,0 +1,42 @@
+## /usr/local/bin/../cubit/cubit_LINUX.7.1_exe
+## Cubit Version 7.1
+## Cubit Build 2477
+## Revised 02/12/2003 14:06:12 MST
+## Running 03/06/2003 05:15:53 PM
+## Command Options:
+## -warning = On
+## -information = On
+set sideset associativity on 
+set nodeset associativity on 
+set associativity complete on 
+brick x {2.54*2.5} y {2.54*2.} z 1 
+body 1 move {2.54*(1.25)} {2.54*(1.)} 0 
+imprint all 
+merge all 
+compress ids 
+list body 
+mesh surface 1 
+delete mesh surface all propagate 
+curve 2 scheme bias factor 0.95 
+curve 4 scheme bias factor 0.95 
+surface 1 size 0.15 
+mesh surface 1 
+delete mesh surface all propagate 
+curve 2 scheme bias factor 0.95 start vertex 3 
+curve 4 scheme bias factor 0.95 start vertex 4 
+mesh surface 1 
+block 1 surface 1 
+block 1 element type quad9 
+nodeset 1 curve 1 
+sideset 10 curve 1 
+nodeset 2 curve 2 
+sideset 20 curve 2 
+nodeset 3 curve 3 
+sideset 30 curve 3 
+nodeset 4 curve 4 
+sideset 40 curve 4 
+nodeset 100 vertex 1 
+nodeset 200 vertex 2 
+nodeset 300 vertex 3 
+nodeset 400 vertex 4 
+export genesis "sidesharp.exoII" 

@@ -1,0 +1,56 @@
+# brk -- input file problem description for decomposition
+#	 of copper sulfidation on electrical connectors  
+#
+#                             block 1
+
+1	  # element block ID
+1         # number of basic eqnvars
+4  1 1 1  # species equation
+
+#
+# interactions...
+#
+#	Y      
+#
+	1    # species equation
+
+
+9	# number of nodes per element in this eb
+4  
+4  
+4  
+4  
+4  
+4 
+4  
+4 
+4  
+
+
+#
+#                                 block 2
+
+2         # element block ID
+2         # number of basic eqnvars
+4  1 1 1  # species equation
+5  2 1 1  # mesh equation
+
+#
+# interactions...
+#
+#      Y   D  
+#
+       1   0       # species equation
+       0   1       # mesh  equation
+
+9	# number of nodes per element in this eb
+4 5  
+4 5 
+4 5 
+4 5 
+4 5 
+4 5 
+4 5 
+4 5 
+4 5 
+

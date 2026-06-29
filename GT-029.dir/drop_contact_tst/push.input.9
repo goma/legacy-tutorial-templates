@@ -1,0 +1,163 @@
+ FEM File Specifications
+ ---
+FEM file                         = drop.gen
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results       = no
+General Specifications
+ ---
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0
+Initial Guess                    = read_exoII_file restart.exoII
+$Initial Guess                    = zero
+ --- 
+Time Integration Specifications
+ ---
+Time integration                 = transient
+delta_t                          = 2.0e-5
+Maximum time step                = 4.0e+1
+Maximum number of time steps     = 1800
+Maximum time                     = 2.2e+3
+Minimum time step                = 1.0e-7
+Maximum time step                = 0.01
+Time step parameter		 = 0.0
+Time step error                  = 10.1 1   1   0   0   0 0
+Printing Frequency		 = 4
+Fill Subcycle                    = 1
+Fill Weight Function	         = Explicit
+
+Level Set Interface Tracking     = yes
+Level Set Initialization Method  = Exodus
+Level Set Renormalization Method = Huygens
+Level Set Length Scale           = 0.2
+$Level Set Length Scale           = 0.0
+Level Set Renormalization Tolerance = 0.40000
+Level Set Subelement Integration = off
+Level Set Subgrid Integration Depth = 2
+Level Set Contact Extension = yes
+
+ ---
+Solver Specifications
+ ---
+Solution Algorithm               = umf
+Preconditioner                   = dom_decomp
+Matrix storage format            = msr
+Matrix subdomain solver          = ilut
+Matrix Scaling                   = row_sum
+Matrix output type               = 10
+Size of Krylov subspace          = 300
+$Matrix reorder                   = rcm
+Orthogonalization                = classical
+Maximum Linear Solve Iterations  = 300
+UMF IDIM                         = 7500000
+UMF XDIM                         = 7500000
+$$$Matrix drop tolerance            = 10.0
+Matrix graph fillin = 3
+$Matrix ILUT fill factor = 3
+$$Matrix BILU Threshold = 1.e-02
+Matrix Relative Threshold        = 1.0
+Matrix Absolute Threshold        = 1.e-06
+
+Number of Newton Iterations      = 15
+Newton correction factor        = 1.0
+Normalized Residual Tolerance    = 1.0e-8
+Residual Ratio Tolerance         = 1.0e-3
+Pressure Stabilization           = no
+Pressure Stabilization Scaling   = 0.0001
+
+-----------------
+Augmenting Conditions Specifications
+--------------------
+Number of augmenting conditions = -1
+$AC = OV 1 2 1 0
+END OF AC
+
+ ---
+Boundary Condition Specifications
+ ---
+Number of BC			 =    -1
+$$$$
+# Sidewalls for hydrostatic pressure.   Otherwise air rushes through the
+# domain and advects the level-set field and creates havoc
+$
+BC = FLOW_PRESSURE SS 4 0.
+BC = FLOW_HYDROSTATIC SS 5 0. {-0.013*980} 0. {1.4*980.*0.013}
+BC = U NS 5 0.
+BC = V NS 5 0.
+BC = FLOW_HYDROSTATIC SS 3 0. {-0.013*980} 0. {1.4*980.*0.013}
+BC = U NS 3 0.
+BC = V NS 3 0. 
+
+
+$impinge surface  (first test series)
+$BC = VELO_NORMAL SS 2 0.
+$BC = U NS 2 0.
+$BC = V NS 2 0.
+
+$impinge surface (second test series)
+$impinge surface (second test series)
+BC = VELO_SLIP_LS SS 2 0.05 10000. 0.0 0.0 0.0 1.e-6
+BC = WETTING_SPEED_LINEAR SS 2 145. {C_T=10.} 0.05 {wetting_depth=0.00003} 0. 0. 0
+$$BC = FILL_CA SS 2 145.0
+$BC = LS_ATTACH SS 2 50.0
+BC = VELO_NORMAL SS 2 0.
+$BC = VELO_ATTACH_LS SS 2 0.01
+
+BC = LS_CAPILLARY LS 0
+#########
+END OF BC
+#########
+
+----
+Problem Description
+---
+ 
+Number of Materials = 1
+ 
+MAT =   fluid    1
+ 	Coordinate System	= CARTESIAN
+	Element Mapping		= isoparametric
+	Mesh Motion		= ARBITRARY
+	Number of bulk species	= 0
+	Number of EQ		= 4
+	EQ = momentum1   Q2 U1 Q2   1 1 1 1 1 0 
+	EQ = momentum2   Q2 U2 Q2   1 1 1 1 1 0 
+	EQ = continuity  Q1_XV P Q1_XV   1         0
+        EQ = level_set   Q2 F  Q2   1 1     1
+
+				  - - - - - - -
+                                  d m a b d s p
+				  i a d n i r o
+				  v s v d f c r
+				    s     f   o
+
+--
+Post Processing Specifications
+
+Stream Function = yes
+Streamwise normal stress = no
+Pressure contours = yes
+Second Invarient of Strain = no
+Mesh Dilatation = no
+Navier Stokes Residuals = no
+Moving Mesh Residuals = no
+Mass Diffusion Vectors = no
+Mass Fluxlines = no
+Energy Conduction Vectors = no
+Energy Fluxlines = no
+Time Derivatives = yes
+Mesh Stress Tensor = yes
+Mesh Strain Tensor = no
+Density = yes
+Viscosity = yes
+
+Post Processing Fluxes =
+
+$FLUX = VOLUME_FLUX  1000  1  0  flux.out
+$FLUX = VOLUME_FLUX  2000 1  0  flux.out
+
+END OF FLUX
+
+

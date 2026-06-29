@@ -1,0 +1,15 @@
+To run this,  get your
+first solution at some gap, or negative gap.
+
+Then 
+
+ cp out.exoII tmp.e
+ cubit remesh.jou
+ cp rem.gen tmp.g
+ mapvar tmp  (run def=1)
+ 
+
+Change FEM file to tmp.int or remapped file so
+goma has the correct reference state.
+
+prs (4/28/99)

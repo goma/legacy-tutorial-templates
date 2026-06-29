@@ -1,0 +1,169 @@
+{include(roll.fas)}
+ ---
+ FEM File Specifications
+ ---
+FEM file                         = roll.exoII
+$FEM file                         = tmp.int
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results	 = yes
+
+ ---
+General Specifications
+ ---
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0
+Initial Guess     = zero
+$Initial Guess     = read_exoII_file tmp.int
+$$Initial Guess     = read_exoII_file restart.exoII
+Anneal Mesh on Output = yes
+Pad Sparse Matrix                = no
+ --- 
+Time integration                 = steady
+
+---
+Continuation Specifications
+---
+Continuation                     = none
+Continuation Type                = MT
+Boundary condition ID            = 0
+Boundary condition data float tag = 0
+Material id                       = 3
+Material property tag             = 1300
+Material property tag subindex     = 0
+$$Initial parameter value           =  6.225e+05
+Initial parameter value           =  1.04
+Final parameter value             = 10
+delta_s                           = {0.04}
+Maximum number of path steps      = 40
+Minimum path step                 =  { 0.01}
+Maximum path step                 =  { 1}
+Continuation Printing Frequency                = 1
+
+ ---
+Solver Specifications
+ ---
+Solution Algorithm               = umf
+UMF XDIM			 = 8000000
+UMF IDIM 			 = 8000000
+Number of Newton Iterations      = 10        
+Newton correction factor         = 1.0 1.e-4 .6 1.e-3 .1 1.e-1   
+Normalized Residual Tolerance    = 1.0e-12
+Residual Ratio Tolerance         = 1.0e-6
+
+
+ ---
+Boundary Condition Specifications
+ ---
+Number of BC			 = -1              
+BC = PLANE SS  5   1.   0.   0.  {-x5} 
+BC = PLANE SS  6   1.   0.   0.  {x5}  
+
+BC = GD_PARAB SS 4 R_MESH_NORMAL 0 MESH_POSITION2 0 {x11*x11 + y11*y11 - R_O*R_O} {-2.*y11} 1
+BC = GD_PARAB SS 4 R_MESH_NORMAL 0 MESH_POSITION1 0 {0.} {-2.*x11} 1
+
+BC = VELO_NORMAL SS 4 0.
+BC = VELO_TANGENT SS 4 0 {-rollsp_t} 0. 0. 0.
+
+
+$
+$ Roll inlets and outlets and cover/roll interface
+$ Comment:  really need a kinematic-displacement bc
+$           for SS 7 8 and 1 that is applied to the real-solid.
+$           rather than the pseudo solid, as is done now.
+$           This condition needs to be rotated though.
+$
+$${y1_new = y1 + delta_gap_rs}
+$$BC = GD_PARAB SS 1 R_MESH_NORMAL 0 MESH_POSITION2 0 {x1*x1 + y1_new*y1_new - R_I*R_I} {-2.*y1_new} 1
+$$BC = GD_PARAB SS 1 R_MESH_NORMAL 0 MESH_POSITION1 0 {0.} {-2.*x1} 1
+BC = KIN_DISPLACEMENT SS 1 1
+
+BC =   DX_RS        NS     1       0.0 
+BC =   DY_RS        NS     1       {delta_gap_rs} 1.0
+$$BC =   DX        NS     7       0.0 1.0
+BC =   DY        NS     7       {delta_gap_new} 1.0
+BC =   DX_RS        NS     7       0.0 1.0
+BC =   DY_RS        NS     7       {delta_gap_rs} 1.0
+$$BC =   DX        NS     8       0.0 1.0
+BC =   DY        NS     8       {delta_gap_new} 1.0
+BC =   DX_RS        NS     8       0.0 1.0
+BC =   DY_RS        NS     8       {delta_gap_rs} 1.0
+
+BC = NO_SLIP_RS     SS 2 1 2
+BC = SOLID_FLUID_RS SS 2 1 2
+BC = KIN_DISPLACEMENT SS 2 1
+
+######
+END OF BC 
+#####
+
+
+----
+Problem Description
+---
+ 
+Number of Materials  =  2
+ 
+ MAT =   lower_roll    1
+ 
+  Coordinate System = CARTESIAN
+  Element Mapping   = isoparametric
+  Mesh Motion = TOTAL_ALE
+  Number of bulk species = 0
+ 
+   Number of EQ			 = 4
+	EQ = mesh1	Q2	D1	Q2   0.   0.  1.   1.      0.   0. 
+	EQ = mesh2	Q2	D2	Q2   0.	  0.  1.   1.      0.   0. 
+	EQ = mom_solid1	Q2	D1_RS	Q2   0.   0.  1.   1.      0.   0. 
+	EQ = mom_solid2	Q2	D2_RS	Q2   0.	  0.  1.   1.      0.   0. 
+	EQ = continuity	Q1	P 	Q1	1.                      1.
+
+                            div  ms  adv   bnd  dif     src  porous
+
+MAT = liquid   2
+
+  Coordinate System = CARTESIAN
+  Element Mapping   = isoparametric
+  Mesh Motion = ARBITRARY
+  Number of bulk species = 0
+
+Number of EQ			 = 5
+EQ = momentum1  Q2	U1	Q2	     0. 1.  1.   1.0    0.0    0.
+EQ = momentum2  Q2	U2	Q2	     0. 1.  1.   1.0   0.0    0.
+EQ = continuity	Q1	P 	Q1	1.                          0.
+EQ = mesh1	Q2	D1	Q2	         0.   0.     1.   1.    0.  0.
+EQ = mesh2	Q2	D2	Q2	         0.   0.     1.   1.    0.  0.
+
+                                       div  ms  adv   bnd  dif    src   porous
+
+Post Processing Specifications
+ 
+
+Stream Function = no
+Streamwise normal stress = yes
+Pressure contours = yes
+Second Invarient of Strain = yes
+Mesh Dilatation = yes
+Navier Stokes Residuals = yes
+Moving Mesh Residuals = yes  
+Mass Diffusion Vectors = no
+Mass Fluxlines = no
+Energy Conduction Vectors = no
+Energy Fluxlines = no
+Time Derivatives = yes
+Mesh Stress Tensor = yes
+Real Solid Stress Tensor = yes
+
+Post Processing Fluxes =
+FLUX = FORCE_Y 2 2 0 force.out
+END OF FLUX
+
+Post Processing Data = -1
+DATA = PRESSURE 2 2 0 pressure.out
+END OF DATA
+
+
+
+

@@ -1,0 +1,11 @@
+BC Duplication list for Processor 0:
+-------- --------- ----------- ----
+
+At global node 902 (proc node 902) (0.93675, 1.7)
+ R_MOMENTUM1     gets   U               (0) from NS 3
+ R_MOMENTUM2     gets   V               (1) from NS 3
+
+At global node 903 (proc node 903) (-0.93675, 1.7)
+ R_MOMENTUM1     gets   U               (0) from NS 3
+ R_MOMENTUM2     gets   V               (1) from NS 3
+

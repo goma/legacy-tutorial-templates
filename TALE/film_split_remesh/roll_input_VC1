@@ -1,0 +1,187 @@
+{include(roll.fas)}
+ ---
+ FEM File Specifications
+ ---
+$FEM file                         = roll.exoII
+FEM file                         = tmp.int
+$$FEM file                           = anneal.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results	 = no
+ ---
+General Specifications
+ ---
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0 
+Initial Guess                    = read_exoII_file tmp.int
+$$Initial Guess                    = read_exoII_file restart.exoII
+$$Initial Guess                    = read
+Anneal Mesh on Output            = no
+Pad Sparse Matrix                = no
+ --- 
+Time integration                 = steady
+
+---
+Continuation Specifications
+---
+Continuation                     = none
+Continuation Type                = BC
+Boundary condition ID            = 24
+Boundary condition data float tag = 0
+Material id                       = 1
+Material property tag             = 5200
+Material property tag subindex     = 0
+$$Initial parameter value           =  6.225e+05
+Initial parameter value           = 4.437882e+05 
+Final parameter value             = 6.e4
+delta_s                           = {2.7e+03}
+Maximum number of path steps      = 40
+Minimum path step                 =  { 2.7e+02}
+Maximum path step                 =  { 6.e7}
+Continuation Printing Frequency                = 1
+
+-----------------------------------
+Augmenting Conditions Specifications
+-----------------------------------
+Number of augmenting conditions = -1
+AC = VC   {mat_id = 1} {volid = 1} {bcid = 24} {dfid=0} {compid = 0} {const =1.728490e-01}
+END OF AC
+
+ ---
+Solver Specifications
+ ---
+Solution Algorithm               = umf
+UMF XDIM = 8000000
+UMF IDIM = 8000000
+Number of Newton Iterations      = 8      
+Newton correction factor         = 1.0 1.e-6 .1 1.e-3 .1 1.e-1      
+Normalized Residual Tolerance    = 5.e-07
+Residual Ratio Tolerance         = 1.0e-6
+
+
+ ---
+Boundary Condition Specifications
+ ---
+Number of BC			 = -1  
+
+{y1_new = y1 + Gap - Gap_new + delta_gap}
+$inflow and outflow            
+BC = PLANE SS  5    1.                0.   0.  {-x5} 
+BC = PLANE SS  6   {-tand(-theta1_t)}   1.   0.  {-y11}  
+BC = PLANE SS  66   {-tand(theta1_b)}   1.   0.  {-y1_new}  
+$$BC = PLANE SS  34   {-tand(theta1+8)} 1.   0.  {-y1_new}
+BC = VELO_TANGENT SS 6 0 0. 0. 0. 0.
+BC = VELO_TANGENT SS 66 0 0. 0. 0. 0.
+BC = VELO_NORMAL SS 66 {rollsp_t}
+
+
+$upper roll
+BC = GD_PARAB SS 4 R_MESH_NORMAL 0 MESH_POSITION2 0 {x11*x11 + y11*y11 - R_I_t*R_I_t} {-2.*y11} 1
+BC = GD_PARAB SS 4 R_MESH_NORMAL 0 MESH_POSITION1 0 {0.} {-2.*x11} 1
+
+BC = VELO_NORMAL SS 4 0.
+BC = VELO_TANGENT SS 4 0 {-rollsp_t} 0. 0. 0.
+
+$ Roll inlets and outlets and cover/roll interface
+$ Comment:  really need a kinematic-displacement bc
+$           for SS 7 8 and 1 that is applied to the real-solid.
+$           rather than the pseudo solid, as is done now.
+$           This condition needs to be rotated though.
+$
+BC = GD_PARAB SS 1 R_MESH_NORMAL 0 MESH_POSITION2 0 {x1*x1 + y1_new*y1_new - R_I_b*R_I_b} {-2.*y1_new} 1
+BC = GD_PARAB SS 1 R_MESH_NORMAL 0 MESH_POSITION1 0 {0.} {-2.*x1} 1
+BC =   DX_RS        NS     1       0.0 
+BC =   DY_RS        NS     1       {Gap-Gap_new + delta_gap } 1.0
+$$BC = KIN_DISPLACEMENT SS 1 1
+
+$
+$ Roll inlets and outlets and cover/roll interface
+$
+BC =   DX        NS     7       0.0 1.0
+BC =   DY        NS     7       {Gap - Gap_new - delta_gap_new} 1.0
+$$BC =   DX_RS        NS     7       0.0 1.0
+BC =   DY_RS        NS     7       {Gap - Gap_new + delta_gap} 1.0
+BC =   DX        NS     8       0.0 1.0
+BC =   DY        NS     8       {Gap - Gap_new - delta_gap_new} 1.0
+$$BC =   DX_RS        NS     8       0.0 1.0
+BC =   DY_RS        NS     8       {Gap - Gap_new + delta_gap} 1.0
+
+$$BC = NO_SLIP_RS     SS 2 2 1
+BC = VELO_TANGENT_SOLID  SS 2 2 1
+BC = VELO_NORMAL  SS 2 0.
+BC = SOLID_FLUID_RS SS 2 2 1
+BC = KIN_DISPLACEMENT SS 2 2
+
+$$ Inflow boundary  (specified pressure)
+$$ Target is rho*g*h = 1. * 980 * 3 cm ~ 3000
+BC = FLOW_PRESSURE SS 5 3.965757e+05
+$$BC = U NS 5  {h_t*rollsp_t*2/(y15-y5)}
+$$BC = V NS 5 0.
+
+$$BC = VELO_NORMAL SS 100 0.
+BC = KINEMATIC SS 100 0.
+BC = CAPILLARY SS 100 40. 0 0 0
+BC = SURFTANG NS 200 {sind(theta1_b)} {-cosd(theta1_b)} 0. 40.
+BC = SURFTANG NS 210 {sind(theta1_t)} {cosd(theta1_t)}  0. -40.
+######
+END OF BC 
+######
+
+----
+Problem Description
+---
+ 
+Number of Materials  =  2
+ 
+
+MAT = liquid   1
+
+  Coordinate System = CARTESIAN
+  Element Mapping   = isoparametric
+  Mesh Motion = ARBITRARY
+  Number of bulk species = 0
+
+   Number of EQ			 = 5
+	EQ = mesh1	Q2   D1	     Q2      0.   0.   1.   1.   0.   0.
+	EQ = mesh2	Q2   D2	     Q2      0.	  0.   1.   1.   0.   0.
+        EQ = momentum1  Q2   U1	     Q2      0.   1.   1.   1.   1.   0.
+        EQ = momentum2  Q2   U2	     Q2      0.   1.   1.   1.   1.   0.
+        EQ = continuity	Q1   P       Q1  1.                      0.
+                                        div  ms  adv  bnd  dif  src  por
+
+ MAT =   lower_roll    2
+ 
+  Coordinate System = CARTESIAN
+  Element Mapping   = isoparametric
+  Mesh Motion = TOTAL_ALE
+  Number of bulk species = 0
+ 
+   Number of EQ			 = 4
+	EQ = mesh1	Q2   D1	     Q2      0.   0.   1.   1.   0.   0.
+	EQ = mesh2	Q2   D2	     Q2      0.	  0.   1.   1.   0.   0.
+	EQ = mom_solid1	Q2   D1_RS   Q2      0.   0.   1.   1.   0.   0.
+	EQ = mom_solid2	Q2   D2_RS   Q2      0.	  0.   1.   1.   0.   0.
+                                        div  ms  adv  bnd  dif  src  por
+
+
+
+Post Processing Specifications
+ 
+Stream Function = no
+Streamwise normal stress = yes
+Pressure contours = yes
+Second Invarient of Strain = yes
+Mesh Dilatation = no
+Navier Stokes Residuals = yes
+Moving Mesh Residuals = yes  
+Mass Diffusion Vectors = no
+Mass Fluxlines = no
+Energy Conduction Vectors = no
+Energy Fluxlines = no
+Time Derivatives = no
+Mesh Stress Tensor = yes
+ 
+
+

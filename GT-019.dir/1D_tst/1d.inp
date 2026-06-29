@@ -1,0 +1,113 @@
+ FEM File Specifications
+ ---
+FEM file                         = 1d.exoII
+Output EXODUS II file            = out.exoII
+GUESS file                       = contin.dat
+SOLN file                        = soln.dat
+Write intermediate results       = no
+ ---
+General Specifications
+ ---
+Number of processors             = 1
+Output Level                     = 0
+Debug                            = 0
+Initial Guess                    = zero
+#Initial Guess                    = read_exoII_file restart.exoII
+$Initial Guess                    = read
+$$$Note when restarting you need to turn of MASS_FRAC init and
+$$$read FVP and TVP tensor components
+$Initialize = MASS_FRACTION 0 0.6
+#External Field = FVP11 Q2 restart.exoII
+#External Field = FVP22 Q2 restart.exoII
+#External Field = FVP33 Q2 restart.exoII
+#External Field = FVP12 Q2 restart.exoII
+#External Field = FVP21 Q2 restart.exoII
+#External Field = TVP11 Q2 restart.exoII
+#External Field = TVP22 Q2 restart.exoII
+#External Field = TVP33 Q2 restart.exoII
+#External Field = TVP12 Q2 restart.exoII
+#External Field = TVP21 Q2 restart.exoII
+ --- 
+Time Integration Specifications
+ ---
+Time integration                 = transient
+Operator splitting               = consistent
+delta_t                          = 1.0e-4
+Maximum number of time steps     = 750
+Maximum time                     = 200e-0
+Minimum time step                = 1.0000e-6
+Maximum time step                = 1.0000e-1
+Time step parameter              = 0.5
+Time step error                  = 0.005 1  1  1  1  1  1
+Printing Frequency               = 5
+ ---
+Solver Specifications
+ ---
+Solution Algorithm               = lu
+Polynomial                       = LS,1
+Size of Krylov subspace          = 64
+Orthogonalization                = classical
+Maximum Linear Solve Iterations  = 1000
+Number of Newton Iterations      = 20
+Newton correction factor         = 1.0
+Normalized Residual Tolerance    = 1e-6
+Residual Ratio Tolerance         = 1e-2
+ ---
+Boundary Condition Specifications
+ ---
+Number of BC			 =    -1
+BC = PLANE  SS 1 0.00 1.0 0.  0.0 
+BC = PLANE  SS 2 1.00 0.0 0. -0.4 
+BC = PLANE  SS 4 1.00 0.0 0.  0.0
+BC = DX  NS 100  0.0
+BC = DY  NS 100  0.0
+BC = DX  NS 200  0.0
+BC = DY  NS 200  0.0
+BC =    YFLUX   SS      3       0    5.  0.
+#########
+END OF BC
+#########
+
+----
+Problem Description
+---
+ 
+Number of Materials = 1
+ 
+ MAT =   coating    1
+ 
+  Coordinate System = CARTESIAN
+  Element Mapping   = isoparametric
+  Mesh Motion = LAGRANGIAN
+  Number of bulk species = 1
+ 
+        Number of EQ  = 4
+        EQ = mesh1      Q2      D1      Q2    	     0.     0.    0.   1.   0.  0. 
+        EQ = mesh2      Q2      D2      Q2           0.     0.    0.   1.   0.  0. 
+        EQ = continuity P1      P       P1      1.                          1.
+        EQ = species_bulk  Q2    Y      Q2           1.     1.  1.     1.      0.  
+                              			div  ms  adv   bnd  dif    src   porous
+
+
+
+
+Post Processing Specifications
+
+Stream Function = no
+Streamwise normal stress = no
+Pressure contours = no
+First Invariant of Strain = no
+Second Invariant of Strain = no
+Third Invariant of Strain = no
+Mesh Dilatation = no
+Navier Stokes Residuals = no
+Moving Mesh Residuals = no
+Mass Diffusion Vectors = no
+Mass Fluxlines = no
+Energy Conduction Vectors = no
+Energy Fluxlines = no
+Time Derivatives = no
+Mesh Stress Tensor = yes
+Mesh Strain Tensor = yes
+Viscoplastic Def_Grad Tensor = yes
+

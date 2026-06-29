@@ -1,0 +1,149 @@
+ TITLE 
+  Flooded-roll nip with film split
+
+$ GEOMETRY AND OPERATING CONDITIONS (MKS) 
+
+$   Note here roll speed for the rolls in is radians/s because
+$   of the type of bc that we use.
+
+$ gap (leading edge to substrate)       {Gap = 0.001}    {Gap_new = 0.001}
+$ roll cover thickness (1" = 0.0254)  	{d = 0.0254/2.}
+$ bottom roll speed		       	{rollsp_b = 0.2}
+$ top roll speed			{rollsp_t = 0.1}
+$ initial film thickness for v2/v1=1    {h_t = .002}
+
+$ Roll Radius                          {R_I = 7.*0.0254} {R_I_new = 7.0*0.0254}
+$ Outer Roll Radius                    {R_O = R_I + d}   {R_O_new = R_I_new+d}
+$ Outer Roll Radius + film thickness   {R_O_h = R_O + h_t} {R_O_h_new = R_O_new + h_t}
+$ Outer Roll Radius + 2.5*film thickness  {R_O_2h = R_O + 2.5*h_t}
+
+$ Roll extent   {theta1 = 60}   {theta2 = 120}
+
+$
+$  MESH PARAMETERS
+$
+${no_elem_along_roll = 30}
+${no_elem_across_roll_cover = 3}
+${no_elem_outflow = 5}
+${no_elm_along_roll_for_film_split = 20}
+${no_elm_between_films = 10}
+${no_elm_across_film = 3}
+
+ point  1   {x1= 0}           {y1=0}
+ point  2   {x2= R_I*cosd(theta1)}   {y2=R_I*sind(theta1)}
+ point  3   {x3= R_I*cosd(theta2)}   {y3=R_I*sind(theta2)}
+ point  4   {x4= R_O*cosd(theta1)}   {y4=R_O*sind(theta1)}
+ point  5   {x5= R_O*cosd(theta2)}   {y5=R_O*sind(theta2)}
+ point 20   {x20= R_O_h*cosd(theta1)}   {y20=R_O_h*sind(theta1)}
+ point 22   {x22= R_O_h*cosd(theta1+12)}  {y22 = R_O_2h*sind(theta1+12)}
+
+ point 30   {x30= R_O*cosd(theta1+14)}  {y30 = R_O*sind(theta1+14)}
+ point 32   {x32= R_I*cosd(theta1+14)}  {y32 = R_I*sind(theta1+14)}
+
+ {y11     = Gap     + y1 + 2.*R_I + 2.*d}
+ {y11_new = Gap_new + y1 + 2.*R_I_new + 2.*d}
+
+ {ym  = y1 + R_O + Gap/2}
+
+ point 11   {x11 = 0}    {y11}
+ point 12   {x12 = x2}   {y12 = 2.*ym - y2}
+ point 13   {x13 = x3}   {y13 = 2.*ym - y3}
+ point 14   {x14 = x4}   {y14 = 2.*ym - y4}
+ point 15   {x15 = x5}   {y15 = 2.*ym - y5}
+ point 21   {x21 = x20}  {y21 = 2.*ym - y20}
+
+ point 23   {x23 = x22}  {y23 = 2.*ym - y22}
+
+ point 31   {x31 = x30}  {y31 = 2.*ym - y30}
+ point 33   {x33 = x32}  {y33 = 2.*ym - y32}
+
+
+$$ Define center for arc of circle on film split
+ point 24   {x24 = (x22+x20)/2}  {y24 = (y23+y22)/2}
+
+ LINE     1  CIRC     32     3    1    {no_elem_along_roll}  1.0
+ LINE     111 CIRC     2     32    1    {no_elm_along_roll_for_film_split}  1.01
+ LINE     2  CIRC     30     5    1    {no_elem_along_roll}  1.0
+ LINE     222 CIRC     4     30    1    {no_elm_along_roll_for_film_split}  1.01
+ LINE     3  CIRC     13    33   11    {no_elem_along_roll}  1.0
+ LINE     333 CIRC     33    12   11    {no_elm_along_roll_for_film_split}  0.99
+ LINE     4  CIRC     15    31   11    {no_elem_along_roll}  1.0
+ LINE     444 CIRC     31    14   11    {no_elm_along_roll_for_film_split}  0.99
+ LINE     5  STR     15     5    0    {no_elem_outflow}  1.0
+ LINE     6  STR     14    21    0    {no_elm_across_film}  1.0
+ LINE     66 STR     20    4    0    {no_elm_across_film}  1.0
+ LINE     7  STR     2     4    0    {no_elem_across_roll_cover}  1.0
+ LINE     8  STR     3     5    0    {no_elem_across_roll_cover}  1.0
+ LINE     9  STR     12     14    0    {no_elem_across_roll_cover}  1.0
+ LINE     10  STR    13     15    0    {no_elem_across_roll_cover}  1.0
+
+$ Lines for film split
+ LINE     20 STR     21    23    0     {no_elm_along_roll_for_film_split} 1.0
+ LINE     21 CIRC    23    22   24     {no_elem_outflow}   1.0
+ LINE     22 STR     22    20   0      {no_elm_along_roll_for_film_split} 1.0    LINE    30 STR     30    31   0      {no_elm_between_films} 1.0  
+   LINE    31 STR     31    23   0      {no_elm_across_film} 1.0   
+  LINE    32 STR     30    22   0      {no_elm_across_film} 1.0   
+  LINE    33 STR     31    33   0      {no_elem_across_roll_cover} 1.0   
+  LINE    34 STR     30    32   0      {no_elem_across_roll_cover} 1.0   
+  LINE    35 STR     31    30   0      {no_elem_outflow} 1.0 
+
+
+$lower roll
+$ REGION     1     1  -1 -34 -2 -8
+$ REGION     2     1  -34 -111 -7 -222
+
+$upper roll
+$ REGION     3    2  -3 -33 -4 -10
+$ REGION     4     2  -33 -444 -9 -333
+
+$liquid
+ REGION     1     1  -35 -32 -21 -31
+ REGION     2     1  -31 -20 -6 -444
+ REGION     3     1  -32 -222 -66 -22
+ REGION     4     1  -5 -2 -35 -4
+
+
+ SCHEME 1 M
+ SCHEME 2 M
+
+
+ BODY       1 2 3 4 
+
+ NODEBC 1 1 111
+ NODEBC 2 2 222
+ NODEBC 3 3 333
+ NODEBC 4 4 444
+ NODEBC 5 5
+ NODEBC 6 6
+ NODEBC 66 66
+ NODEBC 7 7
+ NODEBC 8 8
+ NODEBC 9 9
+ NODEBC 10 10
+
+ ELEMBC 1 1 111
+ ELEMBC 2 2 222
+ ELEMBC 3 3 333
+ ELEMBC 4 4 444
+ ELEMBC 5 5
+ ELEMBC 6 6 
+ ELEMBC 66 66
+ ELEMBC 100 20 21 22
+ ELEMBC 7 7
+ ELEMBC 8 8
+ ELEMBC 9 9
+ ELEMBC 10 10
+
+ POINBC 150 15
+ POINBC 50   5
+ POINBC 20   2
+ POINBC 40   4
+ POINBC 30   3
+ POINBC 130  13
+ POINBC 140  14
+ POINBC 120  12
+ POINBC 200  20
+ POINBC 210  21
+ RENUM
+ NINE
+ EXIT  

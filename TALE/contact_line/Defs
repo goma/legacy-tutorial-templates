@@ -1,0 +1,19 @@
+{surface_tension = 0.065}
+{surface_tension_extreme = 0.000015}
+{backpressure = -6500.}
+{backpressure_extreme = -9000.}
+{contact_angle = 1.300}
+{contact_angle_extreme = 0.600}
+{webspeed_extreme = 0.533}
+{webspeed = 0.213}
+{visc = 1.0}
+{lame_mu_extreme = 1.4e07}
+{lame_mu = 9.4e8}
+{Ca = webspeed*visc/surface_tension}
+{Re = 1.0*webspeed*0.0005/visc}
+{El = 0.0005*lame_mu/visc/webspeed}
+
+
+On the original solution take of "fixed dx and dy" at top
+separation line and put on CA.  and add back slip, viz u=v=0 at
+DCL

@@ -1,0 +1,9 @@
+set terminal pbm
+set output 'fixed-scaled-eigenvalues.pbm'
+set size 0.6,0.6
+set nokey
+set xlabel "Back pressure"
+set ylabel "Real part of leading eigenvalue"
+set xtics (-18000, -14000, -10000, -6000, -2000)
+plot [-18000:-1900] [-1100:-400] 'evals_all.dat' w lp
+# plot [-18000:-5679] [-1200:0] 'evals_all.dat' w lp

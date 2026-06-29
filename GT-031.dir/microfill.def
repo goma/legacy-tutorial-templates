@@ -1,0 +1,24 @@
+
+{rho_liq = 1.0 } g/cm^3
+{rho_gas = 0.001} g/cm^3
+
+{sigma = 1.0 } dyn/cm
+
+{mu_liq = 0.1 } P
+{mu_gas = 0.002} P
+
+{Uinlet = 0.1 } cm/s
+
+{elem_size = 0.01}
+
+
+{ nx = 1.0 }
+{ ny = 0.0 }
+{ d = 0.1 }
+{ h = 0.05 }
+{ CA_s = 30.0}
+{ ax = 0.1 }
+{ ay = 0.1/2.0}
+{ r = h/cosd(CA_s)}
+{ cx = ax + nx*r*sind(CA_s)}
+{ cy = ay + ny*r*sind(CA_s)}
